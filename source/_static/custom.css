@@ -1,0 +1,31 @@
+/* Keys and menu paths, as the Blender manual shows them. */
+kbd {
+  font-family: var(--font-stack--monospace);
+  font-size: 0.85em;
+  padding: 0.1em 0.45em;
+  border: 1px solid var(--color-background-border);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: var(--color-background-secondary);
+  white-space: nowrap;
+}
+
+.menuselection {
+  font-weight: 600;
+}
+
+/* A 16:9 frame for embedded videos. */
+.video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 1.5rem 0;
+}
+.video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 6px;
+}
