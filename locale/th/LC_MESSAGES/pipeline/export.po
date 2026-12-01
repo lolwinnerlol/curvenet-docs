@@ -1,0 +1,94 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Export"
+msgstr "ส่งออก"
+
+msgid ""
+"The face leaves Blender as its final points on every frame. Alembic and "
+"USD carry that; FBX does not."
+msgstr "หน้าต้องออกจาก Blender เป็นตำแหน่งจุดสุดท้ายในทุกเฟรม Alembic และ USD ทำได้ FBX ไม่ได้"
+
+msgid "Entry"
+msgstr "รายการ"
+
+msgid "Settings it fills in"
+msgstr "ค่าที่ตั้งให้"
+
+msgid "For"
+msgstr "ใช้กับ"
+
+#, python-brace-format
+msgid "{menuselection}`File --> Export --> Alembic for Curvenet (.abc)`"
+msgstr ""
+
+msgid "Render evaluation; the scene's frame range"
+msgstr "ประเมินแบบ Render, ช่วงเฟรมของฉาก"
+
+msgid "Houdini; Unreal as a Geometry Cache"
+msgstr "Houdini; Unreal เป็น Geometry Cache"
+
+#, python-brace-format
+msgid ""
+"{menuselection}`File --> Export --> Universal Scene Description for "
+"Curvenet (.usd*)`"
+msgstr ""
+
+msgid "Render evaluation; animation on; Armatures off; Shape Keys off"
+msgstr "ประเมินแบบ Render, เปิด animation, ปิด Armatures, ปิด Shape Keys"
+
+msgid "Houdini (Solaris)"
+msgstr "Houdini (Solaris)"
+
+msgid ""
+"Each opens Blender's own export dialog with those settings filled in. "
+"Change anything else you like. Before the dialog, a message lists any "
+"face whose bind changed, whose knot bones are missing or whose layer is "
+"in the wrong place, with **Export Anyway**."
+msgstr "แต่ละรายการเปิดหน้าต่างส่งออกของ Blender เองโดยตั้งค่าเหล่านี้ไว้ให้ ค่าอื่นเปลี่ยนได้ตามต้องการ ก่อนเปิดหน้าต่าง ถ้ามีหน้าที่การไบนด์เปลี่ยน bone ของ knot หาย หรือชั้นอยู่ผิดที่ จะมีข้อความบอก พร้อมปุ่ม **Export Anyway**"
+
+msgid ""
+"With Blender's plain USD export, keep **Armatures** and **Shape Keys** "
+"off. With Armatures on, the face is written as a skin on a skeleton and "
+"the Curvenet layer is lost. With Shape Keys on, blend shapes are written "
+"instead of the final points."
+msgstr "ถ้าใช้ USD export ธรรมดาของ Blender ให้ปิด **Armatures** และ **Shape Keys** ถ้าเปิด Armatures หน้าจะถูกเขียนเป็นสกินบนโครงกระดูก และชั้น Curvenet จะหายไป ถ้าเปิด Shape Keys จะเขียน blend shape แทนตำแหน่งจุดสุดท้าย"
+
+msgid "FBX"
+msgstr ""
+
+#, python-brace-format
+msgid ""
+"FBX cannot carry the layer. {menuselection}`Pose --> Curvenet --> Bake to"
+" Shape Keys` makes a copy of the face, and of every object with a "
+"Curvenet Layer, with one shape key per frame (each named "
+"`<object>_baked`) for tools that need it. With Blender's FBX defaults the"
+" baked animation is lost, so FBX is not a supported route."
+msgstr "FBX เก็บชั้น Curvenet ไม่ได้ {menuselection}`Pose --> Curvenet --> Bake to Shape Keys` ทำสำเนาของหน้า และของทุกวัตถุที่มี Curvenet Layer โดยมี shape key หนึ่งตัวต่อเฟรม (แต่ละชิ้นชื่อ `<object>_baked`) สำหรับเครื่องมือที่ต้องการ แต่ด้วยค่าเริ่มต้นของ FBX ใน Blender แอนิเมชันที่ bake แล้วจะหาย FBX จึงไม่ใช่เส้นทางที่รองรับ"
+
+msgid "Render farms"
+msgstr "เรนเดอร์ฟาร์ม"
+
+msgid ""
+"The layer is Geometry Nodes, saved in the file. A machine without the "
+"add-on plays and renders the face the same."
+msgstr "ชั้นนี้เป็น Geometry Nodes ที่เซฟอยู่ในไฟล์ เครื่องที่ไม่มีส่วนเสริมก็เล่นและเรนเดอร์หน้าได้เหมือนเดิม"
+

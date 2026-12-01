@@ -1,0 +1,112 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Getting Started"
+msgstr "เริ่มต้นใช้งาน"
+
+msgid "Rigging"
+msgstr "งานริก"
+
+msgid "Animation"
+msgstr "งานแอนิเมชัน"
+
+msgid "Pipeline"
+msgstr "ไปป์ไลน์"
+
+msgid "Reference"
+msgstr "อ้างอิง"
+
+msgid "Help"
+msgstr "ช่วยเหลือ"
+
+msgid "Curvenet Manual"
+msgstr "คู่มือ Curvenet"
+
+msgid ""
+"Curvenet puts a net of curves on a character's face. Move a knot and the "
+"face follows smoothly, on top of the skinning you already have."
+msgstr "Curvenet วางเน็ตของเส้นโค้งลงบนหน้าตัวละคร ขยับ knot แล้วหน้าจะขยับตามอย่างนุ่มนวล ซ้อนอยู่บนสกินนิ่งที่มีอยู่แล้ว"
+
+msgid ""
+"A character's face in Pose Mode with a Curvenet on the mouth, lids and "
+"brows, posed into a smile with raised brows."
+msgstr "หน้าตัวละครใน Pose Mode ที่มี Curvenet บนปาก เปลือกตา และคิ้ว โพสเป็นยิ้มพร้อมยกคิ้ว"
+
+msgid "A net of 56 knots on the mouth, lids and brows, posed in Pose Mode."
+msgstr "เน็ต 56 knot บนปาก เปลือกตา และคิ้ว โพสใน Pose Mode"
+
+msgid ""
+"**Each knot is a bone of the rig**, hidden in the \"CN Data\" bone "
+"collection. Animators select, move, key and mirror knots exactly like "
+"bones."
+msgstr "**knot ทุกตัวคือ bone ของริก** ซ่อนอยู่ใน bone collection ชื่อ \"CN Data\" แอนิเมเตอร์เลือก ขยับ คีย์ และมิเรอร์ knot ได้เหมือน bone ทุกอย่าง"
+
+msgid ""
+"**It is made for broad face shapes:** lips, cheeks, lids and brows. It is"
+" not for limb twists or fine wrinkles."
+msgstr "**เหมาะกับรูปทรงกว้าง ๆ ของหน้า** เช่น ริมฝีปาก แก้ม เปลือกตา และคิ้ว ไม่ได้ทำมาเพื่อการบิดของแขนขาหรือริ้วรอยละเอียด"
+
+msgid ""
+"**The deformation is saved in the file** as a Geometry Nodes modifier "
+"named \"Curvenet\". A file opened on a machine without the add-on, such "
+"as a render farm, plays the face the same."
+msgstr "**การเสียรูปบันทึกอยู่ในไฟล์** เป็น Geometry Nodes modifier ชื่อ \"Curvenet\" ไฟล์ที่เปิดบนเครื่องที่ไม่มีส่วนเสริมนี้ เช่น เรนเดอร์ฟาร์ม ก็ยังเล่นหน้าได้เหมือนเดิม"
+
+#, python-brace-format
+msgid ""
+"**There is no new panel to learn.** Everything is in Blender's own "
+"places: the **Armature** and **Pose** menus, {kbd}`Ctrl-P` and the "
+"**Overlays**."
+msgstr "**ไม่มีพาเนลใหม่ให้จำ** ทุกอย่างอยู่ในที่ของ Blender เอง: เมนู **Armature** และ **Pose**, {kbd}`Ctrl-P` และ **Overlays**"
+
+msgid ""
+"This is the **0.9.0 beta**. It is ready for production work, but some "
+"issues are known and not fixed yet. Read the [Known issues](help/known-"
+"issues.md) before a big job, and save often."
+msgstr "นี่คือ **รุ่นเบต้า 0.9.0** ใช้กับงานจริงได้ แต่ยังมีปัญหาที่รู้แล้วและยังไม่ได้แก้ อ่าน [ปัญหาที่รู้แล้ว](help/known-issues.md) ก่อนเริ่มงานใหญ่ และเซฟไฟล์บ่อย ๆ"
+
+msgid ""
+"New here? Start with [Your first face](getting-started/first-face.md). It"
+" takes about 20 minutes."
+msgstr "เพิ่งเริ่มใช้? เริ่มที่ [ลองทำหน้าแรกของคุณ](getting-started/first-face.md) ใช้เวลาราว 20 นาที"
+
+msgid "Menu names in this manual"
+msgstr "ชื่อเมนูในคู่มือนี้"
+
+#, python-brace-format
+msgid ""
+"Curvenet's interface is in English. This manual writes menus and buttons "
+"as Blender shows them: {menuselection}`Armature --> Curvenet --> Bind` "
+"means open the **Armature** menu in the viewport header, then "
+"**Curvenet**, then **Bind**. Keys are written like this: {kbd}`Ctrl-P`, "
+"{kbd}`Tab`, {kbd}`G`. Words you may not know are in the "
+"[Glossary](reference/glossary.md)."
+msgstr "หน้าตาของ Curvenet เป็นภาษาอังกฤษ คู่มือนี้จึงเขียนชื่อเมนูและปุ่มตามที่ Blender แสดง: {menuselection}`Armature --> Curvenet --> Bind` หมายถึง เปิดเมนู **Armature** ที่หัวของวิวพอร์ต แล้วเลือก **Curvenet** แล้วเลือก **Bind** ปุ่มลัดเขียนแบบนี้: {kbd}`Ctrl-P`, {kbd}`Tab`, {kbd}`G` ถ้าเจอคำที่ไม่คุ้น ดูที่ [คำที่ใช้ในคู่มือ](reference/glossary.md)"
+
+msgid "Credits"
+msgstr "เครดิต"
+
+msgid ""
+"The character in the pictures is Snow, by Blender Studio, used under the "
+"[Creative Commons Attribution "
+"4.0](https://creativecommons.org/licenses/by/4.0/) licence."
+msgstr "ตัวละครในภาพคือ Snow โดย Blender Studio ใช้ภายใต้สัญญาอนุญาต [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/)"
+

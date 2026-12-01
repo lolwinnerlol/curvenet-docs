@@ -1,0 +1,64 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Driven knots"
+msgstr "knot ที่ถูกขับ"
+
+msgid ""
+"Some knots follow a control the rigger set up: push the eye knot down and"
+" the lids close."
+msgstr "knot บางตัวตามตัวควบคุมที่ริกเกอร์ตั้งไว้ เช่น กด knot ลูกตาลงแล้วเปลือกตาปิด"
+
+msgid "**Key the control, not the lids.**"
+msgstr "**คีย์ตัวควบคุม ไม่ต้องคีย์เปลือกตา**"
+
+msgid ""
+"You can still move and key a driven knot: your move goes on top of the "
+"driven pose, at every value of the control."
+msgstr "ยังขยับและคีย์ knot ที่ถูกขับได้: การขยับของคุณซ้อนบนท่าที่ถูกขับ ทุกค่าของตัวควบคุม"
+
+#, python-brace-format
+msgid ""
+"{kbd}`Alt-G` / {kbd}`Alt-R` / {kbd}`Alt-S` put a driven knot back on its "
+"driven pose."
+msgstr "{kbd}`Alt-G` / {kbd}`Alt-R` / {kbd}`Alt-S` คืน knot กลับไปท่าที่ถูกขับ"
+
+msgid "It plays with no add-on installed: it is Blender's own Action constraint."
+msgstr "เล่นได้แม้ไม่ได้ติดตั้งส่วนเสริม เพราะเป็น Action constraint ของ Blender เอง"
+
+#, python-brace-format
+msgid ""
+"A driven knot shows its constraint, \"CN <control> <Channel>\", in "
+"{menuselection}`Properties --> Bone Constraints`."
+msgstr "knot ที่ถูกขับแสดง constraint ชื่อ \"CN <control> <Channel>\" ใน {menuselection}`Properties --> Bone Constraints`"
+
+#, python-brace-format
+msgid ""
+"{kbd}`R` or {kbd}`S` on a knot that a driver turns reads the knot's frame"
+" at rest, so the turn is a little off when the driven pose itself turns "
+"the knot a lot. {kbd}`G` is exact."
+msgstr "{kbd}`R` หรือ {kbd}`S` บน knot ที่ตัวขับหมุนอยู่ อ่านกรอบของ knot ตอนพัก การหมุนที่ได้จึงเพี้ยนไปเล็กน้อย เมื่อท่าที่ถูกขับหมุน knot มาก {kbd}`G` ตรงเสมอ"
+
+msgid ""
+"How the rigger records these poses: [Driven poses](../rigging/driven-"
+"poses.md)."
+msgstr "วิธีที่ริกเกอร์บันทึกท่าเหล่านี้: [ท่าที่ขับด้วยตัวควบคุม](../rigging/driven-poses.md)"
+

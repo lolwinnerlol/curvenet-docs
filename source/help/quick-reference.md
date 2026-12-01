@@ -4,16 +4,19 @@
 
 | Task | Where |
 | --- | --- |
-| Draw knots and curves | Rig's Edit Mode, **Curvenet** tool, {kbd}`Ctrl-LMB` |
-| New net | {menuselection}`Armature --> Curvenet --> New Net` |
+| Draw knots and curves | The rig's Edit Mode, **Curvenet** tool, {kbd}`Ctrl-LMB` |
+| Add another mesh to the net | {kbd}`Ctrl-LMB` on that mesh with the Curvenet tool |
 | Lid loop onto the socket | {menuselection}`Armature --> Curvenet --> Snap to Hole Edge` |
 | Mirror knots | X-Axis Mirror, or {menuselection}`Armature --> Curvenet --> Symmetrize Curvenet` |
+| See every problem | {menuselection}`Armature --> Curvenet --> Problems` |
 | Bind | Object Mode: face, then rig, {kbd}`Ctrl-P` > **With Curvenet** |
 | Unbind | {kbd}`Alt-P` > **Clear Curvenet** |
-| Bind settings | Curvenet tool settings in the header |
+| Bind settings | The Curvenet tool's settings in the header |
 | Check the bind | {menuselection}`Pose --> Curvenet --> Test Poses` |
 | Brows and lashes | Select them, then the rig, {kbd}`Ctrl-P` > **With Curvenet** |
-| Export | {menuselection}`File --> Export --> Alembic for Curvenet` or **USD for Curvenet** |
+| A control that poses knots | {menuselection}`Pose --> Curvenet --> Record Driven Pose` |
+| Name knots by position | {menuselection}`Pose --> Names --> Rename Knots by Position` |
+| Export | {menuselection}`File --> Export --> Alembic for Curvenet` or **Universal Scene Description for Curvenet** |
 
 ## Animator
 
@@ -27,4 +30,5 @@
 | Mirror while posing | X-Mirror in the header |
 | Paste flipped | {kbd}`Shift-Ctrl-V` |
 | Show or hide knots | {menuselection}`Overlays --> Bones --> Curvenet` |
-| Knot paths | {menuselection}`Pose --> Curvenet --> Knot Paths` |
+| Knot paths | {menuselection}`Pose --> Motion Paths --> Calculate Knot Paths` |
+| Colour of many knots | {menuselection}`Properties --> Bone --> Curvenet Knot` |

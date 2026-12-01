@@ -1,0 +1,90 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Handing over the rig"
+msgstr "ส่งริก"
+
+msgid "Tidy the knots"
+msgstr "เก็บงาน knot"
+
+#, python-brace-format
+msgid ""
+"**Names:** {menuselection}`Pose --> Names --> Rename Knots by Position` "
+"names the knots by where they are, such as \"Upper 2.L\" or \"Corner.R\","
+" counted from the centre outwards, after the mesh's name."
+msgstr "**ชื่อ:** {menuselection}`Pose --> Names --> Rename Knots by Position` ตั้งชื่อ knot ตามตำแหน่ง เช่น \"Upper 2.L\" หรือ \"Corner.R\" นับจากกลางออกไปด้านข้าง ต่อจากชื่อของเมช"
+
+#, python-brace-format
+msgid ""
+"**The Curvenet Knot box** ({menuselection}`Properties --> Bone`, when the"
+" active bone is a knot's bone): **Bone Color** (Blender's palette row, "
+"and the three custom colours when Custom), **Wire Width**, the knot's "
+"name and **Hide**."
+msgstr "**กล่อง Curvenet Knot** ({menuselection}`Properties --> Bone` เมื่อ bone ที่ active เป็น bone ของ knot): **Bone Color** (แถบสีของ Blender และสีกำหนดเองสามสีเมื่อเลือก Custom), **Wire Width**, ชื่อของ knot และ **Hide**"
+
+msgid ""
+"A change applies to every selected knot; the name applies to the active "
+"knot only."
+msgstr "การเปลี่ยนมีผลกับทุก knot ที่เลือก ส่วนชื่อมีผลกับ knot ที่ active ตัวเดียว"
+
+msgid "Each change is one undo step."
+msgstr "ทุกการเปลี่ยนเป็น undo หนึ่งขั้น"
+
+msgid ""
+"Blender's own Alt-edit and Copy to Selected on other panels skip knots "
+"(their bones are in the hidden \"CN Data\" collection), so use this box."
+msgstr "Alt-edit และ Copy to Selected ของ Blender ในแผงอื่นจะข้าม knot (bone ของมันอยู่ใน collection \"CN Data\" ที่ซ่อนไว้) ให้ใช้กล่องนี้"
+
+#, python-brace-format
+msgid ""
+"The knot type is not in it: it belongs to the net, set in Edit Mode with "
+"{kbd}`V`."
+msgstr "ชนิดของ knot ไม่อยู่ในกล่องนี้ มันเป็นของเน็ต ตั้งใน Edit Mode ด้วย {kbd}`V`"
+
+msgid "Before the rig goes out"
+msgstr "ก่อนส่งริกออก"
+
+#, python-brace-format
+msgid ""
+"**Look at Meshes:** every mesh reads **Bound**, none **Changed since "
+"Bind**, and {menuselection}`Armature --> Curvenet --> Problems` is empty."
+msgstr "**ดู Meshes:** ทุกเมชควรเป็น **Bound** ไม่มี **Changed since Bind** และ {menuselection}`Armature --> Curvenet --> Problems` ว่าง"
+
+msgid ""
+"**Save, reopen, scrub:** the face plays the same on every frame. The "
+"layer is in the file; no add-on is needed to play it."
+msgstr "**เซฟ ปิด เปิดใหม่ แล้วเลื่อนไทม์ไลน์:** หน้าเล่นเหมือนเดิมทุกเฟรม ชั้นนี้อยู่ในไฟล์ ไม่ต้องใช้ส่วนเสริมในการเล่น"
+
+msgid ""
+"**Keep the rig and its meshes under one collection,** so a shot that "
+"links the character's collection gets the knots and the face."
+msgstr "**เก็บริกกับเมชไว้ใต้ collection เดียวกัน** ช็อตที่ลิงก์ collection ของตัวละครจะได้ทั้ง knot และหน้า"
+
+msgid ""
+"**After a model update:** the replaced mesh reads **Changed since Bind**."
+" Bind again: the knots land where they were, names and keys kept."
+msgstr "**หลังอัปเดตโมเดล:** เมชที่ถูกแทนที่ขึ้น **Changed since Bind** ไบนด์ใหม่ แล้ว knot จะกลับไปอยู่ที่เดิม พร้อมชื่อและคีย์"
+
+msgid ""
+"See [Linked characters](linked-characters.md) for what works in a shot, "
+"and [Export](export.md) for Houdini and Unreal."
+msgstr "ดู [ตัวละครที่ลิงก์](linked-characters.md) ว่าอะไรใช้ได้ในช็อต และ [ส่งออก](export.md) สำหรับ Houdini และ Unreal"
+

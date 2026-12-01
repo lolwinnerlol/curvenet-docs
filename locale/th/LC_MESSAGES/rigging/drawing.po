@@ -1,0 +1,625 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Drawing"
+msgstr "การวาด"
+
+msgid "You draw a net in the rig's Edit Mode with the **Curvenet** tool."
+msgstr "คุณวาดเน็ตใน Edit Mode ของริกด้วยเครื่องมือ **Curvenet**"
+
+msgid "Start a net"
+msgstr "เริ่มเน็ตแรก"
+
+#, python-brace-format
+msgid ""
+"Select the rig and press {kbd}`Tab`. ({menuselection}`Armature --> "
+"Curvenet --> Draw Curvenet` enters the rig's Edit Mode and picks the tool"
+" for you.)"
+msgstr ""
+"เลือกริก แล้วกด {kbd}`Tab` (หรือใช้ {menuselection}`Armature --> Curvenet"
+" --> Draw Curvenet` ซึ่งเข้า Edit Mode ของริกและเลือกเครื่องมือให้)"
+
+msgid "Pick the **Curvenet** tool in the toolbar."
+msgstr "เลือกเครื่องมือ **Curvenet** ในแถบเครื่องมือ"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-LMB` on the face. The net is made there with its first knot."
+msgstr "{kbd}`Ctrl-LMB` บนหน้า เน็ตถูกสร้างตรงนั้นพร้อม knot ตัวแรก"
+
+msgid ""
+"The face does not need to be parented to the rig first: any mesh the "
+"viewport shows will do. It gets a \"Curvenet Rig\" Armature modifier that"
+" ties it to the rig and moves nothing."
+msgstr ""
+"ไม่ต้องพาเรนต์หน้าเข้ากับริกก่อน เมชไหนที่เห็นในวิวพอร์ตก็ใช้ได้ "
+"เมชนั้นจะได้ Armature modifier ชื่อ \"Curvenet Rig\" "
+"ที่ผูกเข้ากับริกโดยไม่ขยับอะไร"
+
+msgid "More meshes: draw on them"
+msgstr "เพิ่มเมช: วาดลงไปเลย"
+
+#, python-brace-format
+msgid ""
+"In the rig's Edit Mode, with the Curvenet tool, {kbd}`Ctrl-LMB` on "
+"another mesh of the character (the shirt, the brows). A mesh the net is "
+"not on yet joins it with its first knot. It needs no setup."
+msgstr ""
+"ใน Edit Mode ของริก ใช้เครื่องมือ Curvenet แล้ว {kbd}`Ctrl-LMB` "
+"บนเมชอื่นของตัวละคร (เสื้อ คิ้ว) เมชที่ยังไม่อยู่ในเน็ตจะเข้าร่วมพร้อม "
+"knot ตัวแรก ไม่ต้องตั้งค่าอะไร"
+
+#, python-brace-format
+msgid ""
+"There is no New Net or Delete Net: the rig has one net. To empty it, "
+"press {kbd}`A` then {kbd}`X` in the rig's Edit Mode."
+msgstr ""
+"ไม่มีคำสั่ง New Net หรือ Delete Net: ริกมีเน็ตเดียว จะล้างเน็ตทั้งหมด "
+"ให้กด {kbd}`A` แล้ว {kbd}`X` ใน Edit Mode ของริก"
+
+msgid "A mesh bound to another rig is refused, naming that rig."
+msgstr "เมชที่ไบนด์กับริกอื่นอยู่จะไม่ยอมให้วาด และบอกชื่อริกนั้น"
+
+msgid ""
+"**A knot belongs to the mesh you clicked,** never to the nearest mesh: a "
+"curve that passes near an eye or a hair card does not join it."
+msgstr ""
+"**knot เป็นของเมชที่คลิก** ไม่ใช่เมชที่ใกล้ที่สุด: "
+"เส้นโค้งที่ผ่านใกล้ลูกตาหรือแผ่นผมจะไม่ดึงมันเข้ามา"
+
+msgid ""
+"Knots are named from their mesh, such as \"CN Shirt Knot 03\" or \"CN "
+"Head Upper 2.L\"."
+msgstr ""
+"knot ได้ชื่อตามเมชที่มันอยู่ เช่น \"CN Shirt Knot 03\" หรือ \"CN Head "
+"Upper 2.L\""
+
+#, python-brace-format
+msgid ""
+"The first line of {menuselection}`Armature --> Curvenet` sums the net up,"
+" for example \"Curvenet: 12 knots on 2 meshes\". Click it to open the "
+"**Meshes** menu, one row per mesh with its state."
+msgstr ""
+"บรรทัดแรกของ {menuselection}`Armature --> Curvenet` บอกภาพรวมของเน็ต เช่น"
+" \"Curvenet: 12 knots on 2 meshes\" กดบรรทัดนั้นเพื่อเปิดเมนู **Meshes** "
+"ที่แสดงทีละเมชพร้อมสถานะ"
+
+msgid "Keys of the Curvenet tool"
+msgstr "ปุ่มของเครื่องมือ Curvenet"
+
+#, python-brace-format
+msgid ""
+"With the Curvenet tool active, every knot of the net is drawn and can be "
+"picked, on whatever mesh it is. One selection spans meshes: a box over "
+"the collar takes the head's and the shirt's knots, {kbd}`G` moves both "
+"(each on its own mesh) and one {kbd}`Ctrl-Z` puts both back."
+msgstr ""
+"ขณะใช้เครื่องมือ Curvenet ทุก knot ของเน็ตจะแสดงและเลือกได้ "
+"ไม่ว่าจะอยู่บนเมชไหน การเลือกหนึ่งครั้งข้ามเมชได้: "
+"ลากกล่องคลุมคอเสื้อจะได้ knot ของหัวและของเสื้อพร้อมกัน {kbd}`G` "
+"ขยับทั้งสองชุด (แต่ละตัวอยู่บนเมชของตัวเอง) และ {kbd}`Ctrl-Z` "
+"ครั้งเดียวคืนทั้งสองชุด"
+
+msgid "Key"
+msgstr "ปุ่ม"
+
+msgid "What it does"
+msgstr "ทำอะไร"
+
+#, python-brace-format
+msgid "{kbd}`LMB` on a knot"
+msgstr "{kbd}`LMB` บน knot"
+
+#, python-brace-format
+msgid "Select it ({kbd}`Shift` adds)"
+msgstr "เลือก ({kbd}`Shift` เพื่อเพิ่ม)"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-LMB` on a mesh"
+msgstr "{kbd}`Ctrl-LMB` บนเมช"
+
+msgid ""
+"Start a chain on that mesh; each click adds the next knot. Click a knot "
+"to join it and end the chain. To continue from a knot, click it first, "
+"then Ctrl-click the face"
+msgstr ""
+"เริ่มเส้นบนเมชนั้น แต่ละคลิกเพิ่ม knot ถัดไป คลิก knot "
+"ที่มีอยู่เพื่อต่อเข้าและจบเส้น ถ้าจะต่อจาก knot เดิม ให้คลิก knot "
+"นั้นก่อน แล้ว Ctrl + คลิกบนหน้า"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-LMB` on a knot"
+msgstr "{kbd}`Ctrl-LMB` บน knot"
+
+msgid ""
+"Select every knot on the shortest way over the curves from the active "
+"knot (also in Pose Mode)"
+msgstr ""
+"เลือก knot ทุกตัวบนทางสั้นที่สุดตามเส้นโค้งจาก knot ที่ active (ใช้ใน "
+"Pose Mode ได้ด้วย)"
+
+#, python-brace-format
+msgid "{kbd}`Shift-LMB` (chain open)"
+msgstr "{kbd}`Shift-LMB` (ขณะเส้นยังเปิด)"
+
+msgid "Start a new curve"
+msgstr "เริ่มเส้นโค้งใหม่"
+
+#, python-brace-format
+msgid "{kbd}`Return`, {kbd}`Esc`, {kbd}`RMB`"
+msgstr ""
+
+msgid "End the chain"
+msgstr "จบเส้น"
+
+#, python-brace-format
+msgid "{kbd}`RMB` or {kbd}`W` (knots selected, no bone)"
+msgstr "{kbd}`RMB` หรือ {kbd}`W` (เลือก knot อยู่ ไม่ได้เลือก bone)"
+
+msgid ""
+"The **Curvenet Knots** menu (below). With a bone selected, Blender's "
+"armature menu"
+msgstr ""
+"เมนู **Curvenet Knots** (ดูด้านล่าง) ถ้าเลือก bone อยู่ จะเป็นเมนู "
+"armature ของ Blender"
+
+msgid "Drag from a knot"
+msgstr "ลากจาก knot"
+
+msgid ""
+"Draw a curve to where you let go; let go within 20 pixels of a knot to "
+"join it"
+msgstr ""
+"ลากเส้นโค้งไปยังจุดที่ปล่อย ถ้าปล่อยในระยะ 20 พิกเซลจาก knot "
+"อื่นจะต่อเข้ากับ knot นั้น"
+
+#, python-brace-format
+msgid "{kbd}`E`"
+msgstr ""
+
+msgid "Extrude a new knot from the active one"
+msgstr "extrude knot ใหม่จากตัวที่ active"
+
+#, python-brace-format
+msgid "{kbd}`F`"
+msgstr ""
+
+msgid "Join two selected knots with a curve"
+msgstr "เชื่อม knot สองตัวที่เลือกด้วยเส้นโค้ง"
+
+#, python-brace-format
+msgid "{kbd}`G`"
+msgstr ""
+
+msgid ""
+"Move the selected knots along their own mesh. A knot never changes mesh: "
+"to move one onto another mesh, delete it and draw it there"
+msgstr ""
+"ขยับ knot ที่เลือกไปตามผิวเมชของมัน knot ไม่ย้ายเมช (จะย้ายไปอีกเมช "
+"ให้ลบแล้ววาดใหม่ที่นั่น)"
+
+#, python-brace-format
+msgid "{kbd}`X`"
+msgstr ""
+
+msgid "Delete the selected knots"
+msgstr "ลบ knot ที่เลือก"
+
+#, python-brace-format
+msgid "{kbd}`M`"
+msgstr ""
+
+msgid "Merge the selected knots (At Center, At Last)"
+msgstr "รวม knot ที่เลือก (At Center, At Last)"
+
+#, python-brace-format
+msgid "{kbd}`V`"
+msgstr ""
+
+msgid "Knot type: **Auto**, **Smooth**, **Sharp**"
+msgstr "ชนิดของ knot: **Auto**, **Smooth**, **Sharp**"
+
+#, python-brace-format
+msgid "{kbd}`F2`"
+msgstr ""
+
+msgid "Name the active knot (it takes the name when you leave Edit Mode)"
+msgstr "ตั้งชื่อ knot ที่ active (ชื่อจะใช้ตอนออกจาก Edit Mode)"
+
+#, python-brace-format
+msgid "{kbd}`B`, {kbd}`C`, {kbd}`L`"
+msgstr ""
+
+msgid "Box, circle and linked select"
+msgstr "เลือกแบบกล่อง วงกลม และเลือกที่ต่อกัน"
+
+#, python-brace-format
+msgid "{kbd}`A`, {kbd}`Alt-A`"
+msgstr ""
+
+msgid "Select all, select none (knots and bones together)"
+msgstr "เลือกทั้งหมด ไม่เลือกเลย (knot และ bone พร้อมกัน)"
+
+#, python-brace-format
+msgid ""
+"{kbd}`Ctrl-I`, {kbd}`Ctrl-L`, {kbd}`Ctrl-NumpadPlus` / {kbd}`Ctrl-"
+"NumpadMinus`, {kbd}`Shift-Ctrl-M`"
+msgstr ""
+
+msgid "Invert, select linked, more and less, select mirror"
+msgstr "กลับการเลือก เลือกที่ต่อกัน เลือกเพิ่ม / ลด เลือกฝั่งมิเรอร์"
+
+#, python-brace-format
+msgid "{kbd}`NumpadPeriod`"
+msgstr ""
+
+msgid "Frame the selected knots"
+msgstr "ซูมไปที่ knot ที่เลือก"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-Z`, {kbd}`Shift-Ctrl-Z`"
+msgstr ""
+
+msgid "Blender's undo and redo; each edit is one step named \"Curvenet: ...\""
+msgstr ""
+"undo และ redo ของ Blender: ทุกการแก้เป็นหนึ่งขั้น ชื่อขึ้นต้นด้วย "
+"\"Curvenet: ...\""
+
+msgid ""
+"The status bar shows the keys of what you are doing, the number of knots "
+"selected and, when the net has a problem, the problem in one sentence."
+msgstr ""
+"แถบสถานะแสดงปุ่มของสิ่งที่กำลังทำ จำนวน knot ที่เลือก และเมื่อเน็ตมีปัญหา"
+" จะบอกปัญหาเป็นประโยคเดียว"
+
+msgid "The Curvenet Knots menu"
+msgstr "เมนู Curvenet Knots"
+
+#, python-brace-format
+msgid ""
+"Select knots and press {kbd}`RMB` (or {kbd}`W`) with the Curvenet tool: "
+"**Subdivide**, **Duplicate**, **Extrude**, **Join**, **Merge**, **Knot "
+"Type**, **Reset Tangent Handles**, **Break Knots**, **Symmetrize**, "
+"**Snap to Hole Edge**, **Bone Collections**, **Delete**."
+msgstr ""
+"เลือก knot แล้วกด {kbd}`RMB` (หรือ {kbd}`W`) ขณะใช้เครื่องมือ Curvenet: "
+"**Subdivide**, **Duplicate**, **Extrude**, **Join**, **Merge**, **Knot "
+"Type**, **Reset Tangent Handles**, **Break Knots**, **Symmetrize**, "
+"**Snap to Hole Edge**, **Bone Collections**, **Delete**."
+
+#, python-brace-format
+msgid ""
+"**Subdivide** adds a knot in the middle of each selected curve (a curve "
+"whose two knots are selected). {kbd}`F9` sets the **Number of Cuts**."
+msgstr ""
+"**Subdivide** เพิ่ม knot กลางเส้นโค้งที่เลือก (เส้นที่เลือก knot "
+"ทั้งสองปลาย) กด {kbd}`F9` เพื่อตั้ง **Number of Cuts**"
+
+#, python-brace-format
+msgid ""
+"**Duplicate** copies the selected knots and the curves between them. The "
+"copies follow the mouse: click to place them, {kbd}`Esc` to take them "
+"back."
+msgstr ""
+"**Duplicate** ทำสำเนา knot ที่เลือกพร้อมเส้นระหว่างกัน สำเนาตามเมาส์ "
+"คลิกเพื่อวาง กด {kbd}`Esc` เพื่อยกเลิก"
+
+msgid "With a select tool"
+msgstr "ใช้เครื่องมือเลือกแทน"
+
+msgid ""
+"With a **select tool** active (Select Box, Tweak, Select Circle, Select "
+"Lasso, or a transform tool), the mouse selects and moves knots as it does"
+" bones. Only the Curvenet tool draws."
+msgstr ""
+"ถ้าใช้ **select tool** (Select Box, Tweak, Select Circle, Select Lasso "
+"หรือเครื่องมือ transform) เมาส์จะเลือกและขยับ knot ได้เหมือน bone "
+"มีแค่เครื่องมือ Curvenet ที่วาดได้"
+
+#, python-brace-format
+msgid ""
+"Select it and let go of the bones ({kbd}`Shift` toggles it and leaves the"
+" bones)"
+msgstr "เลือก knot และปล่อย bone ({kbd}`Shift` สลับการเลือก knot และไม่แตะ bone)"
+
+msgid "Select the shortest way over the curves, as with the Curvenet tool"
+msgstr "เลือกทางสั้นที่สุดตามเส้นโค้ง เหมือนเครื่องมือ Curvenet"
+
+#, python-brace-format
+msgid ""
+"Move it along the face (the knots selected with it move too); {kbd}`Esc` "
+"or a right click cancels"
+msgstr ""
+"ขยับไปตามผิวหน้า (knot ที่เลือกอยู่ขยับไปด้วย) กด {kbd}`Esc` "
+"หรือคลิกขวาเพื่อยกเลิก"
+
+msgid "Drag from empty space"
+msgstr "ลากจากที่ว่าง"
+
+#, python-brace-format
+msgid ""
+"The tool's own gesture picks knots **and** bones: a box, a lasso or a "
+"circle ({kbd}`Shift` adds, {kbd}`Ctrl` takes away)"
+msgstr ""
+"การลากตามแบบของเครื่องมือเลือก knot **และ** bone ทั้งคู่: กล่อง ลาสโซ "
+"หรือวงกลม ({kbd}`Shift` เพิ่ม, {kbd}`Ctrl` ลด)"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-RMB` drag"
+msgstr "{kbd}`Ctrl-RMB` ลาก"
+
+msgid "A lasso that picks knots and bones, with any select tool"
+msgstr "ลาสโซที่เลือกทั้ง knot และ bone ใช้ได้กับทุกเครื่องมือเลือก"
+
+#, python-brace-format
+msgid "{kbd}`LMB` on empty space"
+msgstr "{kbd}`LMB` บนที่ว่าง"
+
+msgid ""
+"Lets go of the knots and is Blender's click on the bones. A click on the "
+"face never adds a knot"
+msgstr ""
+"ปล่อย knot และทำงานเป็นการคลิกของ Blender บน bone การคลิกบนหน้าไม่เพิ่ม "
+"knot"
+
+msgid ""
+"With **Annotate**, **Measure**, the **3D Cursor** or any other tool that "
+"keeps its click, the mouse is Blender's."
+msgstr ""
+"กับ **Annotate**, **Measure**, **3D Cursor** "
+"หรือเครื่องมืออื่นที่ใช้คลิกของตัวเอง เมาส์เป็นของ Blender ตามปกติ"
+
+#, python-brace-format
+msgid ""
+"Under every tool, {kbd}`G` {kbd}`X` {kbd}`E` {kbd}`F` {kbd}`M` {kbd}`V` "
+"{kbd}`F2` {kbd}`NumpadPeriod` act on selected knots. When an edit bone is"
+" selected, the keys Blender also uses on bones ({kbd}`G`, {kbd}`X`, "
+"{kbd}`Delete`, {kbd}`E`, {kbd}`M`, {kbd}`F`, {kbd}`V`, {kbd}`F2`) go to "
+"the bones, so {kbd}`A` then {kbd}`X` deletes bones and never the net."
+msgstr ""
+"ไม่ว่าใช้เครื่องมือไหน ปุ่ม {kbd}`G` {kbd}`X` {kbd}`E` {kbd}`F` {kbd}`M` "
+"{kbd}`V` {kbd}`F2` {kbd}`NumpadPeriod` ทำกับ knot ที่เลือกอยู่ แต่ถ้ามี "
+"edit bone ถูกเลือก ปุ่มที่ Blender ใช้กับ bone ด้วย ({kbd}`G`, {kbd}`X`, "
+"{kbd}`Delete`, {kbd}`E`, {kbd}`M`, {kbd}`F`, {kbd}`V`, {kbd}`F2`) จะไปที่"
+" bone ดังนั้น {kbd}`A` แล้ว {kbd}`X` จะลบ bone และไม่ลบเน็ต"
+
+msgid "Snap and Auto Merge"
+msgstr "Snap และ Auto Merge"
+
+msgid ""
+"**Snap:** with a chain open, a click within 20 pixels of a knot joins it "
+"instead of adding one beside it. The active knot is left out, so the next"
+" knot can still be placed near it. A green disc marks the knot under the "
+"cursor."
+msgstr ""
+"**Snap:** ขณะเส้นยังเปิด คลิกในระยะ 20 พิกเซลจาก knot จะต่อเข้ากับ knot "
+"นั้น แทนการเพิ่มอีกตัวข้าง ๆ (knot ที่ active ไม่นับ จึงวาง knot "
+"ถัดไปใกล้มันได้) วงกลมสีเขียวบอก knot ใต้เมาส์"
+
+#, python-brace-format
+msgid ""
+"**Auto Merge** is Blender's own toggle (the one in mesh Edit Mode, off by"
+" default). It is in the Curvenet tool's settings in the header and in "
+"{menuselection}`Armature --> Curvenet`. With it on, a knot you drop "
+"within 12 pixels of another merges into the one that did not move. Its "
+"curves are kept. The move and the merge are one undo step."
+msgstr ""
+"**Auto Merge** คือสวิตช์ของ Blender เอง (ตัวเดียวกับใน Edit Mode ของเมช "
+"ปิดเป็นค่าเริ่มต้น) อยู่ในการตั้งค่าของเครื่องมือ Curvenet ที่หัววิวพอร์ต"
+" และใน {menuselection}`Armature --> Curvenet` เมื่อเปิด knot "
+"ที่ปล่อยในระยะ 12 พิกเซลจาก knot อื่นจะรวมเข้ากับตัวที่ไม่ได้ขยับ "
+"เส้นโค้งของมันยังอยู่ การขยับและการรวมเป็น undo ขั้นเดียว"
+
+msgid ""
+"Two knots moved too close for the bind are named in the status bar, with "
+"Auto Merge on or off."
+msgstr ""
+"ถ้าขยับ knot สองตัวชิดกันเกินกว่าที่ไบนด์ได้ แถบสถานะจะบอกชื่อ ไม่ว่า "
+"Auto Merge จะเปิดหรือปิด"
+
+msgid "Mirror"
+msgstr "มิเรอร์"
+
+msgid "The armature's **X-Axis Mirror** draws both sides at once."
+msgstr "**X-Axis Mirror** ของ armature วาดทั้งสองฝั่งพร้อมกัน"
+
+#, python-brace-format
+msgid ""
+"{menuselection}`Armature --> Curvenet --> Symmetrize Curvenet` copies the"
+" selected knots and their curves to the other side. An existing twin is "
+"reused. Blender's own Symmetrize keeps doing the bones."
+msgstr ""
+"{menuselection}`Armature --> Curvenet --> Symmetrize Curvenet` คัดลอก "
+"knot ที่เลือกและเส้นโค้งระหว่างกันไปอีกฝั่ง ถ้ามี knot "
+"คู่อยู่แล้วจะใช้ตัวเดิม Symmetrize ของ Blender ยังทำกับ bone ตามเดิม"
+
+msgid ""
+"The mirror plane is the **rig's local X = 0**, the plane Blender mirrors "
+"the bones across. A face modelled off the rig's centre mirrors where the "
+"bones would, not about its own shape."
+msgstr ""
+"ระนาบมิเรอร์คือ **local X = 0 ของริก** ระนาบเดียวกับที่ Blender มิเรอร์ "
+"bone หน้าที่โมเดลไว้ไม่ตรงกลางริกจะมิเรอร์ตามที่ bone จะมิเรอร์ "
+"ไม่ใช่ตามรูปทรงหน้า"
+
+msgid ""
+"**Twins are recorded.** When X-Axis Mirror, extrude or Symmetrize makes a"
+" twin, the pair is saved with the net and survives undo and reload. A "
+"knot moved a little off its mirror place keeps its twin; the pair is "
+"dropped when a knot moves more than 2 mesh edges from its mirror place, "
+"or is deleted."
+msgstr ""
+"**คู่ (twin) ถูกจดไว้** เมื่อ X-Axis Mirror, extrude หรือ Symmetrize "
+"สร้างคู่ คู่นั้นถูกบันทึกไปกับเน็ตและอยู่รอดผ่าน undo และการโหลดไฟล์ใหม่ "
+"knot ที่ขยับออกจากตำแหน่งมิเรอร์เล็กน้อยยังเก็บคู่ไว้ คู่จะหลุดเมื่อ knot"
+" ขยับเกิน 2 ขอบเมชจากตำแหน่งมิเรอร์ หรือถูกลบ"
+
+msgid ""
+"A knot with no recorded twin finds one by position, so a sculpted face "
+"that is not exactly symmetric keeps its twins. If two knots are equally "
+"near, nothing is guessed: the status bar reads \"Knot N has two possible "
+"twins on the other side: move one of them apart, then try again.\""
+msgstr ""
+"knot ที่ไม่มีคู่ที่จดไว้ จะหาคู่จากตำแหน่ง "
+"หน้าที่ปั้นไม่สมมาตรเป๊ะก็ยังจับคู่ได้ ถ้ามีสองตัวที่ใกล้เท่ากัน Curvenet"
+" จะไม่เดา แถบสถานะบอกว่า \"Knot N has two possible twins on the other "
+"side: move one of them apart, then try again.\""
+
+msgid "The centre line"
+msgstr "เส้นกลาง"
+
+msgid ""
+"With X-Axis Mirror on, the tool draws the centre line (the rig's X = 0) "
+"in light blue and treats it like a Mirror modifier with Clipping and "
+"Merge on:"
+msgstr ""
+"เมื่อเปิด X-Axis Mirror เครื่องมือจะวาดเส้นกลาง (X = 0 ของริก) "
+"เป็นสีฟ้าอ่อน และทำตัวเหมือน Mirror modifier ที่เปิด Clipping และ Merge:"
+
+msgid ""
+"A knot added, moved or welded within 10 pixels of the centre line lands "
+"exactly on it and is its own twin. You do not need to place a centre knot"
+" carefully by hand."
+msgstr ""
+"knot ที่เพิ่ม ขยับ หรือเชื่อม ในระยะ 10 พิกเซลจากเส้นกลาง "
+"จะไปอยู่บนเส้นพอดี และเป็นคู่ของตัวเอง ไม่ต้องวาง knot "
+"กลางอย่างระวังด้วยมือ"
+
+msgid ""
+"A centre knot stays on the line while you move it. A side knot stops at "
+"the line and cannot cross it."
+msgstr "knot กลางอยู่บนเส้นตลอดเวลาที่ขยับ knot ข้างจะหยุดที่เส้นและข้ามไม่ได้"
+
+msgid ""
+"A knot and its twin that both land on the line become one knot, in the "
+"same undo step."
+msgstr "knot กับคู่ที่ไปอยู่บนเส้นทั้งคู่จะรวมเป็นตัวเดียวในขั้น undo เดียวกัน"
+
+msgid "With X-Axis Mirror off, nothing snaps to the line."
+msgstr "ปิด X-Axis Mirror แล้วไม่มีอะไรดูดเข้าเส้น"
+
+msgid "Lids"
+msgstr "เปลือกตา"
+
+#, python-brace-format
+msgid ""
+"Draw a loop round the eye, select its knots and run "
+"{menuselection}`Armature --> Curvenet --> Snap to Hole Edge`. The knots "
+"move one ring of polygons out from the socket, so the lid curve has mesh "
+"on both sides."
+msgstr ""
+"วาดวงรอบตา เลือก knot ของมัน แล้วใช้ {menuselection}`Armature --> "
+"Curvenet --> Snap to Hole Edge` knot "
+"จะย้ายไปอยู่ห่างจากเบ้าตาออกมาหนึ่งวงของโพลิกอน "
+"ทำให้เส้นเปลือกตามีเมชทั้งสองด้าน"
+
+#, python-brace-format
+msgid ""
+"Press {kbd}`F9` to change **Rings**: 1 is the default; 0 puts them on the"
+" rim itself."
+msgstr "กด {kbd}`F9` เพื่อเปลี่ยน **Rings**: 1 คือค่าเริ่มต้น, 0 วางบนขอบเบ้าพอดี"
+
+msgid ""
+"The snap stays on the knots' own part of the mesh: it never lands on an "
+"eyeball inside the face object."
+msgstr ""
+"การดูดอยู่บนส่วนของเมชที่ knot อยู่เท่านั้น ไม่ไปลงบนลูกตาที่อยู่ใน "
+"object หน้า"
+
+msgid "8 to 16 knots per lid, one ring out, bind well."
+msgstr "เปลือกตาละ 8 ถึง 16 knot ออกมาหนึ่งวง ไบนด์ได้ดี"
+
+msgid ""
+"Close-up of an eye in the rig's Edit Mode: a lid loop of knots one ring "
+"out from the socket, inside a larger loop round the eye."
+msgstr ""
+"ภาพใกล้ของตาใน Edit Mode ของริก: วงเปลือกตาของ knot "
+"ที่ออกมาหนึ่งวงจากเบ้าตา อยู่ในวงที่ใหญ่กว่ารอบตา"
+
+msgid ""
+"A lid loop one ring out from the socket, inside an outer loop round the "
+"eye."
+msgstr "วงเปลือกตาที่ออกมาหนึ่งวงจากเบ้าตา อยู่ในวงนอกรอบตา"
+
+msgid "Change what an action did"
+msgstr "แก้สิ่งที่คำสั่งเพิ่งทำ"
+
+#, python-brace-format
+msgid ""
+"**Snap to Hole Edge** (Rings), **Merge Knots** (At Center, At Last), "
+"**Knot Type** (Auto, Smooth, Sharp), **Subdivide** (Number of Cuts) and "
+"**Symmetrize Curvenet** can be adjusted after the fact with Adjust Last "
+"Operation ({kbd}`F9`, or the panel at the bottom left of the view)."
+msgstr ""
+"**Snap to Hole Edge** (Rings), **Merge Knots** (At Center, At Last), "
+"**Knot Type** (Auto, Smooth, Sharp), **Subdivide** (Number of Cuts) และ "
+"**Symmetrize Curvenet** ปรับใหม่ได้ภายหลังด้วย Adjust Last Operation "
+"({kbd}`F9` หรือแผงที่มุมซ้ายล่างของวิว)"
+
+msgid "What makes a good net"
+msgstr "เน็ตที่ดี"
+
+msgid ""
+"**A closed outer loop** round the region the net moves. The face outside "
+"it stays still. Without one, the bind moves only about 4 rings of the "
+"face round the curves."
+msgstr ""
+"**วงปิดด้านนอก** ล้อมพื้นที่ที่เน็ตจะขยับ หน้าที่อยู่นอกวงจะอยู่นิ่ง "
+"ถ้าไม่มีวงปิด การไบนด์จะขยับหน้าแค่ราว 4 วงรอบเส้นโค้ง"
+
+msgid ""
+"**Lip loops and spokes:** a loop on the lip line, one on the edge of the "
+"mouth area, spokes between them at the corners and the middles."
+msgstr ""
+"**วงริมฝีปากและซี่:** วงหนึ่งบนแนวริมฝีปาก อีกวงที่ขอบพื้นที่ปาก "
+"และซี่เชื่อมระหว่างสองวงที่มุมปากและกลางปาก"
+
+msgid ""
+"**Room:** knots at least 2 mesh edges apart, curves at least 1 edge "
+"apart. A curve finer than the mesh cannot work."
+msgstr ""
+"**เว้นระยะ:** knot ห่างกันอย่างน้อย 2 ขอบเมช เส้นโค้งห่างกันอย่างน้อย 1 "
+"ขอบ เส้นโค้งที่ละเอียดกว่าเมชใช้ไม่ได้"
+
+msgid "**Curves meet at knots.** Put a knot wherever two curves cross."
+msgstr "**เส้นโค้งมาเจอกันที่ knot** ตรงที่เส้นโค้งสองเส้นตัดกันให้วาง knot ไว้"
+
+msgid ""
+"**Lid loops one ring out** from the socket's rim (Snap to Hole Edge, "
+"Rings 1)."
+msgstr "**วงเปลือกตาออกมาหนึ่งวง** จากขอบเบ้า (Snap to Hole Edge, Rings 1)"
+
+msgid ""
+"**Corners that are not too narrow.** A narrow corner can pop on a big "
+"pose (see [Known issues](../help/known-issues.md#the-face-as-it-moves))."
+msgstr ""
+"**มุมไม่แคบเกินไป** มุมที่แคบมากอาจกระโดดในโพสใหญ่ (ดู "
+"[ปัญหาที่รู้แล้ว](../help/known-issues.md#the-face-as-it-moves))"
+
+msgid ""
+"**Symmetric** where the face is: draw with X-Axis Mirror on, or "
+"Symmetrize."
+msgstr "**สมมาตร** ในที่ที่หน้าสมมาตร: วาดโดยเปิด X-Axis Mirror หรือใช้ Symmetrize"
+
+msgid ""
+"The marks the net shows while you draw are explained in "
+"[Checking](checking.md)."
+msgstr "เครื่องหมายที่เน็ตแสดงระหว่างวาดอธิบายไว้ใน [การตรวจ](checking.md)"
+

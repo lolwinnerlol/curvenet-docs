@@ -1,0 +1,154 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Installation"
+msgstr "ติดตั้ง"
+
+msgid "Requirements"
+msgstr "สิ่งที่ต้องมี"
+
+msgid "**Blender 5.1.** This beta is tested on Blender 5.1."
+msgstr "**Blender 5.1** รุ่นเบต้านี้ทดสอบบน Blender 5.1"
+
+msgid ""
+"**A character with an armature.** Auto-Rig Pro, Rigify or your own rig "
+"all work."
+msgstr "**ตัวละครที่มี armature** จะเป็น Auto-Rig Pro, Rigify หรือริกที่ทำเองก็ได้"
+
+msgid "**A face mesh** deformed by that armature, or any mesh you want to rig."
+msgstr "**เมชหน้า** ที่ armature นั้นเป็นตัวขยับ หรือเมชใดก็ได้ที่จะริก"
+
+msgid "Riggers and animators install the same zip."
+msgstr "ริกเกอร์และแอนิเมเตอร์ใช้ไฟล์ zip เดียวกัน"
+
+msgid "Install"
+msgstr "ติดตั้ง"
+
+#, python-brace-format
+msgid "Open {menuselection}`Edit --> Preferences --> Get Extensions`."
+msgstr "เปิด {menuselection}`Edit --> Preferences --> Get Extensions`"
+
+msgid ""
+"Open the drop-down menu at the top right and choose **Install from "
+"Disk...**."
+msgstr "กดเมนูลูกศรที่มุมขวาบน แล้วเลือก **Install from Disk...**"
+
+msgid "Pick the Curvenet zip you were sent. Leave it zipped."
+msgstr "เลือกไฟล์ zip ของ Curvenet ที่ได้รับมา ไม่ต้องแตกไฟล์"
+
+msgid "Make sure Curvenet is ticked in the list."
+msgstr "ดูว่ามีเครื่องหมายถูกหน้า Curvenet ในรายการ"
+
+msgid "You can also drag the zip onto Blender's window and confirm."
+msgstr "อีกวิธีหนึ่ง: ลากไฟล์ zip ไปวางในหน้าต่าง Blender แล้วกดยืนยัน"
+
+msgid "Where to find it"
+msgstr "Curvenet อยู่ตรงไหน"
+
+msgid "Curvenet adds no panel of its own. It lives in Blender's own places:"
+msgstr "Curvenet ไม่มีพาเนลของตัวเอง ทุกอย่างอยู่ในที่ของ Blender เอง:"
+
+msgid "Place"
+msgstr "ที่"
+
+msgid "What is there"
+msgstr "สิ่งที่อยู่ตรงนั้น"
+
+msgid "The toolbar in the rig's Edit Mode"
+msgstr "แถบเครื่องมือ (toolbar) ใน Edit Mode ของริก"
+
+msgid "The **Curvenet** tool, to draw knots and curves"
+msgstr "เครื่องมือ **Curvenet** สำหรับวาด knot และเส้นโค้ง"
+
+#, python-brace-format
+msgid "{menuselection}`Armature --> Curvenet` (the rig's Edit Mode)"
+msgstr "{menuselection}`Armature --> Curvenet` (Edit Mode ของริก)"
+
+msgid ""
+"Draw Curvenet, Knot Type, Merge Knots, Symmetrize Curvenet, Snap to Hole "
+"Edge, Bind, Unbind, Problems"
+msgstr ""
+
+#, python-brace-format
+msgid "{menuselection}`Pose --> Curvenet` (Pose Mode)"
+msgstr "{menuselection}`Pose --> Curvenet` (Pose Mode)"
+
+msgid "Test Poses, Bake to Shape Keys, Record and Clear Driven Pose, Bind, Unbind"
+msgstr ""
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-P` and {kbd}`Alt-P` in Object Mode"
+msgstr "{kbd}`Ctrl-P` และ {kbd}`Alt-P` ใน Object Mode"
+
+msgid "**With Curvenet** binds; **Clear Curvenet** unbinds"
+msgstr "**With Curvenet** ใช้ไบนด์ และ **Clear Curvenet** ใช้เลิกไบนด์"
+
+#, python-brace-format
+msgid "{menuselection}`Overlays --> Bones --> Curvenet`"
+msgstr ""
+
+msgid "Show or hide one character's knots"
+msgstr "เปิดหรือซ่อน knot ของตัวละครหนึ่งตัว"
+
+#, python-brace-format
+msgid "{menuselection}`Properties --> Bone`"
+msgstr ""
+
+msgid ""
+"The **Curvenet Knot** box: colour, wire width, name and Hide of the "
+"selected knots"
+msgstr "กล่อง **Curvenet Knot**: สี ความหนาเส้น ชื่อ และ Hide ของ knot ที่เลือก"
+
+#, python-brace-format
+msgid "{menuselection}`File --> Export`"
+msgstr ""
+
+msgid "**Alembic for Curvenet** and **Universal Scene Description for Curvenet**"
+msgstr ""
+
+msgid "Every menu entry is listed in [Menus](../reference/menus.md)."
+msgstr "รายการครบทุกเมนูอยู่ที่ [เมนูทั้งหมด](../reference/menus.md)"
+
+msgid "Update"
+msgstr "อัปเดต"
+
+msgid ""
+"Install the new zip the same way. Your bound characters keep their nets, "
+"knots and keys."
+msgstr "ติดตั้งไฟล์ zip ใหม่ด้วยวิธีเดิม ตัวละครที่ไบนด์ไว้แล้วยังมีเน็ต knot และคีย์ครบ"
+
+msgid ""
+"If a new version changes how the bind is made, each bound mesh reads "
+"**Changed since Bind** once. It keeps playing as before until you bind it"
+" again, and a rebind keeps every knot's name and keys."
+msgstr "ถ้ารุ่นใหม่เปลี่ยนวิธีไบนด์ เมชที่ไบนด์ไว้จะขึ้นว่า **Changed since Bind** หนึ่งครั้ง เมชยังเล่นแบบเดิมจนกว่าจะไบนด์ใหม่ และการไบนด์ใหม่เก็บชื่อและคีย์ของ knot ไว้ครบ"
+
+msgid "Uninstall"
+msgstr "ถอนการติดตั้ง"
+
+#, python-brace-format
+msgid ""
+"Untick or remove Curvenet in {menuselection}`Edit --> Preferences --> Get"
+" Extensions`. Files keep playing: the face's deformation is saved in the "
+"file and needs no add-on. Without the add-on you cannot click knots, draw"
+" or bind."
+msgstr "เอาเครื่องหมายถูกออก หรือลบ Curvenet ใน {menuselection}`Edit --> Preferences --> Get Extensions` ไฟล์งานยังเล่นได้ตามเดิม เพราะการเสียรูปของหน้าบันทึกอยู่ในไฟล์และไม่ต้องใช้ส่วนเสริม แต่ถ้าไม่มีส่วนเสริม จะคลิก knot วาด หรือไบนด์ไม่ได้"
+

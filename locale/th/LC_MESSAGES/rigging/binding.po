@@ -1,0 +1,327 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Binding"
+msgstr "ไบนด์"
+
+msgid ""
+"Binding attaches the net to the face. After it, moving a knot moves the "
+"face."
+msgstr "การไบนด์ผูกเน็ตเข้ากับหน้า หลังไบนด์ ขยับ knot แล้วหน้าจะขยับตาม"
+
+msgid "Bind with Ctrl+P"
+msgstr "ไบนด์ด้วย Ctrl+P"
+
+msgid ""
+"In Object Mode select the face (and any brows or lashes), then the rig "
+"**last**."
+msgstr "ใน Object Mode เลือกหน้า (และคิ้วหรือขนตา) แล้วเลือกริก **เป็นตัวสุดท้าย**"
+
+#, python-brace-format
+msgid ""
+"Press {kbd}`Ctrl-P` and choose **With Curvenet**. The same entry is in "
+"{menuselection}`Object --> Parent`."
+msgstr "กด {kbd}`Ctrl-P` แล้วเลือก **With Curvenet** (มีอยู่ใน {menuselection}`Object --> Parent` ด้วย)"
+
+msgid ""
+"Each selected mesh that has knots is bound first. Every other selected "
+"object then gets a layer of its own and follows the bound mesh nearest it"
+" ([Brows, lashes and other objects](other-objects.md)). It is all one "
+"undo step."
+msgstr "เมชที่เลือกและมี knot จะถูกไบนด์ก่อน แล้ว object อื่นที่เลือกไว้จะได้ชั้นของตัวเอง และตามเมชที่ไบนด์แล้วซึ่งอยู่ใกล้ที่สุด ([คิ้ว ขนตา และวัตถุอื่น](other-objects.md)) ทั้งหมดเป็น undo ขั้นเดียว"
+
+msgid "A mesh with no parent is parented to the rig, keeping its place."
+msgstr "เมชที่ไม่มีพาเรนต์จะถูกพาเรนต์เข้ากับริก โดยอยู่ที่เดิม"
+
+msgid ""
+"A bind that takes long holds Blender until it is done, as With Automatic "
+"Weights does."
+msgstr "การไบนด์ที่ใช้เวลานานจะทำให้ Blender รอจนเสร็จ เหมือน With Automatic Weights"
+
+#, python-brace-format
+msgid ""
+"{kbd}`Alt-P` > **Clear Curvenet** undoes it: the selected meshes are "
+"unbound (the net, its bones and keys stay) and the other objects lose "
+"their layer."
+msgstr "{kbd}`Alt-P` > **Clear Curvenet** ยกเลิก: เมชที่เลือกเลิกไบนด์ (เน็ต bone และคีย์ยังอยู่) และ object อื่นเสียชั้นของตัวเองไป"
+
+msgid "Bind from the menus"
+msgstr "ไบนด์จากเมนู"
+
+#, python-brace-format
+msgid ""
+"**Bind** is also in {menuselection}`Armature --> Curvenet` (Edit Mode) "
+"and {menuselection}`Pose --> Curvenet` (Pose Mode)."
+msgstr "**Bind** อยู่ใน {menuselection}`Armature --> Curvenet` (Edit Mode) และ {menuselection}`Pose --> Curvenet` (Pose Mode) ด้วย"
+
+msgid ""
+"**Each mesh binds its own part of the net:** the curves whose two knots "
+"are both on it."
+msgstr "**แต่ละเมชไบนด์ส่วนของตัวเอง** คือเส้นโค้งที่ knot ทั้งสองปลายอยู่บนเมชนั้น"
+
+msgid ""
+"**Bind** binds every mesh that has curves and is not up to date. A mesh "
+"with knots but no curve of its own has nothing to bind; the report says "
+"so."
+msgstr "**Bind** ไบนด์ทุกเมชที่มีเส้นโค้งและยังไม่เป็นปัจจุบัน เมชที่มี knot แต่ไม่มีเส้นโค้งของตัวเองไม่มีอะไรให้ไบนด์ รายงานจะบอกไว้"
+
+msgid ""
+"A row of the **Meshes** menu (the first line of the Curvenet menus) binds"
+" that one mesh."
+msgstr "แถวหนึ่งในเมนู **Meshes** (บรรทัดแรกของเมนู Curvenet) ไบนด์เมชนั้นเมชเดียว"
+
+msgid "**Unbind** unbinds every bound mesh. The net stays drawn."
+msgstr "**Unbind** เลิกไบนด์ทุกเมชที่ไบนด์อยู่ เน็ตยังแสดงอยู่"
+
+msgid ""
+"A quick bind (the mesh's last bind took under 3 seconds, or it has 40 "
+"knots or fewer) runs at once. A slow one runs [in the background](#in-"
+"the-background)."
+msgstr "ไบนด์เร็ว (ครั้งก่อนใช้ไม่ถึง 3 วินาที หรือมี knot ไม่เกิน 40 ตัว) ทำทันที ไบนด์ช้าทำ [เบื้องหลัง](#in-the-background)"
+
+msgid "A refused bind changes nothing and says what to fix."
+msgstr "การไบนด์ที่ถูกปฏิเสธไม่เปลี่ยนอะไร และบอกว่าต้องแก้อะไร"
+
+msgid "Leaving Edit Mode"
+msgstr "ออกจาก Edit Mode"
+
+#, python-brace-format
+msgid ""
+"Once a mesh has been bound, leaving the rig's Edit Mode ({kbd}`Tab`, or "
+"{kbd}`Ctrl-Tab` to Pose Mode) decides for you, mesh by mesh:"
+msgstr "หลังไบนด์เมชแล้ว การออกจาก Edit Mode ของริก ({kbd}`Tab` หรือ {kbd}`Ctrl-Tab` ไป Pose Mode) จะตัดสินให้ทีละเมช:"
+
+msgid "Case"
+msgstr "กรณี"
+
+msgid "What happens"
+msgstr "ผล"
+
+msgid "The mesh's part of the net did not change, or the mesh was never bound"
+msgstr "ส่วนของเน็ตบนเมชนั้นไม่ได้เปลี่ยน หรือเมชยังไม่เคยไบนด์"
+
+#, python-brace-format
+msgid ""
+"Nothing is bound for that mesh. A first bind is yours to press: Bind or "
+"{kbd}`Ctrl-P`"
+msgstr "ไม่ไบนด์เมชนั้น การไบนด์ครั้งแรกต้องกดเอง: Bind หรือ {kbd}`Ctrl-P`"
+
+msgid "The bind is quick"
+msgstr "ไบนด์เร็ว"
+
+msgid "It binds at once, as Bind does"
+msgstr "ไบนด์ทันที เหมือนกด Bind"
+
+msgid "The bind is slow and the net has an **error**"
+msgstr "ไบนด์ช้า และเน็ตมี **error**"
+
+#, python-brace-format
+msgid ""
+"The bind is held back. A popup \"Curvenet not bound\" names the first "
+"problem, and the old bind keeps playing. Fix the net, or bind anyway with"
+" {menuselection}`Armature --> Curvenet --> Bind`"
+msgstr "ไม่ไบนด์ ป๊อปอัป \"Curvenet not bound\" บอกปัญหาแรก และหน้ายังเล่นการไบนด์เดิม ให้แก้เน็ต หรือจะไบนด์ทั้งอย่างนั้นก็กด {menuselection}`Armature --> Curvenet --> Bind`"
+
+msgid "The bind is slow and the net has no error"
+msgstr "ไบนด์ช้า และเน็ตไม่มี error"
+
+msgid ""
+"It binds in the background: the status bar reads \"Binding Mouth: "
+"<stage>, Esc to cancel\", with a progress bar"
+msgstr "ไบนด์เบื้องหลัง แถบสถานะขึ้นว่า \"Binding Mouth: <stage>, Esc to cancel\" พร้อมแถบความคืบหน้า"
+
+msgid "In the background"
+msgstr "เบื้องหลัง"
+
+msgid ""
+"Keep working while it binds. The old bind plays until the new one is "
+"written."
+msgstr "ทำงานต่อได้ระหว่างที่ไบนด์ หน้าเล่นการไบนด์เดิมจนกว่าอันใหม่จะเขียนเสร็จ"
+
+#, python-brace-format
+msgid "{kbd}`Esc` cancels it. Nothing is written and the old bind stays."
+msgstr "{kbd}`Esc` ยกเลิก ไม่มีอะไรถูกเขียน และการไบนด์เดิมยังอยู่"
+
+msgid ""
+"It writes only when nothing is in Edit Mode and no move or box, circle or"
+" lasso select is running. Until then the status bar reads \"solved: leave"
+" Edit Mode to write it\"."
+msgstr "จะเขียนผลก็ต่อเมื่อไม่มีอะไรอยู่ใน Edit Mode และไม่มีการขยับหรือการเลือกแบบกล่อง วงกลม ลาสโซ่ค้างอยู่ ระหว่างนั้นแถบสถานะขึ้นว่า \"solved: leave Edit Mode to write it\""
+
+msgid ""
+"If the net or the face changes while it solves, nothing is written and it"
+" says \"bind again\"."
+msgstr "ถ้าเน็ตหรือหน้าเปลี่ยนระหว่างคำนวณ จะไม่เขียนอะไร และขึ้นว่า \"bind again\""
+
+msgid ""
+"One background bind runs at a time. A second one for another mesh is "
+"refused; Bind pressed again for the same mesh takes the running one over."
+msgstr "ไบนด์เบื้องหลังได้ทีละหนึ่งงาน งานที่สองของเมชอื่นจะถูกปฏิเสธ ส่วนกด Bind อีกครั้งกับเมชเดิมจะรับช่วงงานที่กำลังทำอยู่"
+
+msgid ""
+"**Unbind** while a bind of the same mesh runs cancels that bind first, "
+"then unbinds."
+msgstr "**Unbind** ขณะที่เมชเดียวกันกำลังไบนด์ จะยกเลิกงานนั้นก่อน แล้วจึงเลิกไบนด์"
+
+msgid "The finished bind is one undo step, \"Curvenet: Bind\"."
+msgstr "การไบนด์ที่เสร็จแล้วเป็น undo ขั้นเดียว ชื่อ \"Curvenet: Bind\""
+
+msgid "Bind settings"
+msgstr "ค่าการไบนด์"
+
+msgid ""
+"The Curvenet tool's settings (the tool header in the rig's Edit Mode, or "
+"the sidebar's **Tool** tab) hold the bind settings of the active knot's "
+"mesh, under **Bind Settings of <mesh>**. Each mesh has its own, so the "
+"face and the shirt can differ. The next bind of that mesh reads them; the"
+" defaults suit most faces."
+msgstr "การตั้งค่าของเครื่องมือ Curvenet (หัวเครื่องมือใน Edit Mode ของริก หรือแท็บ **Tool** ในแถบด้านข้าง) มีค่าการไบนด์ของเมชที่ knot active อยู่ ใต้หัวข้อ **Bind Settings of <mesh>** แต่ละเมชมีค่าของตัวเอง หน้ากับเสื้อจึงตั้งต่างกันได้ การไบนด์ครั้งถัดไปของเมชนั้นจะอ่านค่าเหล่านี้ ค่าเริ่มต้นเหมาะกับหน้าส่วนใหญ่"
+
+msgid "Setting"
+msgstr "ค่า"
+
+msgid "What it does"
+msgstr "ใช้ทำอะไร"
+
+msgid "**Binder**"
+msgstr ""
+
+msgid "How the bind is made: **Auto**, **Cut** or **Band**"
+msgstr "วิธีไบนด์: **Auto**, **Cut** หรือ **Band**"
+
+msgid "**Pockets**"
+msgstr ""
+
+msgid ""
+"A deep pocket behind a closed curve (a mouth bag) is held, so only a few "
+"rings inside it move. **Patch** turns the rule off"
+msgstr "ส่วนลึกหลังเส้นโค้งปิด (เช่น ถุงปาก) จะถูกยึดไว้ ให้ขยับแค่ไม่กี่วงด้านใน **Patch** ปิดกฎนี้"
+
+msgid "**Outer Edge**"
+msgstr ""
+
+msgid "How the region the net moves ends at its edge: hard or soft"
+msgstr "พื้นที่ที่เน็ตขยับสิ้นสุดที่ขอบอย่างไร: แข็งหรือนุ่ม"
+
+msgid "**Width**"
+msgstr ""
+
+msgid "How wide the soft edge is, when Outer Edge is Soft"
+msgstr "ความกว้างของขอบนุ่ม เมื่อ Outer Edge เป็น Soft"
+
+msgid "**Bind Shape**"
+msgstr ""
+
+msgid "Which shape the bind reads, when the mesh has shape keys"
+msgstr "การไบนด์อ่านรูปทรงไหน เมื่อเมชมี shape key"
+
+msgid "**Distance**"
+msgstr ""
+
+msgid ""
+"How near a knot of another mesh, or another mesh, must be to count as on "
+"this one. 0 is automatic: half the mesh's mean edge"
+msgstr "knot ของเมชอื่น หรือเมชอื่น ต้องอยู่ใกล้แค่ไหนจึงนับว่าอยู่บนเมชนี้ 0 คืออัตโนมัติ: ครึ่งหนึ่งของขอบเมชเฉลี่ย"
+
+msgid "**Follow Smoothing**"
+msgstr ""
+
+msgid ""
+"How smoothly this mesh follows the mesh it lies on. 0 is automatic: its "
+"own mean edge"
+msgstr "เมชนี้ตามเมชที่มันวางทับอยู่อย่างนุ่มแค่ไหน 0 คืออัตโนมัติ: ขอบเมชเฉลี่ยของมันเอง"
+
+msgid "Corrective Smooth"
+msgstr ""
+
+msgid ""
+"A new bind puts the Curvenet layer right after the rig's Armature "
+"modifier, so a Corrective Smooth below the Armature ends up below the "
+"layer and smooths the bones' and the knots' deformation together."
+msgstr "การไบนด์ใหม่วางชั้น Curvenet ถัดจาก Armature modifier ของริก Corrective Smooth ที่อยู่ใต้ Armature จึงไปอยู่ใต้ชั้นนั้นด้วย และเกลี่ยทั้งการขยับของ bone และของ knot"
+
+msgid ""
+"To smooth only the bones' deformation, drag the Corrective Smooth above "
+"the **Curvenet** modifier. Either order stays through every bind."
+msgstr "ถ้าอยากให้เกลี่ยเฉพาะการขยับของ bone ให้ลาก Corrective Smooth ขึ้นไปไว้เหนือ modifier **Curvenet** ลำดับที่เลือกไว้จะคงอยู่ทุกครั้งที่ไบนด์"
+
+#, python-format
+msgid ""
+"Below the layer, it also softens the knots' own poses (measured with the "
+"defaults on a test head: up to 62% of a lip corner knot's move), and the "
+"knot dots can hover above the face on a strong pose. Lower its Factor or "
+"Repeat if the poses read too soft."
+msgstr "ถ้าอยู่ใต้ชั้น Curvenet มันจะทำให้โพสของ knot อ่อนลงด้วย (วัดบนหัวทดสอบด้วยค่าเริ่มต้น: การขยับของ knot มุมปากหายไปได้ถึง 62%) และจุด knot อาจลอยเหนือหน้าในโพสแรง ๆ ถ้าโพสดูอ่อนเกินไป ให้ลด Factor หรือ Repeat ลง"
+
+msgid "Test Poses measures the layer only, not the smoothing."
+msgstr "**Test Poses** วัดเฉพาะชั้น Curvenet ไม่รวมการเกลี่ย"
+
+msgid "Rebind"
+msgstr "แก้แล้วไบนด์ใหม่"
+
+#, python-brace-format
+msgid ""
+"{kbd}`Tab` in, edit, {kbd}`Tab` out. Each knot carries an id: a rebind "
+"matches knots by id first, then by position, so a knot you move, even "
+"far, keeps its bone, its name and its keys."
+msgstr "{kbd}`Tab` เข้า แก้ {kbd}`Tab` ออก knot ทุกตัวมีรหัสประจำตัว การไบนด์ใหม่จับคู่ด้วยรหัสก่อน แล้วจึงด้วยตำแหน่ง knot ที่ขยับไป แม้ไกล ก็ยังเก็บ bone ชื่อ และคีย์ของมันไว้"
+
+#, python-brace-format
+msgid "A name given with {kbd}`F2` in Edit Mode is taken at the next bind."
+msgstr "ชื่อที่ตั้งด้วย {kbd}`F2` ใน Edit Mode จะถูกใช้ตอนไบนด์ครั้งถัดไป"
+
+msgid ""
+"A rebind that turns a knot's rest frame lists the knots it turned: keys "
+"made in shots on those knots now move them a little differently. Check "
+"those shots."
+msgstr "การไบนด์ใหม่ที่ทำให้กรอบพักของ knot หมุนไป จะบอกรายชื่อ knot เหล่านั้น คีย์ที่ทำไว้ในช็อตกับ knot เหล่านั้นจะขยับต่างไปเล็กน้อย ให้ตรวจช็อตเหล่านั้น"
+
+msgid ""
+"**Changed since Bind** is per mesh: a knot added on the shirt leaves the "
+"face Bound. A mesh not bound again keeps playing its old bind."
+msgstr "**Changed since Bind** เป็นรายเมช: เพิ่ม knot บนเสื้อแล้วหน้ายังเป็น Bound เมชที่ยังไม่ได้ไบนด์ใหม่เล่นการไบนด์เดิมไปก่อน"
+
+msgid "When the bind refuses"
+msgstr "เมื่อการไบนด์ไม่ยอม"
+
+msgid "Refused before anything is written:"
+msgstr "ถูกปฏิเสธก่อนเขียนอะไรลงไป:"
+
+msgid "The rig is in **Rest Position**. Switch it to Pose Position."
+msgstr "ริกอยู่ใน **Rest Position** ให้เปลี่ยนเป็น Pose Position"
+
+msgid ""
+"The face is disabled in viewports, or the rig's or the face's collection "
+"is excluded."
+msgstr "หน้าถูกปิดในวิวพอร์ต หรือ collection ของริกหรือของหน้าถูก exclude"
+
+msgid "A modifier that changes the vertex count sits above the Armature modifier."
+msgstr "modifier ที่เปลี่ยนจำนวน vertex อยู่เหนือ Armature modifier"
+
+msgid "Knots are too close (the **Same spot** or **Spacing** error)."
+msgstr "knot ชิดกันเกินไป (error **Same spot** หรือ **Spacing**)"
+
+msgid ""
+"The bind's report adds a sentence when the mesh is not in a collection "
+"with the rig: a shot that links the rig's collection would get the knots "
+"but not the mesh. Put both under one collection."
+msgstr "รายงานของการไบนด์จะเพิ่มอีกประโยคถ้าเมชไม่ได้อยู่ใน collection เดียวกับริก: ช็อตที่ลิงก์ collection ของริกจะได้ knot แต่ไม่ได้เมช ให้ใส่ทั้งสองไว้ใต้ collection เดียวกัน"
+

@@ -1,0 +1,20 @@
+{#- The language switch: the same page in the other language.
+    English is built at the site's root, every other language in a folder of its own ("th/"). -#}
+{%- set root = pathto('', 1) -%}
+{%- set current = language or 'en' -%}
+<div class="curvenet-language" aria-label="Language">
+  {%- for code, name in curvenet_languages %}
+    {%- if code == current %}
+      <span class="curvenet-language__current" lang="{{ code }}">{{ name }}</span>
+    {%- else %}
+      {%- if current == 'en' %}
+        {%- set href = root + code + '/' + pagename + '.html' %}
+      {%- elif code == 'en' %}
+        {%- set href = root + '../' + pagename + '.html' %}
+      {%- else %}
+        {%- set href = root + '../' + code + '/' + pagename + '.html' %}
+      {%- endif %}
+      <a class="curvenet-language__link" href="{{ href }}" lang="{{ code }}" hreflang="{{ code }}">{{ name }}</a>
+    {%- endif %}
+  {%- endfor %}
+</div>

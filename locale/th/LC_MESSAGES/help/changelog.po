@@ -1,0 +1,127 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Changelog"
+msgstr "บันทึกการเปลี่ยนแปลง"
+
+msgid "0.9.0 (beta)"
+msgstr "0.9.0 (เบต้า)"
+
+msgid "The first release of Curvenet as an add-on of its own, for beta clients."
+msgstr "รุ่นแรกของ Curvenet ในฐานะส่วนเสริมของตัวเอง สำหรับลูกค้าเบต้า"
+
+msgid "For riggers"
+msgstr "สำหรับริกเกอร์"
+
+#, python-brace-format
+msgid ""
+"**Draw in Blender's own places:** the **Curvenet** tool in the toolbar of"
+" the rig's Edit Mode. {kbd}`Ctrl-LMB` on the face to start; no setup "
+"first."
+msgstr "**วาดในที่ของ Blender:** เครื่องมือ **Curvenet** ในแถบเครื่องมือของ Edit Mode ของริก {kbd}`Ctrl-LMB` บนหน้าเพื่อเริ่ม ไม่ต้องตั้งค่าก่อน"
+
+#, python-brace-format
+msgid ""
+"**Bind as you parent:** {kbd}`Ctrl-P` > **With Curvenet** and "
+"{kbd}`Alt-P` > **Clear Curvenet**."
+msgstr "**ไบนด์แบบพาเรนต์:** {kbd}`Ctrl-P` > **With Curvenet** และ {kbd}`Alt-P` > **Clear Curvenet**"
+
+#, python-brace-format
+msgid ""
+"**Background binds:** a large net binds in the background when you leave "
+"Edit Mode, with a progress bar and {kbd}`Esc` to cancel."
+msgstr "**ไบนด์เบื้องหลัง:** เน็ตใหญ่ไบนด์เบื้องหลังเมื่อออกจาก Edit Mode พร้อมแถบความคืบหน้า และกด {kbd}`Esc` เพื่อยกเลิก"
+
+msgid ""
+"**One net per rig, on many meshes:** draw on the face, a shirt and the "
+"brows in one net; each mesh binds its own part."
+msgstr "**เน็ตเดียวต่อริก บนหลายเมช:** วาดบนหน้า เสื้อ และคิ้วในเน็ตเดียวได้ แต่ละเมชไบนด์ส่วนของตัวเอง"
+
+msgid ""
+"**Brows, lashes and other objects** follow the knots and the mesh they "
+"lie on."
+msgstr "**คิ้ว ขนตา และวัตถุอื่น** ขยับตาม knot และตามเมชที่มันวางทับ"
+
+msgid ""
+"**Driven poses:** **Record Driven Pose** and **Clear Driven Pose**, with "
+"Blender's own Action constraint."
+msgstr "**ท่าที่ขับด้วยตัวควบคุม:** **Record Driven Pose** และ **Clear Driven Pose** ใช้ Action constraint ของ Blender เอง"
+
+#, python-brace-format
+msgid ""
+"**The net check** marks problems in red and orange after every edit, and "
+"{menuselection}`Armature --> Curvenet --> Problems` lists them."
+msgstr "**การตรวจเน็ต** ทำเครื่องหมายปัญหาสีแดงและสีส้มหลังทุกการแก้ และ {menuselection}`Armature --> Curvenet --> Problems` แสดงรายการทั้งหมด"
+
+msgid "**Test Poses** tries the bound face and reports in one sentence."
+msgstr "**Test Poses** ลองหน้าที่ไบนด์แล้วและรายงานผลเป็นประโยคเดียว"
+
+msgid ""
+"**Mirror:** X-Axis Mirror, Symmetrize Curvenet, recorded twins and a "
+"centre line that knots snap to."
+msgstr "**มิเรอร์:** X-Axis Mirror, Symmetrize Curvenet, คู่ที่จดไว้ และเส้นกลางที่ knot ดูดเข้าหา"
+
+msgid "**Export:** Alembic and USD set up for the curvenet."
+msgstr "**ส่งออก:** Alembic และ USD ที่ตั้งค่าไว้สำหรับ Curvenet"
+
+msgid "For animators"
+msgstr "สำหรับแอนิเมเตอร์"
+
+msgid ""
+"**Knots behave like bones:** select, move, rotate, scale, key, mirror, "
+"copy and paste flipped, pose sliders and proportional editing."
+msgstr "**knot ทำตัวเหมือน bone:** เลือก ขยับ หมุน ย่อขยาย คีย์ มิเรอร์ คัดลอกและวางแบบกลับด้าน pose slider และ proportional editing"
+
+msgid "**Tangent handles** can be dragged, and follow a moved knot."
+msgstr "**tangent handle** ลากได้ และตาม knot ที่ขยับ"
+
+#, python-brace-format
+msgid ""
+"**Knots and bones together:** {kbd}`G` / {kbd}`R` / {kbd}`S` and the "
+"other keys act on both."
+msgstr "**knot กับ bone พร้อมกัน:** {kbd}`G` / {kbd}`R` / {kbd}`S` และปุ่มอื่นทำกับทั้งสองอย่าง"
+
+msgid "**Blender's pose library** works with knots."
+msgstr "**Pose library ของ Blender** ใช้กับ knot ได้"
+
+#, python-brace-format
+msgid "**Knot Paths** in {menuselection}`Pose --> Motion Paths`."
+msgstr "**Knot Paths** ใน {menuselection}`Pose --> Motion Paths`"
+
+msgid ""
+"**Menus in Blender's places:** the knot right-click menu is Blender's "
+"Pose menu, row for row."
+msgstr "**เมนูอยู่ในที่ของ Blender:** เมนูคลิกขวาของ knot คือเมนู Pose ของ Blender แถวต่อแถว"
+
+msgid "Plays with no add-on"
+msgstr "เล่นได้โดยไม่ต้องมีส่วนเสริม"
+
+msgid ""
+"A bound face plays on a machine without Curvenet (a render farm), and so "
+"do driven poses."
+msgstr "หน้าที่ไบนด์แล้วเล่นได้บนเครื่องที่ไม่มี Curvenet (เช่น เรนเดอร์ฟาร์ม) และท่าที่ขับด้วยตัวควบคุมก็เช่นกัน"
+
+msgid "Known issues"
+msgstr "ปัญหาที่รู้แล้ว"
+
+msgid "See [Known issues](known-issues.md)."
+msgstr "ดู [ปัญหาที่รู้แล้ว](known-issues.md)"
+

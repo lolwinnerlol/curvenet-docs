@@ -47,6 +47,8 @@ The net is checked after every edit, and a problem is named in the status bar.
   ({kbd}`M`), or move one at least 2 mesh edges away.
 - **Orange** ring or line: a warning. The net binds, but worse there. The status bar says what to do.
 
+Every mark is listed in [Checking](../rigging/checking.md).
+
 ## Step 3: Bind
 
 You bind the way you parent a mesh with Automatic Weights.
@@ -65,7 +67,7 @@ You bind the way you parent a mesh with Automatic Weights.
 The face is bound first. Each other selected object then gets a **Curvenet Layer** modifier and follows the knots too.
 It is one undo step. A large net can hold Blender for a few seconds, as With Automatic Weights does.
 
-To check, open {menuselection}`Pose --> Curvenet`. Its first line reads **Bound: N knots**.
+To check, open {menuselection}`Pose --> Curvenet`. Its first line gives the number of knots and the state of each mesh.
 
 ## Step 4: Pose and key
 
@@ -90,7 +92,8 @@ reports in one sentence. "Within the bars" means no gross failure was found. Not
 ## Step 6: Change the net and bind again
 
 1. Select the rig, press {kbd}`Tab`, and move or add knots.
-2. Back in Object Mode, select the face, then the rig, and press {kbd}`Ctrl-P` > **With Curvenet** again.
+2. Press {kbd}`Tab` to leave. Curvenet binds again for you: a small net at once, a large one in the background with a
+   progress bar in the status bar ([Binding](../rigging/binding.md#leaving-edit-mode)).
 
 Each knot keeps its bone, its name and its keys through a rebind, even when you moved it far.
 

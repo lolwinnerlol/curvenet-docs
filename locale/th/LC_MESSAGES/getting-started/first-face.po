@@ -1,0 +1,254 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Your first face"
+msgstr "ลองทำหน้าแรกของคุณ"
+
+msgid ""
+"In about 20 minutes you draw a net on a face, bind it, and pose the face "
+"by moving its knots."
+msgstr "ใช้เวลาราว 20 นาที คุณจะวาดเน็ตบนหน้า ไบนด์ แล้วโพสหน้าด้วยการขยับ knot"
+
+msgid ""
+"Keep the parts that must not move (eyeballs, teeth, tongue) as separate "
+"objects. A part inside the face object moves when a knot sits on it, the "
+"same rule as Blender's automatic weights."
+msgstr "แยกส่วนที่ไม่ควรขยับ (ลูกตา ฟัน ลิ้น) ไว้เป็น object ของตัวเอง ส่วนที่อยู่ใน object เดียวกับหน้าจะขยับตามเมื่อมี knot วางอยู่บนมัน เป็นกฎเดียวกับ automatic weights ของ Blender"
+
+msgid "Step 1: Draw a mouth net"
+msgstr "ขั้นที่ 1: วาดเน็ตปาก"
+
+msgid ""
+"You draw in the **rig's** Edit Mode, not the face's. The face does not "
+"need to be parented to the rig first."
+msgstr "วาดใน Edit Mode **ของริก** ไม่ใช่ของเมชหน้า และไม่ต้องพาเรนต์หน้าเข้ากับริกก่อน"
+
+#, python-brace-format
+msgid "Select the rig and press {kbd}`Tab` to enter its Edit Mode."
+msgstr "เลือกริก แล้วกด {kbd}`Tab` เข้า Edit Mode ของมัน"
+
+msgid ""
+"Turn on **X-Axis Mirror** in the header, so each knot gets a twin on the "
+"other side."
+msgstr "เปิด **X-Axis Mirror** ที่หัวของวิวพอร์ต เพื่อให้ knot ทุกตัวมีคู่ (twin) อีกฝั่ง"
+
+msgid "Pick the **Curvenet** tool in the toolbar."
+msgstr "เลือกเครื่องมือ **Curvenet** ในแถบเครื่องมือ"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-LMB` on the face. The net is made, with its first knot."
+msgstr "{kbd}`Ctrl-LMB` บนหน้า เน็ตจะถูกสร้างพร้อม knot ตัวแรก"
+
+msgid ""
+"Keep Ctrl-clicking along the lip line. Each click adds a knot and a curve"
+" to it."
+msgstr "Ctrl + คลิก ไล่ไปตามแนวริมฝีปาก ทุกคลิกเพิ่ม knot และเส้นโค้งหนึ่งเส้น"
+
+#, python-brace-format
+msgid ""
+"Click the first knot to close the loop. {kbd}`Return`, {kbd}`Esc` or a "
+"right click ends an open chain."
+msgstr "คลิก knot ตัวแรกเพื่อปิดวง ส่วนเส้นที่ยังเปิดอยู่ จบได้ด้วย {kbd}`Return`, {kbd}`Esc` หรือคลิกขวา"
+
+msgid "Draw a second, larger loop round the whole mouth area."
+msgstr "วาดวงที่สองที่ใหญ่กว่า ล้อมพื้นที่ปากทั้งหมด"
+
+msgid ""
+"Join the two loops with short curves (spokes) at the corners and the "
+"middles: click a knot, then Ctrl-click toward the other loop."
+msgstr "เชื่อมสองวงด้วยเส้นสั้น ๆ (ซี่) ที่มุมปากและกลางปาก: คลิก knot หนึ่งตัว แล้ว Ctrl + คลิก ไปทางวงอีกวง"
+
+msgid ""
+"The face now has a mouth net: a lip loop, an outer loop, and spokes "
+"between them. Draw loops round the eyes and brows the same way."
+msgstr "ตอนนี้หน้ามีเน็ตปากแล้ว: วงริมฝีปาก วงนอก และซี่ระหว่างสองวง วงรอบตาและคิ้วก็วาดแบบเดียวกัน"
+
+msgid ""
+"The rig's Edit Mode with the Curvenet tool: a net of yellow curves and "
+"grey knots on the mouth, lids and brows, and the light blue centre line."
+msgstr "Edit Mode ของริกพร้อมเครื่องมือ Curvenet: เส้นโค้งสีเหลืองและ knot สีเทาบนปาก เปลือกตา และคิ้ว และเส้นกลางสีฟ้าอ่อน"
+
+msgid ""
+"A finished net in the rig's Edit Mode. The light blue line is the centre "
+"line, where X-Axis Mirror meets."
+msgstr "เน็ตที่วาดเสร็จใน Edit Mode ของริก เส้นสีฟ้าอ่อนคือเส้นกลาง จุดที่ X-Axis Mirror มาบรรจบกัน"
+
+msgid ""
+"A green disc marks the knot under the cursor. A click within 20 pixels of"
+" a knot joins that knot instead of adding a new one beside it."
+msgstr "วงกลมสีเขียวบอกว่าเมาส์อยู่บน knot ตัวไหน คลิกในระยะ 20 พิกเซลจาก knot จะต่อเข้ากับ knot นั้น แทนที่จะเพิ่มตัวใหม่ข้าง ๆ"
+
+msgid "Step 2: Read the marks"
+msgstr "ขั้นที่ 2: ดูเครื่องหมายบนเน็ต"
+
+msgid ""
+"The net is checked after every edit, and a problem is named in the status"
+" bar."
+msgstr "เน็ตถูกตรวจทุกครั้งที่แก้ และปัญหาจะขึ้นในแถบสถานะ"
+
+#, python-brace-format
+msgid ""
+"**Red** ring or line: an error. The bind refuses it. Two knots sit on one"
+" spot, or too close: merge them ({kbd}`M`), or move one at least 2 mesh "
+"edges away."
+msgstr "**วงหรือเส้นสีแดง** คือ error การไบนด์จะไม่ยอม: knot สองตัวทับกันหรือชิดกันเกินไป ให้รวมกัน ({kbd}`M`) หรือขยับออกห่างอย่างน้อย 2 ขอบเมช"
+
+msgid ""
+"**Orange** ring or line: a warning. The net binds, but worse there. The "
+"status bar says what to do."
+msgstr "**วงหรือเส้นสีส้ม** คือคำเตือน ไบนด์ได้ แต่ตรงนั้นจะได้ผลไม่ดีเท่าที่ควร แถบสถานะบอกว่าควรทำอะไร"
+
+msgid "Every mark is listed in [Checking](../rigging/checking.md)."
+msgstr "เครื่องหมายทั้งหมดอยู่ที่ [ตรวจเน็ตและการไบนด์](../rigging/checking.md)"
+
+msgid "Step 3: Bind"
+msgstr "ขั้นที่ 3: ไบนด์"
+
+msgid "You bind the way you parent a mesh with Automatic Weights."
+msgstr "ไบนด์แบบเดียวกับการพาเรนต์เมชด้วย Automatic Weights"
+
+#, python-brace-format
+msgid "Press {kbd}`Tab` to go back to Object Mode."
+msgstr "กด {kbd}`Tab` กลับไป Object Mode"
+
+msgid "Select the face. Also select any brows or lashes that sit on it."
+msgstr "เลือกหน้า เลือกคิ้วหรือขนตาที่อยู่บนหน้าด้วยก็ได้"
+
+#, python-brace-format
+msgid "{kbd}`Shift-LMB` the rig **last**, so it is the active object."
+msgstr "{kbd}`Shift-LMB` ริก **เป็นตัวสุดท้าย** ให้ริกเป็น active object"
+
+#, python-brace-format
+msgid "Press {kbd}`Ctrl-P` and choose **With Curvenet**."
+msgstr "กด {kbd}`Ctrl-P` แล้วเลือก **With Curvenet**"
+
+msgid ""
+"The Set Parent To menu opened with Ctrl+P, with With Curvenet as its last"
+" entry."
+msgstr "เมนู Set Parent To ที่เปิดด้วย Ctrl+P มี With Curvenet เป็นรายการสุดท้าย"
+
+#, python-brace-format
+msgid ""
+"{kbd}`Ctrl-P` with the face selected and the rig active. **With "
+"Curvenet** is the last entry."
+msgstr "{kbd}`Ctrl-P` ตอนเลือกหน้าและมีริกเป็น active **With Curvenet** เป็นรายการสุดท้าย"
+
+msgid ""
+"The face is bound first. Each other selected object then gets a "
+"**Curvenet Layer** modifier and follows the knots too. It is one undo "
+"step. A large net can hold Blender for a few seconds, as With Automatic "
+"Weights does."
+msgstr "หน้าถูกไบนด์ก่อน แล้ว object อื่นที่เลือกไว้จะได้ modifier **Curvenet Layer** และขยับตาม knot ด้วย ทั้งหมดนี้เป็น undo ขั้นเดียว เน็ตใหญ่อาจทำให้ Blender ค้างไปไม่กี่วินาที เหมือน With Automatic Weights"
+
+#, python-brace-format
+msgid ""
+"To check, open {menuselection}`Pose --> Curvenet`. Its first line gives "
+"the number of knots and the state of each mesh."
+msgstr "ตรวจผล: เปิด {menuselection}`Pose --> Curvenet` บรรทัดแรกจะบอกจำนวน knot และสถานะของแต่ละเมช"
+
+msgid "Step 4: Pose and key"
+msgstr "ขั้นที่ 4: โพสและคีย์"
+
+#, python-brace-format
+msgid ""
+"With the rig selected, press {kbd}`Ctrl-Tab` to enter Pose Mode. The "
+"knots show as dots on the face."
+msgstr "เลือกริก แล้วกด {kbd}`Ctrl-Tab` เข้า Pose Mode knot จะขึ้นเป็นจุดบนหน้า"
+
+msgid "Click a knot on the lip corner."
+msgstr "คลิก knot ที่มุมปาก"
+
+#, python-brace-format
+msgid "Press {kbd}`G` and move the mouse. The face follows. Click to confirm."
+msgstr "กด {kbd}`G` แล้วขยับเมาส์ หน้าจะขยับตาม คลิกเพื่อยืนยัน"
+
+#, python-brace-format
+msgid "Press {kbd}`I` to key it."
+msgstr "กด {kbd}`I` เพื่อคีย์"
+
+msgid ""
+"Pose Mode: both mouth corner knots raised into a smile, one of them "
+"selected with its transform gizmo and tangent handles."
+msgstr "Pose Mode: knot มุมปากสองข้างยกขึ้นเป็นยิ้ม knot หนึ่งตัวถูกเลือก แสดง gizmo และ tangent handle"
+
+msgid ""
+"Both mouth corners raised. The selected knots show their tangent handles "
+"in yellow."
+msgstr "มุมปากสองข้างยกขึ้น knot ที่เลือกแสดง tangent handle สีเหลือง"
+
+msgid ""
+"The key is an ordinary pose-bone key in the rig's action. It shows in the"
+" Dope Sheet and the Graph Editor."
+msgstr "คีย์ที่ได้คือคีย์ pose bone ธรรมดาใน action ของริก เห็นได้ใน Dope Sheet และ Graph Editor"
+
+msgid "Step 5: Check the bind"
+msgstr "ขั้นที่ 5: ตรวจการไบนด์"
+
+#, python-brace-format
+msgid ""
+"In Pose Mode choose {menuselection}`Pose --> Curvenet --> Test Poses`. It"
+" tries the face on a set of knot poses and reports in one sentence. "
+"\"Within the bars\" means no gross failure was found. Nothing in the "
+"scene changes."
+msgstr "ใน Pose Mode เลือก {menuselection}`Pose --> Curvenet --> Test Poses` คำสั่งนี้ลองโพสหน้าหลายแบบแล้วรายงานผลเป็นประโยคเดียว \"Within the bars\" แปลว่าไม่เจอความผิดปกติร้ายแรง ไม่มีอะไรในฉากเปลี่ยน"
+
+msgid "Step 6: Change the net and bind again"
+msgstr "ขั้นที่ 6: แก้เน็ตแล้วไบนด์ใหม่"
+
+#, python-brace-format
+msgid "Select the rig, press {kbd}`Tab`, and move or add knots."
+msgstr "เลือกริก กด {kbd}`Tab` แล้วขยับหรือเพิ่ม knot"
+
+#, python-brace-format
+msgid ""
+"Press {kbd}`Tab` to leave. Curvenet binds again for you: a small net at "
+"once, a large one in the background with a progress bar in the status bar"
+" ([Binding](../rigging/binding.md#leaving-edit-mode))."
+msgstr "กด {kbd}`Tab` ออก Curvenet ไบนด์ใหม่ให้เอง: เน็ตเล็กไบนด์ทันที เน็ตใหญ่ไบนด์เบื้องหลังโดยมีแถบความคืบหน้าในแถบสถานะ (ดู [ไบนด์](../rigging/binding.md#leaving-edit-mode))"
+
+msgid ""
+"Each knot keeps its bone, its name and its keys through a rebind, even "
+"when you moved it far."
+msgstr "knot ทุกตัวเก็บ bone ชื่อ และคีย์ของตัวเองไว้ตลอดการไบนด์ใหม่ แม้จะขยับไปไกล"
+
+msgid "Undo it all"
+msgstr "ยกเลิกทั้งหมด"
+
+#, python-brace-format
+msgid ""
+"Select the face and press {kbd}`Alt-P` > **Clear Curvenet**. The face is "
+"unbound and the net stays drawn, ready for the next bind."
+msgstr "เลือกหน้า แล้วกด {kbd}`Alt-P` > **Clear Curvenet** หน้าจะเลิกไบนด์ ส่วนเน็ตยังวาดอยู่ครบ พร้อมไบนด์ครั้งต่อไป"
+
+msgid "Next steps"
+msgstr "ต่อจากนี้"
+
+msgid ""
+"[Drawing](../rigging/drawing.md): every key of the Curvenet tool, lids, "
+"mirror."
+msgstr "[วาดเน็ต](../rigging/drawing.md): ปุ่มทุกปุ่มของเครื่องมือ Curvenet, เปลือกตา, มิเรอร์"
+
+msgid "[Posing](../animation/posing.md): what an animator can do with knots."
+msgstr "[ขยับ มิเรอร์ และคีย์](../animation/posing.md): สิ่งที่แอนิเมเตอร์ทำกับ knot ได้"
+
+msgid "[Export](../pipeline/export.md): sending the face to Houdini or Unreal."
+msgstr "[ส่งออกไฟล์](../pipeline/export.md): ส่งหน้าไป Houdini หรือ Unreal"
+

@@ -1,0 +1,202 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Troubleshooting"
+msgstr "เมื่อมีปัญหา"
+
+msgid "What you see"
+msgstr "สิ่งที่เห็น"
+
+msgid "Why"
+msgstr "สาเหตุ"
+
+msgid "What to do"
+msgstr "ควรทำ"
+
+msgid "\"Bind refused: knot drags reach the face (...)\""
+msgstr ""
+
+msgid "Knots too close for the mesh (Spacing)"
+msgstr "knot ชิดกันเกินไปสำหรับเมช (Spacing)"
+
+msgid "Space them at least 2 mesh edges apart; the red marks show where"
+msgstr "เว้นระยะอย่างน้อย 2 ขอบเมช เครื่องหมายสีแดงบอกตำแหน่ง"
+
+msgid "\"... is above the Armature modifier on ...\""
+msgstr ""
+
+msgid "A modifier that changes the vertex count sits above the Armature"
+msgstr "modifier ที่เปลี่ยนจำนวน vertex อยู่เหนือ Armature"
+
+msgid "Move it below the Armature, or apply it"
+msgstr "ย้ายไปใต้ Armature หรือ apply"
+
+msgid "\"The rig ... is in Rest Position\""
+msgstr ""
+
+msgid "The layer would read every knot at rest"
+msgstr "ชั้น Curvenet จะอ่าน knot ทุกตัวเป็นท่าพัก"
+
+msgid "Switch the rig to Pose Position"
+msgstr "เปลี่ยนริกเป็น Pose Position"
+
+msgid "\"Curvenet not bound\" after leaving Edit Mode"
+msgstr "ออกจาก Edit Mode แล้วขึ้น \"Curvenet not bound\""
+
+msgid "A slow bind was held back because the net has an error"
+msgstr "การไบนด์ที่ช้าถูกพักไว้ เพราะเน็ตมี error"
+
+#, python-brace-format
+msgid ""
+"Fix the marked problem and leave Edit Mode again, or bind anyway with "
+"{menuselection}`Armature --> Curvenet --> Bind`"
+msgstr "แก้ปัญหาที่ทำเครื่องหมายไว้ แล้วออกจาก Edit Mode อีกครั้ง หรือไบนด์ทั้งอย่างนั้นด้วย {menuselection}`Armature --> Curvenet --> Bind`"
+
+msgid "\"Binding ...: solved: leave Edit Mode to write it\""
+msgstr ""
+
+msgid "A background bind waits for every Edit Mode to end"
+msgstr "ไบนด์เบื้องหลังรอให้ทุก Edit Mode จบ"
+
+msgid "Leave Edit Mode"
+msgstr "ออกจาก Edit Mode"
+
+msgid "A knot has no twin (No twin, orange)"
+msgstr "knot ไม่มีคู่ (No twin สีส้ม)"
+
+msgid "Its mirror place has no knot near enough"
+msgstr "ตำแหน่งมิเรอร์ไม่มี knot ที่ใกล้พอ"
+
+msgid ""
+"Select it and run Symmetrize Curvenet, or move it or its twin onto the "
+"mirror place"
+msgstr "เลือก knot นั้นแล้วสั่ง Symmetrize Curvenet หรือขยับมันหรือคู่ของมันไปที่ตำแหน่งมิเรอร์"
+
+msgid "The eyeball moves with the lid"
+msgstr "ลูกตาขยับตามเปลือกตา"
+
+msgid ""
+"A knot sits on that part, and the part is in the face object (Island, "
+"orange)"
+msgstr "มี knot วางอยู่บนส่วนนั้น และส่วนนั้นอยู่ใน object หน้า (Island สีส้ม)"
+
+msgid ""
+"Move the knot onto the face (Snap to Hole Edge with Rings 1 does it for a"
+" lid loop), or keep the part in its own object; bind again"
+msgstr "ย้าย knot มาบนหน้า (Snap to Hole Edge กับ Rings 1 ทำให้กับวงเปลือกตา) หรือแยกส่วนนั้นเป็น object ของตัวเอง แล้วไบนด์ใหม่"
+
+msgid ""
+"The face pops when a key leaves rest beside a posed knot, or on a big "
+"pose near a narrow corner"
+msgstr "หน้ากระโดดเมื่อคีย์ออกจากท่าพักข้าง knot ที่โพสอยู่ หรือในโพสใหญ่ใกล้มุมแคบ"
+
+msgid "Known issues"
+msgstr "ปัญหาที่รู้แล้ว"
+
+msgid "See [Known issues](known-issues.md#the-face-as-it-moves)"
+msgstr "ดู [ปัญหาที่รู้แล้ว](known-issues.md#the-face-as-it-moves)"
+
+msgid "The knots do not show"
+msgstr "มองไม่เห็น knot"
+
+msgid ""
+"The rig is hidden, Overlays or Overlays > Bones is off, the armature's "
+"Curvenet checkbox is off, or the view filters out armatures"
+msgstr "ริกถูกซ่อน, Overlays หรือ Overlays > Bones ปิดอยู่, ช่อง Curvenet ของ armature ปิดอยู่ หรือวิวกรอง armature ออก"
+
+msgid "Turn the one that is off back on"
+msgstr "เปิดตัวที่ปิดอยู่กลับมา"
+
+msgid "A curve is drawn but no mesh follows it (Cross mesh)"
+msgstr "วาดเส้นได้แต่ไม่มีเมชตาม (Cross mesh)"
+
+msgid "Its two knots are on two meshes, and the curve moves neither"
+msgstr "knot สองปลายอยู่บนสองเมช และเส้นไม่ขยับเมชไหนเลย"
+
+msgid "Draw a knot on each side of the seam, or join the meshes"
+msgstr "วาง knot ทั้งสองฝั่งของรอยต่อ หรือรวมเมชเข้าด้วยกัน"
+
+msgid "A mesh in Meshes says \"has no curve of its own: nothing to bind\""
+msgstr "เมชใน Meshes ขึ้น \"has no curve of its own: nothing to bind\""
+
+msgid "It has knots but no curve joins two of them"
+msgstr "มี knot แต่ไม่มีเส้นโค้งเชื่อม knot สองตัวของมัน"
+
+#, python-brace-format
+msgid ""
+"Draw a curve between two of its knots, or make it follow another mesh "
+"({kbd}`Ctrl-P` > With Curvenet)"
+msgstr "วาดเส้นโค้งระหว่าง knot สองตัวของมัน หรือทำให้มันตามเมชอื่น ({kbd}`Ctrl-P` > With Curvenet)"
+
+msgid "The face plays an old shape"
+msgstr "หน้าเล่นรูปทรงเก่า"
+
+msgid "The mesh reads **Changed since Bind**"
+msgstr "เมชขึ้น **Changed since Bind**"
+
+msgid "Bind again"
+msgstr "ไบนด์ใหม่"
+
+msgid "A brow no longer moves after its mesh was edited"
+msgstr "คิ้วไม่ขยับแล้วหลังแก้เมช"
+
+msgid "An object edited after the bind moves nothing until the next bind"
+msgstr "วัตถุที่แก้หลังไบนด์จะไม่ขยับจนกว่าจะไบนด์ใหม่"
+
+#, python-brace-format
+msgid "Bind, or {kbd}`Ctrl-P` > **With Curvenet** again"
+msgstr "ไบนด์ใหม่ หรือกด {kbd}`Ctrl-P` > **With Curvenet** อีกครั้ง"
+
+msgid "Drawing on a mesh is refused, naming another rig"
+msgstr "วาดบนเมชไม่ได้ และบอกชื่อริกอื่น"
+
+msgid "That mesh is bound to the other rig"
+msgstr "เมชนั้นไบนด์กับริกอื่นอยู่"
+
+msgid "Draw in that rig, or unbind the mesh from it first"
+msgstr "วาดในริกนั้น หรือเลิกไบนด์เมชจากริกนั้นก่อน"
+
+msgid "Something else failed"
+msgstr "ปัญหาอื่น"
+
+msgid ""
+"**Copy Diagnostic Report**, and send it with the file ([The diagnostic "
+"report](../rigging/checking.md#the-diagnostic-report))"
+msgstr "กด **Copy Diagnostic Report** แล้วส่งพร้อมไฟล์ ([รายงานวินิจฉัย](../rigging/checking.md#the-diagnostic-report))"
+
+msgid "Reporting a bug"
+msgstr "แจ้งปัญหา"
+
+msgid "Send:"
+msgstr "ส่งสิ่งเหล่านี้มา:"
+
+msgid "**The report** from Copy Diagnostic Report, pasted as text."
+msgstr "**รายงาน** จาก Copy Diagnostic Report วางเป็นข้อความ"
+
+msgid "**The .blend file**, or a copy cut down to the character with the problem."
+msgstr "**ไฟล์ .blend** หรือสำเนาที่ตัดเหลือแค่ตัวละครที่มีปัญหา"
+
+msgid "**The steps** that lead to it, and what you saw against what you expected."
+msgstr "**ขั้นตอน** ที่ทำให้เกิดปัญหา และสิ่งที่เห็นเทียบกับสิ่งที่คาดไว้"
+
+msgid "**The versions** of Blender and Curvenet."
+msgstr "**รุ่น** ของ Blender และ Curvenet"
+

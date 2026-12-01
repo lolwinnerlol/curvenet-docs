@@ -1,0 +1,155 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Brows, lashes and other objects"
+msgstr "คิ้ว ขนตา และวัตถุอื่น"
+
+msgid ""
+"Objects that sit on the face (brows, lashes, a moustache, make-up cards) "
+"follow the knots through a **Curvenet Layer** modifier of their own. Each"
+" keeps its own modifiers and weights; the knots' movement comes on top, "
+"as on the face."
+msgstr "วัตถุที่อยู่บนหน้า (คิ้ว ขนตา หนวด การ์ดเมคอัพ) ตาม knot ผ่าน modifier **Curvenet Layer** ของตัวเอง แต่ละชิ้นเก็บ modifier และ weight ของตัวเองไว้ การขยับของ knot มาซ้อนด้านบน เหมือนบนหน้า"
+
+msgid ""
+"While playing, an object reads no other object: it plays with the face "
+"hidden or deleted."
+msgstr "ระหว่างเล่น วัตถุไม่อ่านวัตถุอื่นเลย จึงเล่นได้แม้ซ่อนหรือลบหน้าไปแล้ว"
+
+msgid "Add a layer"
+msgstr "ใส่ชั้นให้วัตถุ"
+
+msgid ""
+"In Object Mode select the objects, then the rig **last** (the rig must be"
+" the active object). If the net is not bound yet, select the meshes it is"
+" drawn on too: With Curvenet binds them first."
+msgstr "ใน Object Mode เลือกวัตถุ แล้วเลือกริก **เป็นตัวสุดท้าย** (ริกต้องเป็น active object) ถ้าเน็ตยังไม่ได้ไบนด์ ให้เลือกเมชที่วาดเน็ตไว้ด้วย With Curvenet จะไบนด์มันก่อน"
+
+#, python-brace-format
+msgid ""
+"Press {kbd}`Ctrl-P` > **With Curvenet**. The same entry is in "
+"{menuselection}`Object --> Parent`. On a rig with no net, or with no "
+"object selected besides it, {kbd}`Ctrl-P` is Blender's own."
+msgstr "กด {kbd}`Ctrl-P` > **With Curvenet** (มีอยู่ใน {menuselection}`Object --> Parent` ด้วย) ถ้าริกไม่มีเน็ต หรือไม่ได้เลือกวัตถุอื่นนอกจากริก {kbd}`Ctrl-P` จะเป็นของ Blender ตามปกติ"
+
+msgid ""
+"Each object gets a **Curvenet Layer** modifier right after its last "
+"modifier that moves vertices (its Armature), or first when it has none. "
+"An object with no parent is parented to the rig, keeping its place."
+msgstr "วัตถุแต่ละชิ้นได้ modifier **Curvenet Layer** ถัดจาก modifier ตัวสุดท้ายที่ขยับ vertex (Armature ของมัน) หรือเป็นตัวแรกถ้าไม่มี วัตถุที่ไม่มีพาเรนต์จะถูกพาเรนต์เข้ากับริก โดยอยู่ที่เดิม"
+
+msgid ""
+"Read the report. Per object it says how many vertices follow the knots, "
+"and names any piece with no vertex near the face."
+msgstr "อ่านรายงาน: บอกต่อวัตถุว่ามีกี่ vertex ที่ตาม knot และบอกชื่อชิ้นที่ไม่มี vertex อยู่ใกล้หน้า"
+
+msgid ""
+"An object copies its numbers from the bound mesh nearest it, so a shirt's"
+" buttons follow the shirt and a head's brows follow the head."
+msgstr "ค่าของวัตถุคัดลอกจากเมชที่ไบนด์แล้วซึ่งอยู่ใกล้ที่สุด คิ้วบนหัวจึงตามหัว กระดุมบนเสื้อตามเสื้อ"
+
+msgid ""
+"Pose Mode: the brow knots raised and selected, and the separate eyebrow "
+"objects raised with them."
+msgstr "Pose Mode: knot ของคิ้วถูกยกขึ้นและเลือกไว้ และวัตถุคิ้วที่แยกออกมายกขึ้นตามไปด้วย"
+
+msgid ""
+"The brows are separate objects with a Curvenet Layer. Raising the brow "
+"knots raises them with the face."
+msgstr "คิ้วเป็นวัตถุแยกที่มี Curvenet Layer ยก knot คิ้วขึ้น คิ้วก็ยกตามหน้า"
+
+msgid "A mesh that lies on another"
+msgstr "เมชที่วางทับอีกเมช"
+
+#, python-brace-format
+msgid ""
+"Brows on a head, lashes on a lid: bind them with {kbd}`Ctrl-P` > **With "
+"Curvenet** and they move with the mesh underneath, and still follow knots"
+" of their own where they have them."
+msgstr "คิ้วบนหัว ขนตาบนเปลือกตา: ไบนด์ด้วย {kbd}`Ctrl-P` > **With Curvenet** แล้วมันจะขยับตามเมชข้างใต้ และยังตาม knot ของตัวเองด้วยถ้ามี"
+
+msgid ""
+"A curve moves every bound mesh it lies on: a brow knot moves the brow and"
+" the skin under it; a forehead knot carries the brow."
+msgstr "เส้นโค้งขยับทุกเมชที่ไบนด์แล้วซึ่งมันวางอยู่: knot บนคิ้วขยับทั้งคิ้วและผิวใต้คิ้ว knot บนหน้าผากพาคิ้วไปด้วย"
+
+msgid ""
+"**Distance** and **Follow Smoothing** in the mesh's [bind "
+"settings](binding.md#bind-settings) set what counts as on this mesh, and "
+"how smoothly it follows."
+msgstr "**Distance** และ **Follow Smoothing** ใน[ค่าการไบนด์](binding.md#bind-settings)ของเมช ปรับว่าอะไรนับว่าอยู่บนเมชนี้ และตามนุ่มแค่ไหน"
+
+msgid "A mesh with nothing near it binds exactly as before."
+msgstr "เมชที่ไม่มีอะไรอยู่ใกล้ ไบนด์เหมือนเดิมทุกประการ"
+
+msgid "Remove a layer"
+msgstr "เอาชั้นออก"
+
+#, python-brace-format
+msgid ""
+"Select the objects and press {kbd}`Alt-P` > **Clear Curvenet**, or choose"
+" {menuselection}`Object --> Parent --> Clear Curvenet Layer`. Nothing "
+"else on the objects changes."
+msgstr "เลือกวัตถุ แล้วกด {kbd}`Alt-P` > **Clear Curvenet** หรือเลือก {menuselection}`Object --> Parent --> Clear Curvenet Layer` นอกจากนั้นไม่มีอะไรบนวัตถุเปลี่ยน"
+
+msgid ""
+"There is no list of the objects with a layer: an object's layer is its "
+"\"Curvenet Layer\" modifier."
+msgstr "ไม่มีรายการวัตถุที่มีชั้น: ชั้นของวัตถุคือ modifier \"Curvenet Layer\" ของมัน"
+
+msgid "Good to know"
+msgstr "ต้องรู้"
+
+msgid ""
+"Every bind rebuilds the layers of the objects in the same step. Unbind "
+"empties them. A knot renamed carries into the layers."
+msgstr "ทุกครั้งที่ Bind จะสร้างชั้นของทุกวัตถุใหม่ในขั้นเดียวกัน และ Unbind ล้างชั้นเหล่านั้น ชื่อ knot ที่เปลี่ยนจะตามเข้าไปในชั้น"
+
+#, python-brace-format
+msgid ""
+"An object whose mesh is edited after the bind moves nothing until the "
+"next Bind or {kbd}`Ctrl-P`."
+msgstr "วัตถุที่แก้เมชหลังไบนด์ จะไม่ขยับอะไรจนกว่าจะ Bind หรือ {kbd}`Ctrl-P` ใหม่"
+
+msgid ""
+"A piece farther than 2 face edges from the face does not follow; the "
+"report names it."
+msgstr "ชิ้นที่อยู่ห่างจากหน้าเกิน 2 ขอบเมชของหน้าจะไม่ตาม และรายงานจะบอกชื่อมัน"
+
+#, python-brace-format
+msgid ""
+"Refused, each with what to do: a modifier before the layer that changes "
+"the vertex count (apply it); an object scaled unevenly (apply its scale);"
+" fewer than three vertices; a mesh shared with another object "
+"({menuselection}`Object --> Relations --> Make Single User`); a linked "
+"object (open its own file)."
+msgstr "ไม่ยอม (แต่ละข้อบอกวิธีแก้): modifier ก่อนชั้นที่เปลี่ยนจำนวน vertex (apply มัน) วัตถุที่ scale ไม่เท่ากันทุกแกน (apply scale) มี vertex น้อยกว่าสามจุด เมชที่ใช้ร่วมกับวัตถุอื่น ({menuselection}`Object --> Relations --> Make Single User`) และวัตถุที่ลิงก์มา (เปิดไฟล์ของมันเอง)"
+
+msgid ""
+"Small gaps between a brow and the face are possible where the brow is "
+"weighted differently from the face under it."
+msgstr "อาจมีช่องเล็ก ๆ ระหว่างคิ้วกับหน้า ตรงที่คิ้วมี weight ต่างจากหน้าข้างใต้"
+
+msgid ""
+"Binding still needs the face. With the face not in the scene, the objects"
+" play their keys and the knots are drawn from the rig's bones."
+msgstr "การไบนด์ยังต้องมีหน้า ถ้าหน้าไม่อยู่ในฉาก วัตถุเล่นคีย์ของมันไป และ knot แสดงจาก bone ของริก"
+

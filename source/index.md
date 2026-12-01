@@ -13,15 +13,36 @@ A net of 56 knots on the mouth, lids and brows, posed in Pose Mode.
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" allowfullscreen></iframe></div>
 -->
 
-The net is a layer of your rig. Each knot is a hidden bone of the armature, so animators select, move, key and mirror
-knots exactly like bones. It is made for broad face shapes: lips, cheeks, lids and brows.
+- **Each knot is a bone of the rig**, hidden in the "CN Data" bone collection. Animators select, move, key and mirror
+  knots exactly like bones.
+- **It is made for broad face shapes:** lips, cheeks, lids and brows. It is not for limb twists or fine wrinkles.
+- **The deformation is saved in the file** as a Geometry Nodes modifier named "Curvenet". A file opened on a machine
+  without the add-on, such as a render farm, plays the face the same.
+- **There is no new panel to learn.** Everything is in Blender's own places: the **Armature** and **Pose** menus,
+  {kbd}`Ctrl-P` and the **Overlays**.
 
-The deformation is a Geometry Nodes modifier saved in the file. A file opened on a machine without the add-on, such as a
-render farm, plays the face the same.
+:::{warning}
+This is the **0.9.0 beta**. It is ready for production work, but some issues are known and not fixed yet. Read the
+[Known issues](help/known-issues.md) before a big job, and save often.
+:::
 
 :::{tip}
 New here? Start with [Your first face](getting-started/first-face.md). It takes about 20 minutes.
 :::
+
+## Menu names in this manual
+
+Curvenet's interface is in English. This manual writes menus and buttons as Blender shows them:
+{menuselection}`Armature --> Curvenet --> Bind` means open the **Armature** menu in the viewport header, then
+**Curvenet**, then **Bind**. Keys are written like this: {kbd}`Ctrl-P`, {kbd}`Tab`, {kbd}`G`. Words you may not know are
+in the [Glossary](reference/glossary.md).
+
+## Credits
+
+The character in the pictures is Snow, by Blender Studio, used under the
+[Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
+
+<!-- OWNER: the exact credit line and link Blender Studio asks for (the character's page on studio.blender.org). -->
 
 ```{toctree}
 :caption: Getting Started
@@ -37,10 +58,13 @@ getting-started/first-face
 :maxdepth: 2
 :hidden:
 
+rigging/overview
 rigging/drawing
 rigging/binding
-rigging/other-objects
+rigging/checking
 rigging/test-poses
+rigging/other-objects
+rigging/driven-poses
 ```
 
 ```{toctree}
@@ -49,6 +73,7 @@ rigging/test-poses
 :hidden:
 
 animation/posing
+animation/driven-knots
 ```
 
 ```{toctree}
@@ -56,8 +81,20 @@ animation/posing
 :maxdepth: 2
 :hidden:
 
-pipeline/export
+pipeline/handing-over
 pipeline/linked-characters
+pipeline/export
+```
+
+```{toctree}
+:caption: Reference
+:maxdepth: 2
+:hidden:
+
+reference/menus
+reference/keys
+help/quick-reference
+reference/glossary
 ```
 
 ```{toctree}
@@ -66,6 +103,7 @@ pipeline/linked-characters
 :hidden:
 
 help/troubleshooting
+help/faq
 help/known-issues
-help/quick-reference
+help/changelog
 ```

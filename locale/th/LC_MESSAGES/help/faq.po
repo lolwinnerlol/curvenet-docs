@@ -1,0 +1,154 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "FAQ"
+msgstr "คำถามที่พบบ่อย"
+
+msgid "Does the render farm need Curvenet installed?"
+msgstr "เรนเดอร์ฟาร์มต้องติดตั้ง Curvenet ไหม"
+
+msgid ""
+"No. The face's deformation is a Geometry Nodes modifier saved in the "
+"file. A machine without the add-on plays and renders the face the same."
+msgstr "ไม่ต้อง การเสียรูปของหน้าเป็น Geometry Nodes modifier ที่บันทึกในไฟล์ เครื่องที่ไม่มีส่วนเสริมก็เล่นและเรนเดอร์หน้าได้เหมือนเดิม"
+
+msgid "Do animators need it installed?"
+msgstr "แอนิเมเตอร์ต้องติดตั้งไหม"
+
+msgid ""
+"Yes, to click knots. Without the add-on the face still plays, but knots "
+"cannot be selected. Riggers and animators install the same zip."
+msgstr "ต้อง ถ้าจะคลิก knot ไม่มีส่วนเสริมก็ยังเล่นหน้าได้ แต่เลือก knot ไม่ได้ ริกเกอร์และแอนิเมเตอร์ใช้ไฟล์ zip เดียวกัน"
+
+msgid "Does it work with Auto-Rig Pro or Rigify?"
+msgstr "ใช้กับ Auto-Rig Pro หรือ Rigify ได้ไหม"
+
+msgid ""
+"Yes. Curvenet works on any rig with an armature, and a face with an "
+"Armature modifier. Bones that already move the face (the jaw, lip "
+"controls) keep working: the curvenet works on top of them."
+msgstr "ได้ Curvenet ทำงานบนริกไหนก็ได้ที่มี armature และหน้าที่มี Armature modifier bone ที่ขยับหน้าอยู่แล้ว (กราม ตัวควบคุมปาก) ยังทำงานเหมือนเดิม Curvenet ซ้อนอยู่ด้านบน"
+
+msgid "Can I use it for arms, legs or fine wrinkles?"
+msgstr "ใช้กับแขน ขา หรือริ้วรอยละเอียดได้ไหม"
+
+msgid ""
+"It is not made for them. Curvenet is for broad face shapes: lips, cheeks,"
+" lids and brows."
+msgstr "ไม่เหมาะ Curvenet ทำมาสำหรับรูปทรงกว้าง ๆ ของหน้า: ริมฝีปาก แก้ม เปลือกตา และคิ้ว"
+
+msgid "How many nets can a rig have?"
+msgstr "ริกหนึ่งตัวมีกี่เน็ต"
+
+msgid ""
+"One, as it has one skeleton. You can draw it on several meshes (the face,"
+" a shirt, the brows), and each mesh binds its own part. In a scene with "
+"several characters, each rig has its own net."
+msgstr "หนึ่งเน็ต เพราะมีโครงกระดูกเดียว แต่วาดได้บนหลายเมช (หน้า เสื้อ คิ้ว) และแต่ละเมชไบนด์ส่วนของตัวเอง ในฉากที่มีตัวละครหลายตัว แต่ละริกมีเน็ตของตัวเอง"
+
+msgid "How do I delete a whole net?"
+msgstr "จะลบเน็ตทั้งหมดได้อย่างไร"
+
+#, python-brace-format
+msgid ""
+"In the rig's Edit Mode, with the Curvenet tool, press {kbd}`A` then "
+"{kbd}`X`. To unbind but keep the net, use {kbd}`Alt-P` > **Clear "
+"Curvenet** or **Unbind**."
+msgstr "ใน Edit Mode ของริก ใช้เครื่องมือ Curvenet แล้วกด {kbd}`A` ตามด้วย {kbd}`X` ถ้าจะเลิกไบนด์แต่เก็บเน็ตไว้ ใช้ {kbd}`Alt-P` > **Clear Curvenet** หรือ **Unbind**"
+
+msgid "Why does the eyeball move with the lid?"
+msgstr "ทำไมลูกตาขยับตามเปลือกตา"
+
+msgid ""
+"The eyeball is in the same object as the face, and a knot sits on it. "
+"Move the knot onto the face (Snap to Hole Edge, Rings 1), or keep the "
+"eyeball in its own object, then bind again. See [Before you "
+"start](../rigging/overview.md#before-you-start)."
+msgstr "ลูกตาอยู่ใน object เดียวกับหน้า และมี knot วางอยู่บนมัน ย้าย knot ออกมาบนหน้า (Snap to Hole Edge, Rings 1) หรือแยกลูกตาเป็น object ของตัวเอง แล้วไบนด์ใหม่ ดู [ก่อนเริ่ม](../rigging/overview.md#before-you-start)"
+
+msgid "Do I lose my keys when I edit the net?"
+msgstr "แก้เน็ตแล้ว คีย์เดิมหายไหม"
+
+msgid ""
+"No. Each knot carries an id, so a rebind keeps its bone, name and keys, "
+"even when you move it far. If a rebind turns a knot's rest frame, keys in"
+" shots on that knot move it a little differently; the bind lists those "
+"knots."
+msgstr "ไม่หาย knot ทุกตัวมีรหัสประจำตัว การไบนด์ใหม่จึงเก็บ bone ชื่อ และคีย์ของมันไว้ แม้จะขยับไปไกล แต่ถ้าการไบนด์ใหม่หมุนกรอบพักของ knot คีย์ในช็อตบน knot นั้นจะขยับต่างไปเล็กน้อย การไบนด์จะบอกรายชื่อ knot เหล่านั้นไว้"
+
+msgid "Why can I not see the knots?"
+msgstr "ทำไมมองไม่เห็น knot"
+
+#, python-brace-format
+msgid ""
+"Check that the rig is visible, that Overlays and {menuselection}`Overlays"
+" --> Bones` are on, that {menuselection}`Overlays --> Bones --> Curvenet`"
+" is ticked, and that the view does not filter out armatures. Knots do not"
+" show over a face in Edit Mode or Sculpt Mode."
+msgstr "ตรวจว่าริกมองเห็นอยู่ ว่า Overlays และ {menuselection}`Overlays --> Bones` เปิดอยู่ ว่าติ๊ก {menuselection}`Overlays --> Bones --> Curvenet` แล้ว และวิวไม่ได้กรอง armature ออก knot จะไม่แสดงทับหน้าใน Edit Mode หรือ Sculpt Mode"
+
+msgid "Can I send the face to Unreal or Houdini?"
+msgstr "ส่งไป Unreal หรือ Houdini ได้ไหม"
+
+#, python-brace-format
+msgid ""
+"Yes, with {menuselection}`File --> Export --> Alembic for Curvenet` "
+"(Unreal as a Geometry Cache) or **Universal Scene Description for "
+"Curvenet** (Houdini). FBX does not work: see "
+"[Export](../pipeline/export.md)."
+msgstr "ได้ ด้วย {menuselection}`File --> Export --> Alembic for Curvenet` (Unreal ใช้เป็น Geometry Cache) หรือ **Universal Scene Description for Curvenet** (Houdini) FBX ใช้ไม่ได้ ดู [ส่งออก](../pipeline/export.md)"
+
+msgid "How long does a bind take?"
+msgstr "ไบนด์นานแค่ไหน"
+
+#, python-brace-format
+msgid ""
+"A small net (40 knots or fewer) takes a few seconds. A full face can take"
+" half a minute to a minute. A slow bind runs in the background when you "
+"leave Edit Mode: keep working, and {kbd}`Esc` cancels it ([In the "
+"background](../rigging/binding.md#in-the-background))."
+msgstr "เน็ตเล็ก (ไม่เกิน 40 knot) ใช้ไม่กี่วินาที หน้าเต็มอาจใช้ครึ่งนาทีถึงหนึ่งนาที การไบนด์ที่ช้าจะทำเบื้องหลังเมื่อออกจาก Edit Mode ทำงานต่อได้เลย และกด {kbd}`Esc` เพื่อยกเลิก ([ไบนด์เบื้องหลัง](../rigging/binding.md#in-the-background))"
+
+msgid "Can I use Corrective Smooth with it?"
+msgstr "ใช้ Corrective Smooth ร่วมได้ไหม"
+
+msgid ""
+"Yes. Put it above the **Curvenet** modifier to smooth only the bones' "
+"deformation, or below to smooth everything ([Corrective "
+"Smooth](../rigging/binding.md#corrective-smooth))."
+msgstr "ได้ วางไว้เหนือ modifier **Curvenet** ถ้าอยากให้เกลี่ยแค่การเสียรูปจาก bone หรือวางไว้ใต้ถ้าอยากให้เกลี่ยทั้งหมด ([Corrective Smooth](../rigging/binding.md#corrective-smooth))"
+
+msgid "Why is the interface in English?"
+msgstr "ทำไม UI เป็นภาษาอังกฤษ"
+
+#, python-brace-format
+msgid ""
+"The menu names match Blender's English interface, so {kbd}`F3` search, "
+"this manual and English forums all use the same words. The Thai manual "
+"writes every menu as Blender shows it."
+msgstr "ชื่อเมนูตรงกับ Blender ภาษาอังกฤษ ทำให้ค้นด้วย {kbd}`F3` อ่านคู่มือนี้ และอ่านฟอรัมภาษาอังกฤษ ได้ตรงกันหมด คู่มือภาษาไทยนี้เขียนชื่อเมนูตามที่ Blender แสดงเสมอ"
+
+msgid "How do I report a problem?"
+msgstr "เจอปัญหา จะแจ้งอย่างไร"
+
+msgid "See [Reporting a bug](troubleshooting.md#reporting-a-bug)."
+msgstr "ดู [แจ้งปัญหา](troubleshooting.md#reporting-a-bug)"
+

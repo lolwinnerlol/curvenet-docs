@@ -1,0 +1,138 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Driven poses"
+msgstr "ท่าที่ขับด้วยตัวควบคุม"
+
+msgid ""
+"A bone or a knot (the **control**) can pose other knots (the **driven "
+"knots**): push the eye knot down and the lids close."
+msgstr "bone หรือ knot ตัวหนึ่ง (**ตัวควบคุม**) โพส knot อื่นได้ (**knot ที่ถูกขับ**) เช่น กด knot ลูกตาลง แล้วเปลือกตาปิด"
+
+msgid ""
+"It is Blender's own **Action constraint** on each driven knot, so it "
+"plays in a shot, on a render farm and in a file with no add-on."
+msgstr "มันคือ **Action constraint** ของ Blender เองบน knot ที่ถูกขับแต่ละตัว จึงเล่นได้ในช็อต บนเรนเดอร์ฟาร์ม และในไฟล์ที่ไม่มีส่วนเสริม"
+
+msgid "Record a pose"
+msgstr "บันทึกท่า"
+
+#, python-brace-format
+msgid ""
+"In the rig's Pose Mode, move the control away from rest ({kbd}`G` "
+"{kbd}`Z` on the eye knot, or rotate a brow bone)."
+msgstr "ใน Pose Mode ของริก ขยับตัวควบคุมออกจากท่าพัก ({kbd}`G` {kbd}`Z` ที่ knot ลูกตา หรือหมุน bone คิ้ว)"
+
+#, python-brace-format
+msgid ""
+"Select the knots to drive and pose them ({kbd}`G`, {kbd}`R`, {kbd}`S`, "
+"their tangent handles too), then {kbd}`Shift-LMB` the **control last**, "
+"so it is active, as with Blender's Add Constraint (with Targets). A "
+"Shift-click on a bone keeps the knots selected."
+msgstr "เลือก knot ที่จะขับแล้วโพสมัน ({kbd}`G`, {kbd}`R`, {kbd}`S` และ tangent handle ของมันด้วย) แล้ว {kbd}`Shift-LMB` ที่ **ตัวควบคุมเป็นตัวสุดท้าย** ให้เป็นตัว active เหมือน Add Constraint (with Targets) ของ Blender การ Shift + คลิกบน bone ยังเก็บ knot ที่เลือกไว้"
+
+#, python-brace-format
+msgid ""
+"Choose {menuselection}`Pose --> Curvenet --> Record Driven Pose` (also in"
+" {menuselection}`Pose --> Constraints` and the knot menu). Nothing moves:"
+" the pose is stored at the control's value and the knots' own channels go"
+" back to rest."
+msgstr "เลือก {menuselection}`Pose --> Curvenet --> Record Driven Pose` (อยู่ใน {menuselection}`Pose --> Constraints` และเมนูของ knot ด้วย) ไม่มีอะไรขยับ: ท่าถูกเก็บไว้ที่ค่าของตัวควบคุม และแชนเนลของ knot กลับไปท่าพัก"
+
+msgid ""
+"Move the control: the knots follow in a straight line from rest to the "
+"stored pose, and hold past it. The other direction does nothing until you"
+" store a pose there."
+msgstr "ขยับตัวควบคุม: knot ตามเป็นเส้นตรงจากท่าพักไปท่าที่เก็บไว้ และค้างไว้เมื่อเลยไป อีกทิศหนึ่งไม่ทำอะไรจนกว่าจะเก็บท่าไว้ทางนั้นด้วย"
+
+msgid "In-betweens and options"
+msgstr "ท่ากลางทางและตัวเลือก"
+
+msgid ""
+"**In-betweens:** put the control at any value, pose the knots (they show "
+"the stored line there; your move goes on top), and Record again. The pose"
+" at that value is replaced or added. Recording twice at one value is "
+"recording once."
+msgstr "**ท่ากลางทาง:** ตั้งตัวควบคุมไว้ที่ค่าไหนก็ได้ โพส knot (มันแสดงท่าตามเส้นที่เก็บไว้ การขยับของคุณซ้อนด้านบน) แล้ว Record อีกครั้ง ท่าที่ค่านั้นจะถูกแทนที่หรือเพิ่มเข้าไป Record สองครั้งที่ค่าเดียวกันเท่ากับครั้งเดียว"
+
+#, python-brace-format
+msgid ""
+"**{kbd}`F9`:** **Channel** is Auto (the channel the control moved most "
+"since rest) or any of the nine. The control's value is always read, never"
+" typed."
+msgstr "**{kbd}`F9`:** **Channel** เป็น Auto (แชนเนลที่ตัวควบคุมขยับมากที่สุดจากท่าพัก) หรือเลือกเองหนึ่งในเก้า ค่าของตัวควบคุมอ่านจากตัวควบคุมเสมอ ไม่ต้องพิมพ์"
+
+msgid ""
+"**X-Mirror** (Pose Options) on: Record writes both sides at once. It "
+"refuses a knot or a control with no twin, by name: turn X-Mirror off to "
+"record one side."
+msgstr "เปิด **X-Mirror** (Pose Options): Record เขียนทั้งสองฝั่งพร้อมกัน และจะไม่ยอมถ้า knot หรือตัวควบคุมไม่มีคู่ โดยบอกชื่อ ปิด X-Mirror เพื่อบันทึกฝั่งเดียว"
+
+#, python-brace-format
+msgid ""
+"**Several controls** on one knot add up (locations add, rotations turn, "
+"scales multiply). An animator's keys on a driven knot go on top; "
+"{kbd}`Alt-G` / {kbd}`Alt-R` / {kbd}`Alt-S` put it back on the driven "
+"pose."
+msgstr "**ตัวควบคุมหลายตัว** บน knot เดียวรวมกัน (ตำแหน่งบวกกัน การหมุนต่อกัน การย่อขยายคูณกัน) คีย์ของแอนิเมเตอร์บน knot ที่ถูกขับซ้อนด้านบน {kbd}`Alt-G` / {kbd}`Alt-R` / {kbd}`Alt-S` คืนกลับไปท่าที่ถูกขับ"
+
+#, python-brace-format
+msgid ""
+"Each driven knot shows its constraint, \"CN <control> <Channel>\", in "
+"{menuselection}`Properties --> Bone Constraints`, editable as any."
+msgstr "knot ที่ถูกขับแต่ละตัวแสดง constraint ชื่อ \"CN <control> <Channel>\" ใน {menuselection}`Properties --> Bone Constraints` แก้ได้เหมือน constraint ทั่วไป"
+
+msgid "Clear a pose"
+msgstr "ลบท่า"
+
+#, python-brace-format
+msgid ""
+"**Clear Driven Pose:** select the driven knots, then the control. Its "
+"constraints and keys go ({kbd}`F9` **Only This Value**: just the pose at "
+"the control's current value). With only knots selected, every driver of "
+"those knots goes."
+msgstr "**Clear Driven Pose:** เลือก knot ที่ถูกขับ แล้วเลือกตัวควบคุม constraint และคีย์ของมันจะหายไป ({kbd}`F9` **Only This Value**: ลบเฉพาะท่าที่ค่าปัจจุบันของตัวควบคุม) ถ้าเลือกแค่ knot ทุกตัวขับของ knot เหล่านั้นจะหายไป"
+
+msgid "Refused"
+msgstr "ไม่ยอมเมื่อ"
+
+msgid ""
+"Nothing selected, no control, the control at rest, a knot that drives its"
+" own control, or a linked rig (record in the rig's own file)."
+msgstr "ไม่ได้เลือกอะไร ไม่มีตัวควบคุม ตัวควบคุมอยู่ในท่าพัก knot ที่ขับตัวควบคุมของตัวเอง หรือริกที่ลิงก์มา (บันทึกในไฟล์ของริกเอง)"
+
+msgid ""
+"A knot deleted in Edit Mode leaves every driver. A knot control deleted "
+"in Edit Mode takes its constraints with it."
+msgstr "knot ที่ลบใน Edit Mode จะหลุดจากตัวขับทั้งหมด knot ที่เป็นตัวควบคุมถูกลบ constraint ที่ขึ้นกับมันก็ไปด้วย"
+
+#, python-brace-format
+msgid ""
+"An ordinary control bone deleted in Edit Mode leaves its knots reading "
+"nothing. {menuselection}`Armature --> Curvenet --> Problems` lists them, "
+"and Clear Driven Pose is the fix."
+msgstr "bone ตัวควบคุมทั่วไปที่ถูกลบใน Edit Mode ทำให้ knot ของมันไม่อ่านอะไร {menuselection}`Armature --> Curvenet --> Problems` จะแสดงรายการเหล่านี้ และ Clear Driven Pose คือวิธีแก้"
+
+msgid ""
+"Limits that are known are in [Known issues](../help/known-issues.md"
+"#driven-poses)."
+msgstr "ดูข้อจำกัดที่รู้แล้วที่ [Known issues](../help/known-issues.md#driven-poses)"
+

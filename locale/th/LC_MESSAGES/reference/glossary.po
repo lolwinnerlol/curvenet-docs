@@ -1,0 +1,151 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Glossary"
+msgstr "คำที่ใช้ในคู่มือ"
+
+msgid "Net"
+msgstr "เน็ต (net)"
+
+msgid ""
+"The network of knots and curves on the face. A rig has one net; it can be"
+" drawn on several meshes."
+msgstr "เครือข่ายของ knot และเส้นโค้งบนหน้า ริกหนึ่งตัวมีเน็ตเดียว วาดได้บนหลายเมช"
+
+msgid "Knot"
+msgstr ""
+
+msgid ""
+"A point of the net. Each knot is a hidden bone of the rig (in the \"CN "
+"Data\" collection), so animators select and key it like a bone."
+msgstr "จุดบนเน็ต แต่ละตัวคือ bone ที่ซ่อนอยู่ในริก (collection \"CN Data\") แอนิเมเตอร์เลือกและคีย์ได้เหมือน bone"
+
+msgid "Curve"
+msgstr "เส้นโค้ง (curve)"
+
+msgid "A line that joins two knots. The face follows the curves."
+msgstr "เส้นที่เชื่อม knot สองตัว หน้าตามเส้นโค้งเหล่านี้"
+
+msgid "Tangent handle"
+msgstr ""
+
+msgid ""
+"The handle at a knot that shapes the curve there. Its tip is a yellow dot"
+" with a black rim."
+msgstr "ด้ามจับที่ปลาย knot ใช้ดัดเส้นโค้งตรงนั้น ปลายเป็นจุดสีเหลืองขอบดำ"
+
+msgid "Knot type"
+msgstr "ชนิดของ knot"
+
+msgid ""
+"**Auto**, **Smooth** or **Sharp**: whether the curve passes through the "
+"knot smoothly or turns a corner there."
+msgstr "**Auto**, **Smooth** หรือ **Sharp**: เส้นโค้งผ่าน knot แบบโค้งต่อเนื่องหรือหักมุม"
+
+msgid "Bind"
+msgstr "ไบนด์ (bind)"
+
+msgid ""
+"Working out how much each part of the face follows each curve, as "
+"automatic weights do for bones."
+msgstr "คำนวณว่าแต่ละส่วนของหน้าตามเส้นโค้งไหนเท่าไร เหมือนการทำ weight อัตโนมัติ"
+
+msgid "Curvenet layer"
+msgstr "ชั้น Curvenet"
+
+msgid ""
+"The Geometry Nodes modifier named \"Curvenet\" on the face, right after "
+"the Armature modifier. It makes the face follow the knots, and plays with"
+" no add-on."
+msgstr "Geometry Nodes modifier ชื่อ \"Curvenet\" บนหน้า อยู่ถัดจาก Armature modifier ทำให้หน้าขยับตาม knot และเล่นได้โดยไม่ต้องมีส่วนเสริม"
+
+msgid "Curvenet Layer"
+msgstr ""
+
+msgid ""
+"The modifier on an object that sits on the face (a brow, lashes), so it "
+"follows the knots too."
+msgstr "modifier บนวัตถุที่อยู่บนหน้า (คิ้ว ขนตา) ทำให้มันตาม knot ด้วย"
+
+msgid "Curvenet Rig"
+msgstr ""
+
+msgid ""
+"An Armature modifier given to a mesh the rig did not deform yet. It ties "
+"the mesh to the rig and moves nothing."
+msgstr "Armature modifier ที่ใส่ให้เมชที่ริกยังไม่เคยขยับ ผูกเมชกับริกโดยไม่ขยับอะไร"
+
+msgid "Twin"
+msgstr "คู่ (twin)"
+
+msgid "The knot on the other side that mirrors a knot."
+msgstr "knot ฝั่งตรงข้ามที่เป็นมิเรอร์ของ knot นี้"
+
+msgid "Centre line"
+msgstr "เส้นกลาง (centre line)"
+
+msgid "The rig's X = 0 plane, drawn in light blue while X-Axis Mirror is on."
+msgstr "ระนาบ X = 0 ของริก วาดเป็นสีฟ้าอ่อนเมื่อเปิด X-Axis Mirror"
+
+msgid "Mesh edge"
+msgstr "ขอบเมช (mesh edge)"
+
+msgid ""
+"The mean edge length of the mesh where the knots are, used for distances "
+"such as \"knots at least 2 mesh edges apart\"."
+msgstr "ความยาวขอบโดยเฉลี่ยของเมชตรงที่ knot อยู่ ใช้วัดระยะห่าง เช่น \"knot ห่างกันอย่างน้อย 2 ขอบเมช\""
+
+msgid "Changed since Bind"
+msgstr ""
+
+msgid ""
+"The net or the mesh changed after the bind. The face plays the old bind "
+"until you bind again."
+msgstr "เน็ตหรือเมชเปลี่ยนหลังไบนด์ หน้ายังเล่นการไบนด์เดิมจนกว่าจะไบนด์ใหม่"
+
+msgid "Control"
+msgstr "ตัวควบคุม (control)"
+
+msgid "A bone or a knot that drives other knots through an Action constraint."
+msgstr "bone หรือ knot ที่ขับ knot ตัวอื่นผ่าน Action constraint"
+
+msgid "Driven knot"
+msgstr "knot ที่ถูกขับ (driven knot)"
+
+msgid "A knot that follows a control."
+msgstr "knot ที่ตามตัวควบคุม"
+
+msgid "Test Poses"
+msgstr ""
+
+msgid ""
+"A command that tries the bound face on a set of poses and reports gross "
+"failures."
+msgstr "คำสั่งที่ลองโพสหน้าที่ไบนด์แล้วกับชุดโพส และรายงานความผิดปกติร้ายแรง"
+
+msgid "Proposal"
+msgstr "ข้อเสนอเน็ต (proposal)"
+
+msgid ""
+"A `.curvenet.json` file that holds a net, unbound: a template, or a net "
+"made by a script."
+msgstr "ไฟล์ `.curvenet.json` ที่เก็บเน็ตที่ยังไม่ไบนด์ ใช้เป็นแม่แบบหรือรับเน็ตจากสคริปต์"
+

@@ -1,0 +1,349 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Checking"
+msgstr "การตรวจ"
+
+msgid "The marks on the net"
+msgstr "เครื่องหมายบนเน็ต"
+
+msgid ""
+"The net is checked after every edit. A problem is marked on the net and "
+"named in the status bar."
+msgstr "เน็ตถูกตรวจทุกครั้งที่แก้ ปัญหาจะถูกทำเครื่องหมายบนเน็ตและบอกในแถบสถานะ"
+
+msgid ""
+"A **red** ring round a knot, or a thick red line along a curve, is an "
+"**error**. The bind refuses it. Only two kinds are errors: Same spot and "
+"Spacing."
+msgstr ""
+"**วงสีแดง** รอบ knot หรือเส้นสีแดงหนาตามเส้นโค้ง คือ **error** "
+"การไบนด์จะไม่ยอม มีแค่สองชนิดที่เป็น error: Same spot และ Spacing"
+
+msgid ""
+"An **orange** ring or line is a **warning**. The net binds, but binds "
+"worse there, or does something you may not have meant."
+msgstr ""
+"**วงหรือเส้นสีส้ม** คือ **warning** ไบนด์ได้ แต่ตรงนั้นผลจะแย่ลง "
+"หรือเน็ตทำบางอย่างที่คุณอาจไม่ได้ตั้งใจ"
+
+msgid "Check"
+msgstr "ชนิด"
+
+msgid "Severity"
+msgstr "ระดับ"
+
+msgid "What it means"
+msgstr "ความหมาย"
+
+msgid "What to do"
+msgstr "ควรทำ"
+
+msgid "Same spot"
+msgstr ""
+
+msgid "error"
+msgstr ""
+
+msgid "Two knots on one spot"
+msgstr "knot สองตัวอยู่จุดเดียวกัน"
+
+#, python-brace-format
+msgid "Merge them ({kbd}`M`), or move one at least 2 mesh edges away"
+msgstr "รวมกัน ({kbd}`M`) หรือขยับตัวหนึ่งออกไปอย่างน้อย 2 ขอบเมช"
+
+msgid "Spacing"
+msgstr ""
+
+msgid "error when very close, warning under 1 mesh edge"
+msgstr "error เมื่อชิดมาก, warning เมื่อห่างน้อยกว่า 1 ขอบเมช"
+
+msgid "Knots too close: their drags do not reach the face"
+msgstr "knot ชิดกันเกินไป แรงดึงของมันไปไม่ถึงหน้า"
+
+msgid "Move them at least 2 mesh edges apart, or merge them"
+msgstr "ขยับให้ห่างอย่างน้อย 2 ขอบเมช หรือรวมกัน"
+
+msgid "Island"
+msgstr ""
+
+msgid "warning"
+msgstr ""
+
+msgid ""
+"A knot sits on a separate part of the face object (an eyeball inside it),"
+" so that part will move with the net; or a curve joins two parts"
+msgstr ""
+"knot อยู่บนส่วนที่แยกจากหน้าใน object เดียวกัน (เช่น ลูกตาข้างใน) "
+"ส่วนนั้นจะขยับตามเน็ต หรือเส้นโค้งเชื่อมสองส่วน"
+
+msgid ""
+"To keep that part still, move the knot onto the face, or keep the part in"
+" its own object"
+msgstr ""
+"ถ้าอยากให้ส่วนนั้นนิ่ง ย้าย knot มาบนหน้า หรือแยกส่วนนั้นเป็น object "
+"ของตัวเอง"
+
+msgid "Off face"
+msgstr ""
+
+msgid ""
+"A curve leaves the face across a hole (straight across an eye socket); "
+"the face cannot follow it there"
+msgstr "เส้นโค้งข้ามรูออกนอกหน้า (เช่น ตรงข้ามเบ้าตา) หน้าตามเส้นตรงนั้นไม่ได้"
+
+msgid "Draw it round the hole, or add a knot so it stays on the face"
+msgstr "วาดอ้อมรู หรือเพิ่ม knot ให้เส้นอยู่บนหน้า"
+
+msgid "Crossing"
+msgstr ""
+
+msgid "Two curves cross with no knot where they cross"
+msgstr "เส้นโค้งสองเส้นตัดกันโดยไม่มี knot ตรงจุดตัด"
+
+msgid "Add a knot at the crossing, or move one curve off the other"
+msgstr "เพิ่ม knot ตรงจุดตัด หรือขยับเส้นหนึ่งออก"
+
+msgid "Close"
+msgstr ""
+
+msgid "Two curves that share no knot run closer than a mesh edge"
+msgstr "เส้นโค้งสองเส้นที่ไม่มี knot ร่วมกัน วิ่งชิดกันน้อยกว่าหนึ่งขอบเมช"
+
+msgid "Move them a mesh edge apart, or join them at a knot"
+msgstr "ขยับให้ห่างหนึ่งขอบเมช หรือเชื่อมกันที่ knot"
+
+msgid "Open loop"
+msgstr ""
+
+msgid ""
+"No closed loop encloses the net, or an open curve lies outside every "
+"closed loop"
+msgstr "ไม่มีวงปิดล้อมเน็ต หรือมีเส้นเปิดอยู่นอกทุกวงปิด"
+
+msgid "Close an outer loop round the region"
+msgstr "ปิดวงนอกรอบพื้นที่"
+
+msgid "No twin"
+msgstr ""
+
+msgid ""
+"A knot has no mirror twin in a part of the net that is meant to be "
+"symmetric"
+msgstr "knot ไม่มีคู่มิเรอร์ ในส่วนของเน็ตที่ควรสมมาตร"
+
+msgid "Symmetrize, or move the knot or its twin onto the mirror place"
+msgstr "Symmetrize หรือขยับ knot หรือคู่ไปที่ตำแหน่งมิเรอร์"
+
+msgid "Detached"
+msgstr ""
+
+msgid ""
+"The knots were drawn on another version of the mesh (the mesh was edited "
+"after drawing)"
+msgstr "knot ถูกวาดบนเมชเวอร์ชันอื่น (เมชถูกแก้หลังวาด)"
+
+msgid ""
+"The bind puts each back on the nearest place of the mesh: check where "
+"they land, or redraw them"
+msgstr ""
+"การไบนด์จะวาง knot แต่ละตัวกลับบนจุดที่ใกล้ที่สุดของเมช ตรวจว่าไปลงตรงไหน"
+" หรือวาดใหม่"
+
+msgid "Cross mesh"
+msgstr ""
+
+msgid "A curve joins knots on two different meshes and moves neither"
+msgstr "เส้นโค้งเชื่อม knot บนสองเมชที่ต่างกัน และไม่ขยับเมชไหนเลย"
+
+msgid ""
+"Draw a knot on each side of the seam, move a knot nearer, or join the "
+"meshes"
+msgstr "วาง knot ทั้งสองฝั่งของรอยต่อ ขยับ knot ให้ใกล้กว่า หรือรวมเมช"
+
+msgid ""
+"\"Mesh edges\" are measured on the mesh where the knots are, so a dense "
+"lip and a coarse cheek are each judged by their own edges."
+msgstr ""
+"\"ขอบเมช\" วัดจากเมชที่ knot อยู่ "
+"ริมฝีปากที่ถี่และแก้มที่หยาบจึงวัดด้วยขอบของตัวเอง"
+
+msgid ""
+"If one check of a net takes longer than 0.2 seconds (1 second for the "
+"first), the check is turned off for that net while you draw, and the "
+"console says so. Leaving Edit Mode and the bind still judge the net."
+msgstr ""
+"ถ้าการตรวจหนึ่งครั้งใช้เวลาเกิน 0.2 วินาที (ครั้งแรก 1 วินาที) "
+"การตรวจระหว่างวาดจะถูกปิดสำหรับเน็ตนั้น และ console จะบอกไว้ ตอนออกจาก "
+"Edit Mode และตอนไบนด์ยังตรวจเน็ตตามปกติ"
+
+msgid "Problems"
+msgstr "รายการปัญหา (Problems)"
+
+#, python-brace-format
+msgid ""
+"{menuselection}`Armature --> Curvenet --> Problems` lists every problem "
+"the check found, with its knots. Click a row to frame it in the view."
+msgstr ""
+"{menuselection}`Armature --> Curvenet --> Problems` "
+"แสดงทุกปัญหาที่การตรวจพบ พร้อม knot ที่เกี่ยวข้อง "
+"กดแถวหนึ่งเพื่อซูมไปที่ปัญหานั้น"
+
+msgid "The net's state"
+msgstr "สถานะของเน็ต"
+
+#, python-brace-format
+msgid ""
+"{menuselection}`Armature --> Curvenet` and {menuselection}`Pose --> "
+"Curvenet` start with the net line, for example \"Curvenet: 110 knots on 3"
+" meshes\", and, for each mesh that is not up to date, a line such as "
+"\"Shirt: Changed since Bind\"."
+msgstr ""
+"{menuselection}`Armature --> Curvenet` และ {menuselection}`Pose --> "
+"Curvenet` เริ่มด้วยบรรทัดของเน็ต เช่น \"Curvenet: 110 knots on 3 meshes\""
+" และสำหรับเมชที่ยังไม่เป็นปัจจุบัน จะมีบรรทัดเช่น \"Shirt: Changed since "
+"Bind\""
+
+msgid "State"
+msgstr "สถานะ"
+
+msgid "Meaning"
+msgstr "ความหมาย"
+
+msgid "**Bound: N knots**"
+msgstr ""
+
+msgid "Bound and up to date"
+msgstr "ไบนด์แล้วและเป็นปัจจุบัน"
+
+msgid "**Changed since Bind**"
+msgstr ""
+
+msgid ""
+"The mesh's part of the net, or the mesh, changed since the bind. It plays"
+" the old bind until you bind it again"
+msgstr ""
+"เน็ตส่วนของเมชนี้ (หรือเมชเอง) เปลี่ยนหลังไบนด์ "
+"หน้ายังเล่นการไบนด์เดิมจนกว่าจะไบนด์ใหม่"
+
+msgid "**Not bound**"
+msgstr ""
+
+msgid "Not bound yet"
+msgstr "ยังไม่ได้ไบนด์"
+
+msgid "**Linked (...)**"
+msgstr ""
+
+msgid "A linked character: bind in the character's own file"
+msgstr "ตัวละครถูกลิงก์มา การไบนด์ต้องทำในไฟล์ของตัวละครเอง"
+
+msgid ""
+"Click the net line to open **Meshes**: one row per mesh with its state. A"
+" row binds that mesh."
+msgstr ""
+"กดบรรทัดของเน็ตเพื่อเปิด **Meshes**: แถวละเมชพร้อมสถานะ "
+"กดแถวเพื่อไบนด์เมชนั้น"
+
+msgid ""
+"A rig whose knots have no face in the scene (a shot that links only the "
+"armature) reads \"Curvenet: N knots, no face in this scene\"."
+msgstr ""
+"ถ้าไม่มีหน้าในฉาก (ช็อตที่ลิงก์มาแค่ armature) บรรทัดจะเป็น \"Curvenet: N"
+" knots, no face in this scene\""
+
+msgid "The diagnostic report"
+msgstr "รายงานสำหรับแจ้งปัญหา"
+
+msgid ""
+"The bind's issues are marked on the net, not listed in the interface. "
+"**Copy Diagnostic Report** copies a report of the net, its binds and "
+"every issue, to paste into a bug report with the file."
+msgstr ""
+"ปัญหาของการไบนด์ถูกทำเครื่องหมายบนเน็ต ไม่ได้ลิสต์ไว้ใน interface **Copy "
+"Diagnostic Report** คัดลอกรายงานของเน็ต การไบนด์ และปัญหาทั้งหมด "
+"ไว้วางในรายงานบั๊กพร้อมไฟล์"
+
+msgid "Line in the report"
+msgstr "ข้อความในรายงาน"
+
+#, python-format
+msgid "\"<knot> reaches only N% of its drag\""
+msgstr ""
+
+msgid "Space the knots there at least 2 mesh edges apart"
+msgstr "เว้นระยะ knot ตรงนั้นอย่างน้อย 2 ขอบเมช"
+
+msgid "\"Curve N is not cut at N% along it\""
+msgstr ""
+
+msgid ""
+"The cut could not follow the curve there: often a knot on another part of"
+" the mesh, or a split seam"
+msgstr ""
+"การตัดตามเส้นโค้งตรงนั้นไม่ได้ มักเพราะ knot อยู่บนอีกส่วนของเมช "
+"หรือรอยต่อที่แยก"
+
+msgid ""
+"\"Curves N and M are only N of an edge apart: a knot move there is "
+"amplified Nx\""
+msgstr ""
+
+msgid "Move the curves apart, or join them at a knot"
+msgstr "ขยับเส้นให้ห่างกัน หรือเชื่อมกันที่ knot"
+
+msgid "\"The band binder was used: ...\""
+msgstr ""
+
+msgid ""
+"The Cut binder refused the net (the reason follows) and the Band binder "
+"made this bind"
+msgstr "binder แบบ Cut ไม่ยอมรับเน็ต (เหตุผลตามมา) จึงใช้ binder แบบ Band ไบนด์แทน"
+
+msgid "\"<modifier> is above the Curvenet layer\""
+msgstr ""
+
+#, python-brace-format
+msgid "{menuselection}`Pose --> Curvenet --> Fix Order`"
+msgstr ""
+
+msgid "\"N knot bone(s) are missing: bind again\""
+msgstr ""
+
+msgid "Bind again"
+msgstr "ไบนด์ใหม่"
+
+msgid ""
+"\"A deep pocket behind a closed curve is held: only N rings inside it "
+"move\""
+msgstr ""
+
+msgid ""
+"Expected for a mouth bag. Set **Pockets** to **Patch** to turn the rule "
+"off"
+msgstr "ปกติสำหรับถุงปาก ตั้ง **Pockets** เป็น **Patch** เพื่อปิดกฎนี้"
+
+msgid "\"Bound by a newer add-on (vX)\""
+msgstr ""
+
+msgid "Update the add-on before you bind or edit this face"
+msgstr "อัปเดต add-on ก่อนไบนด์หรือแก้หน้านี้"
+

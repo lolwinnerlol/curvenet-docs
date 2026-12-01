@@ -1,0 +1,199 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Quick reference"
+msgstr "อ้างอิงด่วน"
+
+msgid "Rigger"
+msgstr "สำหรับริกเกอร์"
+
+msgid "Task"
+msgstr "งาน"
+
+msgid "Where"
+msgstr "ที่ไหน"
+
+msgid "Draw knots and curves"
+msgstr "วาด knot และเส้นโค้ง"
+
+#, python-brace-format
+msgid "The rig's Edit Mode, **Curvenet** tool, {kbd}`Ctrl-LMB`"
+msgstr "Edit Mode ของริก เครื่องมือ **Curvenet** แล้ว {kbd}`Ctrl-LMB`"
+
+msgid "Add another mesh to the net"
+msgstr "เพิ่มเมชอีกชิ้นเข้าเน็ต"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-LMB` on that mesh with the Curvenet tool"
+msgstr "{kbd}`Ctrl-LMB` บนเมชนั้นด้วยเครื่องมือ Curvenet"
+
+msgid "Lid loop onto the socket"
+msgstr "วางวงเปลือกตาลงบนเบ้าตา"
+
+#, python-brace-format
+msgid "{menuselection}`Armature --> Curvenet --> Snap to Hole Edge`"
+msgstr ""
+
+msgid "Mirror knots"
+msgstr "มิเรอร์ knot"
+
+#, python-brace-format
+msgid ""
+"X-Axis Mirror, or {menuselection}`Armature --> Curvenet --> Symmetrize "
+"Curvenet`"
+msgstr "X-Axis Mirror หรือ {menuselection}`Armature --> Curvenet --> Symmetrize Curvenet`"
+
+msgid "See every problem"
+msgstr "ดูปัญหาทั้งหมด"
+
+#, python-brace-format
+msgid "{menuselection}`Armature --> Curvenet --> Problems`"
+msgstr ""
+
+msgid "Bind"
+msgstr "ไบนด์"
+
+#, python-brace-format
+msgid "Object Mode: face, then rig, {kbd}`Ctrl-P` > **With Curvenet**"
+msgstr "Object Mode: เลือกหน้า แล้วเลือกริก จากนั้น {kbd}`Ctrl-P` > **With Curvenet**"
+
+msgid "Unbind"
+msgstr "เลิกไบนด์"
+
+#, python-brace-format
+msgid "{kbd}`Alt-P` > **Clear Curvenet**"
+msgstr ""
+
+msgid "Bind settings"
+msgstr "ตั้งค่าการไบนด์"
+
+msgid "The Curvenet tool's settings in the header"
+msgstr "การตั้งค่าของเครื่องมือ Curvenet ที่หัววิวพอร์ต"
+
+msgid "Check the bind"
+msgstr "ตรวจการไบนด์"
+
+#, python-brace-format
+msgid "{menuselection}`Pose --> Curvenet --> Test Poses`"
+msgstr ""
+
+msgid "Brows and lashes"
+msgstr "คิ้วและขนตา"
+
+#, python-brace-format
+msgid "Select them, then the rig, {kbd}`Ctrl-P` > **With Curvenet**"
+msgstr "เลือกคิ้วและขนตา แล้วเลือกริก จากนั้น {kbd}`Ctrl-P` > **With Curvenet**"
+
+msgid "A control that poses knots"
+msgstr "ตัวควบคุมที่ขยับ knot"
+
+#, python-brace-format
+msgid "{menuselection}`Pose --> Curvenet --> Record Driven Pose`"
+msgstr ""
+
+msgid "Name knots by position"
+msgstr "ตั้งชื่อ knot ตามตำแหน่ง"
+
+#, python-brace-format
+msgid "{menuselection}`Pose --> Names --> Rename Knots by Position`"
+msgstr ""
+
+msgid "Export"
+msgstr "ส่งออก"
+
+#, python-brace-format
+msgid ""
+"{menuselection}`File --> Export --> Alembic for Curvenet` or **Universal "
+"Scene Description for Curvenet**"
+msgstr "{menuselection}`File --> Export --> Alembic for Curvenet` หรือ **Universal Scene Description for Curvenet**"
+
+msgid "Animator"
+msgstr "สำหรับแอนิเมเตอร์"
+
+msgid "Key"
+msgstr "คีย์"
+
+msgid "Select a knot"
+msgstr "เลือก knot"
+
+#, python-brace-format
+msgid "{kbd}`LMB` ({kbd}`Shift` adds)"
+msgstr "{kbd}`LMB` (กด {kbd}`Shift` เพื่อเพิ่ม)"
+
+msgid "Move, rotate, scale"
+msgstr "ขยับ หมุน ย่อขยาย"
+
+#, python-brace-format
+msgid "{kbd}`G`, {kbd}`R`, {kbd}`S`"
+msgstr ""
+
+msgid "Knot's own axes"
+msgstr "แกนของ knot เอง"
+
+#, python-brace-format
+msgid "{kbd}`X` / {kbd}`Y` / {kbd}`Z` twice"
+msgstr "{kbd}`X` / {kbd}`Y` / {kbd}`Z` สองครั้ง"
+
+#, python-brace-format
+msgid "{kbd}`I`"
+msgstr ""
+
+msgid "Clear transform"
+msgstr "ล้าง transform"
+
+#, python-brace-format
+msgid "{kbd}`Alt-G`, {kbd}`Alt-R`, {kbd}`Alt-S`"
+msgstr ""
+
+msgid "Mirror while posing"
+msgstr "มิเรอร์ตอนโพส"
+
+msgid "X-Mirror in the header"
+msgstr "X-Mirror ที่หัววิวพอร์ต"
+
+msgid "Paste flipped"
+msgstr "วางแบบกลับด้าน"
+
+#, python-brace-format
+msgid "{kbd}`Shift-Ctrl-V`"
+msgstr ""
+
+msgid "Show or hide knots"
+msgstr "เปิดหรือซ่อน knot"
+
+#, python-brace-format
+msgid "{menuselection}`Overlays --> Bones --> Curvenet`"
+msgstr ""
+
+msgid "Knot paths"
+msgstr "เส้นทางของ knot"
+
+#, python-brace-format
+msgid "{menuselection}`Pose --> Motion Paths --> Calculate Knot Paths`"
+msgstr ""
+
+msgid "Colour of many knots"
+msgstr "สีของ knot หลายตัว"
+
+#, python-brace-format
+msgid "{menuselection}`Properties --> Bone --> Curvenet Knot`"
+msgstr ""
+

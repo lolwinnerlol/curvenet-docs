@@ -1,0 +1,519 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Menus"
+msgstr "เมนูทั้งหมด"
+
+#, python-brace-format
+msgid ""
+"Every entry, as Blender shows it. {kbd}`F3` (Menu Search) finds every "
+"Curvenet command too."
+msgstr "ชื่อรายการเขียนตามที่เห็นใน Blender กด {kbd}`F3` (Menu Search) ก็ค้นเจอทุกคำสั่งของ Curvenet"
+
+msgid "Object Mode"
+msgstr ""
+
+msgid "Where"
+msgstr "ที่"
+
+msgid "Entry"
+msgstr "รายการ"
+
+msgid "What it does"
+msgstr "ทำอะไร"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-P` and {menuselection}`Object --> Parent`"
+msgstr "{kbd}`Ctrl-P` และ {menuselection}`Object --> Parent`"
+
+msgid "**With Curvenet**"
+msgstr ""
+
+msgid ""
+"With a rig that has a net active: binds the selected meshes that have "
+"knots, then makes the other selected objects follow the mesh they lie on"
+msgstr "(ริกที่มีเน็ตเป็น active) ไบนด์เมชที่เลือกซึ่งมี knot แล้วให้วัตถุอื่นที่เลือกตามเมชที่มันวางทับ"
+
+#, python-brace-format
+msgid "{kbd}`Alt-P` and {menuselection}`Object --> Parent`"
+msgstr "{kbd}`Alt-P` และ {menuselection}`Object --> Parent`"
+
+msgid "**Clear Curvenet**"
+msgstr ""
+
+msgid "Unbinds the selected meshes and removes the other objects' layers"
+msgstr "เลิกไบนด์เมชที่เลือก และเอาชั้นของวัตถุอื่นออก"
+
+#, python-brace-format
+msgid "{menuselection}`Object --> Parent`"
+msgstr ""
+
+msgid "**Clear Curvenet Layer**"
+msgstr ""
+
+msgid "Removes the Curvenet Layer from the selected objects"
+msgstr "เอา Curvenet Layer ออกจากวัตถุที่เลือก"
+
+msgid "On a rig with no net, both keys are Blender's own."
+msgstr "ถ้าริกไม่มีเน็ต ทั้งสองปุ่มเป็นของ Blender ตามปกติ"
+
+msgid "The rig's Edit Mode"
+msgstr "Edit Mode ของริก"
+
+msgid "The toolbar"
+msgstr "แถบเครื่องมือ"
+
+msgid "The **Curvenet** tool"
+msgstr "เครื่องมือ **Curvenet**"
+
+msgid ""
+"Draws, picks and edits knots and curves ([Keys](keys.md#the-rigs-edit-"
+"mode))"
+msgstr "วาด เลือก และแก้ knot กับเส้นโค้ง (ดู [ปุ่มลัด](keys.md#the-rigs-edit-mode))"
+
+msgid "Blender's select and transform tools"
+msgstr "เครื่องมือเลือกและ transform ของ Blender"
+
+msgid "Select, drag and box-select knots together with bones"
+msgstr "เลือก ลาก และเลือกแบบกล่อง knot พร้อมกับ bone ได้"
+
+msgid "Armature > Curvenet"
+msgstr ""
+
+msgid "Also in the Edit Mode right-click menu."
+msgstr "มีในเมนูคลิกขวาของ Edit Mode ด้วย"
+
+msgid "The net line (\"Curvenet: N knots on M meshes\")"
+msgstr "บรรทัดของเน็ต (\"Curvenet: N knots on M meshes\")"
+
+msgid "Opens **Meshes**: one row per mesh with its state; a row binds that mesh"
+msgstr "เปิดเมนู **Meshes**: แถวละเมชพร้อมสถานะ กดแถวเพื่อไบนด์เมชนั้น"
+
+msgid "**Draw Curvenet**"
+msgstr ""
+
+msgid "Enters the rig's Edit Mode and picks the Curvenet tool"
+msgstr "เข้า Edit Mode ของริกและเลือกเครื่องมือ Curvenet"
+
+msgid "**Knot Type**"
+msgstr ""
+
+#, python-brace-format
+msgid "Auto, Smooth or Sharp for the selected knots ({kbd}`F9`)"
+msgstr "Auto, Smooth หรือ Sharp ของ knot ที่เลือก ({kbd}`F9` เปลี่ยนได้)"
+
+msgid "**Merge Knots**"
+msgstr ""
+
+#, python-brace-format
+msgid "Merges the selected knots ({kbd}`F9`: At Center, At Last)"
+msgstr "รวม knot ที่เลือก ({kbd}`F9`: At Center, At Last)"
+
+msgid "**Break Knots**"
+msgstr ""
+
+msgid "Breaks the selected knots apart"
+msgstr "แยก knot ที่เลือก"
+
+msgid "**Symmetrize Curvenet**"
+msgstr ""
+
+msgid "Copies the selected knots and their curves to the other side"
+msgstr "มิเรอร์ knot ที่เลือกและเส้นโค้งของมันไปอีกฝั่ง"
+
+msgid "**Snap to Hole Edge**"
+msgstr ""
+
+#, python-brace-format
+msgid ""
+"Moves the selected knots onto the edge loop round the nearest hole "
+"({kbd}`F9`: Rings)"
+msgstr "ย้าย knot ที่เลือกไปที่ edge loop รอบรูที่ใกล้ที่สุด ({kbd}`F9`: Rings)"
+
+msgid "**Auto Merge**"
+msgstr ""
+
+msgid "Blender's Auto Merge toggle"
+msgstr "สวิตช์ Auto Merge ของ Blender"
+
+msgid "**Bind**"
+msgstr ""
+
+msgid "Binds every mesh that is not up to date"
+msgstr "ไบนด์ทุกเมชที่ยังไม่เป็นปัจจุบัน"
+
+msgid "**Unbind**"
+msgstr ""
+
+msgid "Unbinds every bound mesh"
+msgstr "เลิกไบนด์ทุกเมชที่ไบนด์อยู่"
+
+msgid "**Problems**"
+msgstr ""
+
+msgid "Every problem the check found, with its knots; a row frames it"
+msgstr "ทุกปัญหาที่การตรวจพบ พร้อม knot ของมัน กดแถวเพื่อซูมไป"
+
+msgid "**Discard Proposal**"
+msgstr ""
+
+msgid "Shown while a proposal is loaded: removes it, after a confirmation"
+msgstr "(แสดงเมื่อโหลดข้อเสนอเน็ตไว้) ลบข้อเสนอ หลังยืนยัน"
+
+msgid "The Curvenet Knots menu"
+msgstr "เมนู Curvenet Knots"
+
+#, python-brace-format
+msgid ""
+"{kbd}`RMB` or {kbd}`W` with knots selected and no bone, under the "
+"Curvenet tool."
+msgstr "{kbd}`RMB` หรือ {kbd}`W` เมื่อเลือก knot และไม่ได้เลือก bone ใต้เครื่องมือ Curvenet"
+
+msgid "**Subdivide**"
+msgstr ""
+
+#, python-brace-format
+msgid "A knot in the middle of each selected curve ({kbd}`F9`: Number of Cuts)"
+msgstr "เพิ่ม knot กลางเส้นที่เลือก ({kbd}`F9`: Number of Cuts)"
+
+msgid "**Duplicate**"
+msgstr ""
+
+msgid "Copies the selected knots and their curves; the copies follow the mouse"
+msgstr "ทำสำเนา knot ที่เลือกพร้อมเส้น สำเนาตามเมาส์"
+
+msgid "**Extrude**"
+msgstr ""
+
+msgid "A new knot from the active one"
+msgstr "knot ใหม่ต่อจากตัวที่ active"
+
+msgid "**Join**"
+msgstr ""
+
+msgid "Joins two selected knots with a curve"
+msgstr "เชื่อม knot สองตัวที่เลือกด้วยเส้นโค้ง"
+
+msgid "**Merge**"
+msgstr ""
+
+msgid "Merges the selected knots"
+msgstr "รวม knot ที่เลือก"
+
+msgid "Auto, Smooth, Sharp"
+msgstr ""
+
+msgid "**Reset Tangent Handles**"
+msgstr ""
+
+msgid "Resets the selected knots' tangent handles"
+msgstr "คืน tangent handle ของ knot ที่เลือก"
+
+msgid "**Symmetrize**"
+msgstr ""
+
+msgid "Copies to the other side"
+msgstr "มิเรอร์ไปอีกฝั่ง"
+
+msgid "Moves onto the edge loop round the nearest hole"
+msgstr "ย้ายไปที่ edge loop รอบรูที่ใกล้ที่สุด"
+
+msgid "**Bone Collections**"
+msgstr ""
+
+msgid "Moves the knots to a bone collection"
+msgstr "ย้าย knot ไป bone collection"
+
+msgid "**Delete**"
+msgstr ""
+
+msgid "Deletes the selected knots"
+msgstr "ลบ knot ที่เลือก"
+
+msgid "The Curvenet tool's settings"
+msgstr "การตั้งค่าของเครื่องมือ Curvenet"
+
+msgid "In the viewport header, or the sidebar's **Tool** tab."
+msgstr "ในหัววิวพอร์ต หรือแท็บ **Tool** ในแถบด้านข้าง"
+
+msgid "Blender's toggle"
+msgstr "สวิตช์ของ Blender"
+
+msgid "**Bind Settings of <mesh>**"
+msgstr ""
+
+msgid ""
+"The bind settings of the active knot's mesh: **Binder**, **Pockets**, "
+"**Outer Edge**, **Width**, **Bind Shape**, **Distance**, **Follow "
+"Smoothing** ([Bind settings](../rigging/binding.md#bind-settings))"
+msgstr "ค่าการไบนด์ของเมชที่ knot ที่ active อยู่: **Binder**, **Pockets**, **Outer Edge**, **Width**, **Bind Shape**, **Distance**, **Follow Smoothing** (ดู [การตั้งค่าไบนด์](../rigging/binding.md#bind-settings))"
+
+msgid "Pose Mode"
+msgstr ""
+
+msgid "Pose > Curvenet"
+msgstr ""
+
+msgid "Also in the Pose Mode right-click menu."
+msgstr "มีในเมนูคลิกขวาของ Pose Mode ด้วย"
+
+msgid "The net line"
+msgstr "บรรทัดของเน็ต"
+
+msgid "Opens **Meshes**, as in Edit Mode"
+msgstr "เปิดเมนู **Meshes** เหมือนใน Edit Mode"
+
+msgid "**Test Poses**"
+msgstr ""
+
+msgid ""
+"Tries the face on a set of poses and reports in one sentence ([Test "
+"Poses](../rigging/test-poses.md))"
+msgstr "ลองหน้ากับชุดโพสและรายงานเป็นประโยคเดียว (ดู [Test Poses](../rigging/test-poses.md))"
+
+msgid "**Bake to Shape Keys**"
+msgstr ""
+
+msgid ""
+"A copy of the face, and of every object with a layer, with one shape key "
+"per frame"
+msgstr "ทำสำเนาหน้า (และวัตถุที่มีชั้น) ที่มี shape key หนึ่งตัวต่อเฟรม"
+
+msgid "**Record Driven Pose**"
+msgstr ""
+
+msgid "Stores the selected knots' pose at the control's value"
+msgstr "เก็บท่าของ knot ที่เลือกไว้ที่ค่าของตัวควบคุม"
+
+msgid "**Clear Driven Pose**"
+msgstr ""
+
+#, python-brace-format
+msgid "Removes driven poses ({kbd}`F9`: Only This Value)"
+msgstr "ลบท่าที่ถูกขับ ({kbd}`F9`: Only This Value)"
+
+msgid "**Bind**, **Unbind**"
+msgstr ""
+
+msgid "As in Edit Mode"
+msgstr "เหมือนใน Edit Mode"
+
+msgid "**Fix Order**"
+msgstr ""
+
+msgid ""
+"Shown while a mesh's modifiers are in the wrong order: puts the Curvenet "
+"layer back in place"
+msgstr "(แสดงเมื่อ modifier ของเมชอยู่ผิดลำดับ) ย้ายชั้น Curvenet กลับที่ที่ถูก"
+
+msgid "**Repair Curvenet Keys**"
+msgstr ""
+
+msgid ""
+"Shown on a linked rig only: moves the shot's keys onto knots renamed in "
+"the rig's file"
+msgstr "(แสดงเฉพาะบนริกที่ลิงก์มา) ย้ายคีย์ของช็อตไปที่ knot ที่เปลี่ยนชื่อในไฟล์ริก"
+
+msgid "Blender's other Pose Mode menus"
+msgstr "เมนูอื่นของ Blender ใน Pose Mode"
+
+msgid "Entries"
+msgstr "รายการ"
+
+#, python-brace-format
+msgid "{menuselection}`Select --> Curvenet Knots`"
+msgstr ""
+
+msgid "All, None, Invert, Select Loop, Active Selection Set"
+msgstr ""
+
+#, python-brace-format
+msgid "{menuselection}`Pose --> Motion Paths`"
+msgstr ""
+
+msgid "Calculate Knot Paths, Update Knot Paths, Clear Knot Paths"
+msgstr ""
+
+#, python-brace-format
+msgid "{menuselection}`Pose --> Names`"
+msgstr ""
+
+msgid "Rename Knots by Position"
+msgstr ""
+
+#, python-brace-format
+msgid "{menuselection}`Pose --> Constraints`"
+msgstr ""
+
+msgid "Record Driven Pose, Clear Driven Pose"
+msgstr ""
+
+#, python-brace-format
+msgid "{menuselection}`View`"
+msgstr ""
+
+msgid "Frame Selected Knots"
+msgstr ""
+
+msgid "The knot menu"
+msgstr "เมนูของ knot"
+
+#, python-brace-format
+msgid ""
+"{kbd}`RMB` or {kbd}`W` with knots selected, in the **Curvenet** submenu: "
+"Insert Keyframe, Insert Keyframe with Keying Set; Copy Pose, Paste Pose, "
+"Paste X-Flipped Pose; Rename Active Knot...; Push, Relax, Breakdown, "
+"Blend to Neighbour; Calculate Knot Paths, Clear Knot Paths; Hide "
+"Selected, Reveal Hidden; Clear Transform; Smooth Tangents ({kbd}`F9`: "
+"Factor); Record Driven Pose, Clear Driven Pose."
+msgstr "{kbd}`RMB` หรือ {kbd}`W` เมื่อเลือก knot ในเมนูย่อย **Curvenet**: Insert Keyframe, Insert Keyframe with Keying Set; Copy Pose, Paste Pose, Paste X-Flipped Pose; Rename Active Knot...; Push, Relax, Breakdown, Blend to Neighbour; Calculate Knot Paths, Clear Knot Paths; Hide Selected, Reveal Hidden; Clear Transform; Smooth Tangents ({kbd}`F9`: Factor); Record Driven Pose, Clear Driven Pose"
+
+msgid "Panels and checkboxes"
+msgstr "แผงและช่องตั้งค่า"
+
+#, python-brace-format
+msgid "{menuselection}`Overlays --> Bones`"
+msgstr ""
+
+msgid ""
+"The **Curvenet** checkbox: show or hide this character's knots (saved, "
+"overridable in a shot)"
+msgstr "ช่อง **Curvenet**: แสดงหรือซ่อน knot ของตัวละครนี้ (เซฟในไฟล์ override ได้ในช็อต)"
+
+#, python-brace-format
+msgid ""
+"{menuselection}`Properties --> Object Data --> Viewport Display` (the "
+"armature)"
+msgstr "{menuselection}`Properties --> Object Data --> Viewport Display` (ของ armature)"
+
+msgid "The same **Curvenet** checkbox"
+msgstr "ช่อง **Curvenet** ตัวเดียวกัน"
+
+#, python-brace-format
+msgid "{menuselection}`Properties --> Bone`"
+msgstr ""
+
+msgid ""
+"The **Curvenet Knot** box: Bone Color, Wire Width, name, Hide (applies to"
+" every selected knot)"
+msgstr "กล่อง **Curvenet Knot**: Bone Color, Wire Width, ชื่อ, Hide (มีผลกับทุก knot ที่เลือก)"
+
+#, python-brace-format
+msgid "The sidebar ({kbd}`N`) > **Item**"
+msgstr "แถบด้านข้าง ({kbd}`N`) > **Item**"
+
+msgid "The **Curvenet Knot** panel: the active knot's channels and padlocks"
+msgstr "แผง **Curvenet Knot**: แชนเนลของ knot ที่ active พร้อมแม่กุญแจ"
+
+#, python-brace-format
+msgid "{menuselection}`Properties --> Bone Constraints`"
+msgstr ""
+
+msgid "A driven knot's \"CN <control> <Channel>\" constraint"
+msgstr "constraint \"CN <control> <Channel>\" ของ knot ที่ถูกขับ"
+
+msgid "File"
+msgstr ""
+
+#, python-brace-format
+msgid "{menuselection}`File --> Export`"
+msgstr ""
+
+msgid "**Alembic for Curvenet (.abc)**"
+msgstr ""
+
+msgid "Alembic export set up for the curvenet"
+msgstr "ส่งออก Alembic ตั้งค่าไว้สำหรับ Curvenet"
+
+msgid "**Universal Scene Description for Curvenet (.usd*)**"
+msgstr ""
+
+msgid "USD export with Armatures and Shape Keys off"
+msgstr "ส่งออก USD โดยปิด Armatures และ Shape Keys"
+
+msgid "**Curvenet Proposal (.curvenet.json)**"
+msgstr ""
+
+msgid "Writes the net as it stands to a proposal file (a template)"
+msgstr "เขียนเน็ตปัจจุบันเป็นไฟล์ข้อเสนอ (ใช้เป็นแม่แบบได้)"
+
+#, python-brace-format
+msgid "{menuselection}`File --> Import`"
+msgstr ""
+
+msgid "Loads a net from a proposal file onto the face, unbound"
+msgstr "โหลดเน็ตจากไฟล์ข้อเสนอลงบนหน้า ยังไม่ไบนด์"
+
+msgid "Adjust Last Operation (F9)"
+msgstr ""
+
+msgid "Command"
+msgstr "คำสั่ง"
+
+msgid "Options"
+msgstr "ตัวเลือก"
+
+msgid "Snap to Hole Edge"
+msgstr ""
+
+msgid "Rings"
+msgstr ""
+
+msgid "Merge Knots"
+msgstr ""
+
+msgid "At Center, At Last"
+msgstr ""
+
+msgid "Knot Type"
+msgstr ""
+
+msgid "Symmetrize Curvenet"
+msgstr ""
+
+#, python-brace-format
+msgid "None: {kbd}`F9` repeats it"
+msgstr "ไม่มีตัวเลือก {kbd}`F9` ทำซ้ำ"
+
+msgid "Subdivide"
+msgstr ""
+
+msgid "Number of Cuts"
+msgstr ""
+
+msgid "Smooth Tangents (Pose Mode)"
+msgstr ""
+
+msgid "Factor"
+msgstr ""
+
+msgid "Record Driven Pose"
+msgstr ""
+
+msgid "Channel"
+msgstr ""
+
+msgid "Clear Driven Pose"
+msgstr ""
+
+msgid "Only This Value"
+msgstr ""
+

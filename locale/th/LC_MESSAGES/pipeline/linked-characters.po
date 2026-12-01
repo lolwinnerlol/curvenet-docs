@@ -1,0 +1,144 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Linked characters"
+msgstr "ตัวละครที่ลิงก์"
+
+msgid ""
+"In a shot, the character is linked and overridden. Its meshes read "
+"**Linked (...)**, and the knots key there like bones."
+msgstr "ในช็อต ตัวละครถูกลิงก์และ override เมชของมันขึ้นเป็น **Linked (...)** และ knot คีย์ได้ที่นั่นเหมือน bone"
+
+msgid "Works in a shot"
+msgstr "ใช้ได้ในช็อต"
+
+msgid "Belongs to the character's own file"
+msgstr "เป็นของไฟล์ตัวละคร"
+
+msgid "Selecting, posing and keying knots"
+msgstr "เลือก โพส และคีย์ knot"
+
+msgid "Drawing the net"
+msgstr "วาดเน็ต"
+
+msgid "Mirror, copy and paste, the pose library"
+msgstr "มิเรอร์ คัดลอก วาง และ pose library"
+
+msgid "Bind and Unbind"
+msgstr "Bind และ Unbind"
+
+#, python-brace-format
+msgid "Hide ({kbd}`H`) and Knot Color, kept by the shot's override"
+msgstr "Hide ({kbd}`H`) และ Knot Color ซึ่งเก็บไว้ใน override ของช็อต"
+
+msgid "Renaming knots"
+msgstr "เปลี่ยนชื่อ knot"
+
+msgid "The Curvenet overlay checkbox"
+msgstr "ช่อง Curvenet ใน Overlays"
+
+msgid "Recording driven poses"
+msgstr "บันทึกท่าที่ขับด้วยตัวควบคุม"
+
+#, python-brace-format
+msgid ""
+"**Renaming knots is refused** ({kbd}`F2`, Batch Rename, Rename by "
+"Position), with the reason: a name belongs to the rig's file, and a "
+"rename in a shot would orphan the shot's keys after a reload."
+msgstr "**เปลี่ยนชื่อ knot ไม่ได้** ({kbd}`F2`, Batch Rename, Rename by Position) พร้อมบอกเหตุผล: ชื่อเป็นของไฟล์ริก การเปลี่ยนชื่อในช็อตจะทำให้คีย์ของช็อตหลุดหลังเปิดไฟล์ใหม่"
+
+msgid ""
+"Bind, Unbind, Fix Order and drawing are greyed or refused, with the "
+"reason."
+msgstr "Bind, Unbind, Fix Order และการวาดเป็นสีเทาหรือถูกปฏิเสธ พร้อมบอกเหตุผล"
+
+msgid ""
+"Moving knots to a bone collection lasts for the session only (Blender "
+"keeps no change to linked bones)."
+msgstr "การย้าย knot ไป bone collection อื่นอยู่ได้แค่ในรอบการทำงานนั้น (Blender ไม่เก็บการเปลี่ยนแปลงของ bone ที่ลิงก์มา)"
+
+msgid "The Curvenet Knot box in the Bone tab is disabled and says so."
+msgstr "กล่อง Curvenet Knot ในแท็บ Bone ถูกปิดและบอกเหตุผลไว้"
+
+msgid ""
+"**Keys on a linked action** are skipped, with a warning that says what to"
+" do: make the action local in the Action editor, or start a new action."
+msgstr "**คีย์บน action ที่ลิงก์มา** จะถูกข้าม พร้อมคำเตือนบอกวิธีแก้: ทำ action ให้เป็น local ใน Action editor หรือเริ่ม action ใหม่"
+
+msgid "**Knot Paths** works for the session but is not saved with the shot."
+msgstr "**Knot Paths** ใช้ได้ในรอบการทำงาน แต่ไม่ถูกเซฟไปกับช็อต"
+
+msgid ""
+"A file opened on a machine without the add-on (a render farm) plays the "
+"face the same; the knots cannot be clicked there."
+msgstr "ไฟล์ที่เปิดบนเครื่องที่ไม่มีส่วนเสริม (เรนเดอร์ฟาร์ม) เล่นหน้าได้เหมือนเดิม แต่คลิก knot ที่นั่นไม่ได้"
+
+msgid "When the rigger updates the rig"
+msgstr "เมื่อริกเกอร์อัปเดตริก"
+
+msgid ""
+"A rebind that turns a knot's rest frame changes what keys made before on "
+"that knot mean: it moves a little differently. The rig file's own keys "
+"are rewritten; a shot's keys are not. The rigger's bind lists the knots "
+"concerned: check the shots that key them."
+msgstr "ถ้าการไบนด์ใหม่ทำให้กรอบพักของ knot หมุนไป คีย์ที่ทำไว้ก่อนบน knot นั้นจะมีความหมายต่างไป คือขยับต่างไปเล็กน้อย คีย์ในไฟล์ริกเองถูกเขียนใหม่ให้ แต่คีย์ในช็อตไม่ถูกเขียนใหม่ การไบนด์ของริกเกอร์จะบอกรายชื่อ knot ที่เกี่ยวข้อง: ตรวจช็อตที่คีย์ knot เหล่านั้น"
+
+#, python-brace-format
+msgid ""
+"When the rigger renames knots, {menuselection}`Pose --> Curvenet --> "
+"Repair Curvenet Keys` (shown on a linked rig only) moves the shot's keys "
+"onto the new names."
+msgstr "ถ้าริกเกอร์เปลี่ยนชื่อ knot ให้ใช้ {menuselection}`Pose --> Curvenet --> Repair Curvenet Keys` (แสดงเฉพาะบนริกที่ลิงก์มา) เพื่อย้ายคีย์ของช็อตไปตามชื่อใหม่"
+
+msgid "A shot that links only the armature"
+msgstr "ช็อตที่ลิงก์มาแค่ armature"
+
+#, python-brace-format
+msgid ""
+"Linking only the rig object ({menuselection}`File --> Link --> Object`), "
+"not the character's collection, still brings the knots, because they are "
+"bones. They are drawn, posed and keyed from the bones and deform nothing,"
+" as a linked bare armature does."
+msgstr "ถ้าลิงก์แค่ object ริก ({menuselection}`File --> Link --> Object`) ไม่ได้ลิงก์ collection ของตัวละคร knot ก็ยังมาด้วย เพราะมันเป็น bone มันแสดง โพส และคีย์ได้จาก bone และไม่ขยับอะไร เหมือน armature เปล่าที่ลิงก์มา"
+
+msgid "The net line reads \"Curvenet: N knots, no face in this scene\"."
+msgstr "บรรทัดของเน็ตขึ้นว่า \"Curvenet: N knots, no face in this scene\""
+
+msgid "**Test Poses** and **Bake to Shape Keys** are greyed and say why."
+msgstr "**Test Poses** และ **Bake to Shape Keys** เป็นสีเทาและบอกเหตุผล"
+
+msgid ""
+"To get the face too, link the character's collection (the rig and its "
+"face). The knots then sit on the face, and nothing jumps."
+msgstr "จะเอาหน้ามาด้วย ให้ลิงก์ collection ของตัวละคร (ริกและหน้า) knot จะอยู่บนหน้า และไม่มีอะไรกระโดด"
+
+msgid "Knots without the face"
+msgstr "knot ที่ไม่มีหน้า"
+
+msgid ""
+"With the face hidden (the monitor icon off) or in an excluded collection,"
+" the knots are still drawn and can be picked in Pose Mode, at their "
+"bones. A bone follows one parent while the face follows a blend, so with "
+"the face hidden the knots sit close to, not exactly at, their place on "
+"the face. Keys and poses act as always, and objects with a Curvenet Layer"
+" still follow."
+msgstr "เมื่อหน้าถูกซ่อน (ปิดรูปจอ) หรืออยู่ใน collection ที่ถูก exclude knot ยังแสดงและเลือกได้ใน Pose Mode ที่ตำแหน่ง bone ของมัน bone ตามพาเรนต์ตัวเดียวแต่หน้าตามแบบผสม knot จึงอยู่ใกล้ ๆ ไม่ใช่ตรงพอดีกับตำแหน่งบนหน้า คีย์และโพสทำงานตามปกติ และวัตถุที่มี Curvenet Layer ยังตาม"
+

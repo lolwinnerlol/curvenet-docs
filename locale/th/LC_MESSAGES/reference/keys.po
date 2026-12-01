@@ -1,0 +1,401 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Keys"
+msgstr "ปุ่มลัดทั้งหมด"
+
+msgid "Object Mode"
+msgstr ""
+
+msgid "Key"
+msgstr "ปุ่ม"
+
+msgid "What it does"
+msgstr "ทำอะไร"
+
+#, python-brace-format
+msgid "{kbd}`LMB` on a knot or a curve"
+msgstr "{kbd}`LMB` บน knot หรือเส้นโค้ง"
+
+#, python-brace-format
+msgid "Selects the character's rig ({kbd}`Shift` adds or toggles)"
+msgstr "เลือกริกของตัวละครนั้น ({kbd}`Shift` เพิ่มหรือสลับ)"
+
+msgid "Box, circle or lasso over knots"
+msgstr "ลากแบบกล่อง วงกลม หรือลาสโซ่คลุม knot"
+
+msgid "Selects the rig too"
+msgstr "เลือกริกด้วย"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-P` > **With Curvenet**"
+msgstr ""
+
+msgid "Bind (the face selected, then the rig last)"
+msgstr "ไบนด์ (เลือกหน้าก่อน แล้วเลือกริกเป็นตัวสุดท้าย)"
+
+#, python-brace-format
+msgid "{kbd}`Alt-P` > **Clear Curvenet**"
+msgstr ""
+
+msgid "Unbind"
+msgstr "เลิกไบนด์"
+
+msgid "The rig's Edit Mode"
+msgstr "Edit Mode ของริก"
+
+msgid "The Curvenet tool"
+msgstr "เครื่องมือ Curvenet"
+
+#, python-brace-format
+msgid "{kbd}`LMB` on a knot"
+msgstr "{kbd}`LMB` บน knot"
+
+#, python-brace-format
+msgid "Select ({kbd}`Shift` adds)"
+msgstr "เลือก ({kbd}`Shift` เพิ่ม)"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-LMB` on a mesh"
+msgstr "{kbd}`Ctrl-LMB` บนเมช"
+
+msgid "Start a chain, or add the next knot (a new mesh joins the net)"
+msgstr "เริ่มเส้นหรือเพิ่ม knot ถัดไป (เมชใหม่เข้าร่วมเน็ต)"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-LMB` on a knot"
+msgstr "{kbd}`Ctrl-LMB` บน knot"
+
+msgid "Select the shortest way over the curves"
+msgstr "เลือกทางสั้นที่สุดตามเส้นโค้ง"
+
+#, python-brace-format
+msgid "{kbd}`Shift-LMB` (chain open)"
+msgstr "{kbd}`Shift-LMB` (เส้นเปิดอยู่)"
+
+msgid "Start a new curve"
+msgstr "เริ่มเส้นใหม่"
+
+#, python-brace-format
+msgid "{kbd}`Return`, {kbd}`Esc`, {kbd}`RMB`"
+msgstr ""
+
+msgid "End the chain"
+msgstr "จบเส้น"
+
+msgid "Drag from a knot"
+msgstr "ลากจาก knot"
+
+msgid "Draw a curve to where you let go"
+msgstr "ลากเส้นใหม่ไปจุดที่ปล่อย"
+
+#, python-brace-format
+msgid "{kbd}`RMB`, {kbd}`W`"
+msgstr ""
+
+msgid "The Curvenet Knots menu"
+msgstr "เมนู Curvenet Knots"
+
+#, python-brace-format
+msgid "{kbd}`E`"
+msgstr ""
+
+msgid "Extrude"
+msgstr ""
+
+#, python-brace-format
+msgid "{kbd}`F`"
+msgstr ""
+
+msgid "Join two knots"
+msgstr "เชื่อม knot สองตัว"
+
+#, python-brace-format
+msgid "{kbd}`G`"
+msgstr ""
+
+msgid "Move along the knot's own mesh"
+msgstr "ขยับไปตามผิวเมชของ knot"
+
+#, python-brace-format
+msgid "{kbd}`X`"
+msgstr ""
+
+msgid "Delete"
+msgstr "ลบ"
+
+#, python-brace-format
+msgid "{kbd}`M`"
+msgstr ""
+
+msgid "Merge"
+msgstr "รวม"
+
+#, python-brace-format
+msgid "{kbd}`V`"
+msgstr ""
+
+msgid "Knot type"
+msgstr "ชนิดของ knot"
+
+#, python-brace-format
+msgid "{kbd}`F2`"
+msgstr ""
+
+msgid "Name the active knot"
+msgstr "ตั้งชื่อ knot ที่ active"
+
+#, python-brace-format
+msgid "{kbd}`B`, {kbd}`C`, {kbd}`L`"
+msgstr ""
+
+msgid "Box, circle, linked select"
+msgstr "เลือกแบบกล่อง วงกลม ที่ต่อกัน"
+
+#, python-brace-format
+msgid "{kbd}`A`, {kbd}`Alt-A`"
+msgstr ""
+
+msgid "Select all, select none"
+msgstr "เลือกทั้งหมด ไม่เลือก"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-I`"
+msgstr ""
+
+msgid "Invert the selection"
+msgstr "กลับการเลือก"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-L`"
+msgstr ""
+
+msgid "Select linked"
+msgstr "เลือกที่ต่อกัน"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-NumpadPlus`, {kbd}`Ctrl-NumpadMinus`"
+msgstr ""
+
+msgid "Select more, select less"
+msgstr "เลือกเพิ่ม เลือกลด"
+
+#, python-brace-format
+msgid "{kbd}`Shift-Ctrl-M`"
+msgstr ""
+
+msgid "Select mirror"
+msgstr "เลือกฝั่งมิเรอร์"
+
+#, python-brace-format
+msgid "{kbd}`NumpadPeriod`"
+msgstr ""
+
+msgid "Frame the selected knots"
+msgstr "ซูมไปที่ knot ที่เลือก"
+
+#, python-brace-format
+msgid "{kbd}`F9`"
+msgstr ""
+
+msgid "Adjust Last Operation"
+msgstr "ปรับคำสั่งล่าสุด"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-Z`, {kbd}`Shift-Ctrl-Z`"
+msgstr ""
+
+msgid "Undo, redo"
+msgstr "undo, redo"
+
+msgid "Select tools"
+msgstr "เครื่องมือเลือก"
+
+msgid "Select Box, Tweak, Select Circle, Select Lasso and the transform tools."
+msgstr "Select Box, Tweak, Select Circle, Select Lasso และเครื่องมือ transform"
+
+#, python-brace-format
+msgid "Select the knot and let go of the bones ({kbd}`Shift` toggles)"
+msgstr "เลือก knot และปล่อย bone ({kbd}`Shift` สลับ)"
+
+msgid "Move it along the face"
+msgstr "ขยับไปตามผิวหน้า"
+
+msgid "Drag from empty space"
+msgstr "ลากจากที่ว่าง"
+
+msgid "Select knots and bones with the tool's gesture"
+msgstr "เลือก knot และ bone ตามท่าของเครื่องมือ"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-RMB` drag"
+msgstr "{kbd}`Ctrl-RMB` ลาก"
+
+msgid "Lasso knots and bones"
+msgstr "ลาสโซ่ knot และ bone"
+
+#, python-brace-format
+msgid ""
+"{kbd}`G` {kbd}`X` {kbd}`E` {kbd}`F` {kbd}`M` {kbd}`V` {kbd}`F2` "
+"{kbd}`NumpadPeriod`"
+msgstr ""
+
+msgid ""
+"Act on the selected knots (with a bone selected, the keys Blender uses on"
+" bones go to the bones)"
+msgstr "ทำกับ knot ที่เลือก (ถ้ามี bone ถูกเลือก ปุ่มที่ใช้กับ bone ได้จะไปที่ bone)"
+
+msgid "Pose Mode"
+msgstr ""
+
+msgid "Select"
+msgstr "เลือก"
+
+#, python-brace-format
+msgid "{kbd}`B`, {kbd}`C`, {kbd}`Ctrl-RMB` drag"
+msgstr "{kbd}`B`, {kbd}`C`, {kbd}`Ctrl-RMB` ลาก"
+
+msgid "Box, circle, lasso"
+msgstr "กล่อง วงกลม ลาสโซ่"
+
+msgid "All, none"
+msgstr "ทั้งหมด ไม่เลือก"
+
+#, python-brace-format
+msgid "{kbd}`L`, {kbd}`Ctrl-L`"
+msgstr ""
+
+msgid "Linked along the curves"
+msgstr "ที่ต่อกันตามเส้นโค้ง"
+
+msgid "Invert"
+msgstr "กลับการเลือก"
+
+msgid "Mirror"
+msgstr "ฝั่งมิเรอร์"
+
+msgid "More, less along the curves"
+msgstr "เพิ่ม ลด ตามเส้นโค้ง"
+
+#, python-brace-format
+msgid "{kbd}`H`, {kbd}`Shift-H`, {kbd}`Alt-H`"
+msgstr ""
+
+msgid "Hide, hide the others, reveal"
+msgstr "ซ่อน ซ่อนตัวอื่น แสดงคืน"
+
+msgid "Move and key"
+msgstr "ขยับและคีย์"
+
+#, python-brace-format
+msgid "{kbd}`G`, {kbd}`R`, {kbd}`S`"
+msgstr ""
+
+msgid "Move, rotate, scale"
+msgstr "ขยับ หมุน ย่อขยาย"
+
+#, python-brace-format
+msgid "{kbd}`X` / {kbd}`Y` / {kbd}`Z`"
+msgstr ""
+
+msgid "Lock an axis (twice: the knot's own axis)"
+msgstr "ล็อกแกน (กดซ้ำ: แกนของ knot เอง)"
+
+#, python-brace-format
+msgid "{kbd}`Shift-X` / {kbd}`Shift-Y` / {kbd}`Shift-Z`"
+msgstr ""
+
+msgid "Lock a plane"
+msgstr "ล็อกระนาบ"
+
+#, python-brace-format
+msgid "{kbd}`O`"
+msgstr ""
+
+msgid "Proportional editing (the wheel sizes it)"
+msgstr "Proportional editing (ลูกกลิ้งปรับขนาด)"
+
+#, python-brace-format
+msgid "{kbd}`Shift-S`"
+msgstr ""
+
+msgid "The snap pie"
+msgstr "พายของ snap"
+
+#, python-brace-format
+msgid "{kbd}`Alt-G`, {kbd}`Alt-R`, {kbd}`Alt-S`"
+msgstr ""
+
+msgid "Clear location, rotation, scale"
+msgstr "ล้างตำแหน่ง การหมุน การย่อขยาย"
+
+#, python-brace-format
+msgid "{kbd}`Shift-E`, {kbd}`Ctrl-E`, {kbd}`Alt-E`, {kbd}`Shift-Alt-E`"
+msgstr ""
+
+msgid "Breakdown, push, relax, blend to neighbour"
+msgstr "breakdown, push, relax, blend to neighbour"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-C`, {kbd}`Ctrl-V`, {kbd}`Shift-Ctrl-V`"
+msgstr ""
+
+msgid "Copy, paste, paste flipped"
+msgstr "คัดลอก วาง วางกลับด้าน"
+
+#, python-brace-format
+msgid "{kbd}`I`"
+msgstr ""
+
+msgid "Insert a key"
+msgstr "ใส่คีย์"
+
+#, python-brace-format
+msgid "{kbd}`Alt-I`"
+msgstr ""
+
+msgid "Delete this frame's keys"
+msgstr "ลบคีย์ของเฟรมนี้"
+
+#, python-brace-format
+msgid "{kbd}`K`"
+msgstr ""
+
+msgid "The keying set menu"
+msgstr "เมนู keying set"
+
+msgid "The knot menu (the Curvenet submenu)"
+msgstr "เมนูของ knot (เมนูย่อย Curvenet)"
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-F2`"
+msgstr ""
+
+msgid "Batch Rename"
+msgstr ""
+
+#, python-brace-format
+msgid "{kbd}`Ctrl-Z`"
+msgstr ""
+
+msgid "Undo"
+msgstr "undo"
+

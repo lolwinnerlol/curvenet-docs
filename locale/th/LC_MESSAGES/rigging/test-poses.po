@@ -1,0 +1,171 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Test Poses"
+msgstr ""
+
+#, python-brace-format
+msgid ""
+"{menuselection}`Pose --> Curvenet --> Test Poses` tries the bound face on"
+" a set of knot poses and reports in one sentence. Nothing in the scene "
+"changes: no channel, no key."
+msgstr ""
+"{menuselection}`Pose --> Curvenet --> Test Poses` "
+"ลองหน้าที่ไบนด์แล้วกับชุดโพสของ knot และรายงานเป็นประโยคเดียว "
+"ไม่มีอะไรในฉากเปลี่ยน: ไม่มีแชนเนลและไม่มีคีย์"
+
+msgid "The poses"
+msgstr "โพสที่ลอง"
+
+msgid ""
+"Each knot moved half a mesh edge along its normal and along its curve, "
+"rolled 20 degrees and scaled 1.5; then every knot out 2 mesh edges at "
+"once; then one seeded random pose of every knot (seed 7). The random pose"
+" is reported, never judged."
+msgstr ""
+"knot แต่ละตัวขยับครึ่งขอบเมชตามแนวตั้งฉากผิวและตามเส้นโค้ง หมุน 20 องศา "
+"และย่อขยาย 1.5 เท่า จากนั้นทุก knot ออกไป 2 ขอบเมชพร้อมกัน "
+"แล้วโพสสุ่มหนึ่งโพสของทุก knot (seed 7) โพสสุ่มรายงานไว้เฉย ๆ "
+"ไม่ใช้ตัดสิน"
+
+msgid "The report"
+msgstr "รายงาน"
+
+msgid ""
+"Test Poses on Face: worst spike 1.2x (knot 5 normal), worst fold 9 "
+"degrees away from the curves (knot 12 roll): within the bars."
+msgstr ""
+
+msgid "Measure"
+msgstr "ค่า"
+
+msgid "What it is"
+msgstr "คืออะไร"
+
+msgid "The bar"
+msgstr "เกณฑ์"
+
+msgid "Spike"
+msgstr ""
+
+msgid "The largest vertex move over the largest knot move"
+msgstr "การขยับของ vertex ที่มากที่สุด หารด้วยการขยับของ knot ที่มากที่สุด"
+
+msgid "1.5"
+msgstr ""
+
+msgid "Fold, one knot"
+msgstr "Fold, knot ตัวเดียว"
+
+msgid ""
+"How far the face a mesh edge away from the curves bends beyond its rest "
+"angle, in degrees"
+msgstr "ผิวที่ห่างจากเส้นโค้งหนึ่งขอบเมช พับเกินมุมตอนพักกี่องศา"
+
+msgid "15"
+msgstr ""
+
+msgid "Fold, every knot out"
+msgstr "Fold, ทุก knot ออกพร้อมกัน"
+
+msgid "The same, all knots moved out together"
+msgstr "เหมือนกัน แต่ทุก knot ขยับออกพร้อมกัน"
+
+msgid "35"
+msgstr ""
+
+msgid "Fold, random pose"
+msgstr "Fold, โพสสุ่ม"
+
+msgid "The same, on the random pose"
+msgstr "เหมือนกัน บนโพสสุ่ม"
+
+msgid "None: a note above 90"
+msgstr "ไม่มีเกณฑ์ (มีหมายเหตุเมื่อเกิน 90)"
+
+msgid "Moved part"
+msgstr ""
+
+msgid ""
+"How far a separate part of the face object (an eyeball, the teeth) moves "
+"for a knot's move"
+msgstr "ส่วนที่แยกจากหน้าใน object เดียวกัน (ลูกตา ฟัน) ขยับเท่าไรเมื่อ knot ขยับ"
+
+msgid "None: a note"
+msgstr "ไม่มีเกณฑ์ (มีหมายเหตุ)"
+
+msgid "Rest"
+msgstr ""
+
+msgid "The face must not move at rest"
+msgstr "หน้าต้องไม่ขยับตอนพัก"
+
+msgid "0"
+msgstr ""
+
+msgid "Mirror"
+msgstr ""
+
+msgid "How far a mirrored pose is from the mirrored face"
+msgstr "โพสที่มิเรอร์ห่างจากหน้าที่มิเรอร์เท่าไร"
+
+msgid "A note above 20%"
+msgstr "มีหมายเหตุเมื่อเกิน 20%"
+
+msgid ""
+"**\"Within the bars\"** means no gross failure: no broken number, nothing"
+" moves at rest, no spike and no fold on the judged poses. It does not "
+"grade a net. To compare two nets on one face, the lower spike and folds "
+"are the better net."
+msgstr ""
+"**\"Within the bars\"** แปลว่าไม่เจอความล้มเหลวร้ายแรง: ไม่มีตัวเลขเสีย "
+"ไม่มีอะไรขยับตอนพัก ไม่มี spike และไม่มี fold บนโพสที่ใช้ตัดสิน "
+"ไม่ได้ให้คะแนนเน็ต ถ้าจะเทียบเน็ตสองแบบบนหน้าเดียวกัน spike และ fold "
+"ที่ต่ำกว่าคือเน็ตที่ดีกว่า"
+
+msgid ""
+"When a bar is crossed, the sentence names the pose and what to do, for "
+"example: move the knot, add a knot where curves cross, or close a loop "
+"round it, then bind again."
+msgstr ""
+"เมื่อเกินเกณฑ์ ประโยคจะบอกว่าเป็นโพสไหนและควรทำอะไร เช่น ขยับ knot เพิ่ม "
+"knot ตรงจุดที่เส้นโค้งตัดกัน หรือปิดวงรอบมัน แล้วไบนด์ใหม่"
+
+msgid "The knots it names are knot numbers. Test Poses marks nothing on the net."
+msgstr ""
+"knot ที่ถูกอ้างถึงเป็นหมายเลขของ knot Test Poses "
+"ไม่ทำเครื่องหมายอะไรบนเน็ต"
+
+msgid ""
+"A crossing without a knot passes Test Poses. Only the check's Crossing "
+"warning names it."
+msgstr ""
+"เส้นที่ตัดกันโดยไม่มี knot ผ่าน Test Poses ได้ มีแค่คำเตือน Crossing "
+"ของการตรวจที่บอก"
+
+msgid ""
+"The bars were set on a stand-in test head and are not yet confirmed on "
+"production characters. A healthy face may cross a bar, or a bad one pass."
+" Always look at the face too."
+msgstr ""
+"เกณฑ์ตั้งจากหัวทดสอบ ยังไม่ได้ยืนยันบนตัวละครโปรดักชัน "
+"หน้าที่ดีอาจเกินเกณฑ์ได้ หรือหน้าที่ไม่ดีอาจผ่าน ดูหน้าด้วยตาเสมอ"
+

@@ -1,0 +1,399 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Posing"
+msgstr "โพส"
+
+msgid ""
+"A face with a curvenet has **knots** on it: small dots on the lips, "
+"cheeks or lids, joined by curves. Move a knot and the face follows "
+"smoothly."
+msgstr "หน้าที่มี Curvenet จะมี **knot** อยู่บนหน้า: จุดเล็ก ๆ บนริมฝีปาก แก้ม หรือเปลือกตา เชื่อมกันด้วยเส้นโค้ง ขยับ knot แล้วหน้าตามอย่างนุ่มนวล"
+
+msgid ""
+"The net is part of the rig, as its bones are: each knot is a bone of the "
+"rig (hidden in the \"CN Data\" collection), so its keys are ordinary "
+"pose-bone keys in the rig's action, and your habits with bones work on "
+"knots. A character has one net; the rigger may have drawn it on more than"
+" one mesh (the face, a shirt), and every knot of the rig shows."
+msgstr "เน็ตเป็นส่วนหนึ่งของริกเหมือน bone: knot แต่ละตัวคือ bone ของริก (ซ่อนอยู่ใน collection \"CN Data\") คีย์ของมันจึงเป็นคีย์ pose bone ธรรมดาใน action ของริก และความเคยชินกับ bone ใช้กับ knot ได้ ตัวละครหนึ่งตัวมีเน็ตเดียว ริกเกอร์อาจวาดไว้บนหลายเมช (หน้า เสื้อ) และทุก knot ของริกจะแสดง"
+
+msgid "Show and hide"
+msgstr "แสดงและซ่อน"
+
+msgid ""
+"The net shows wherever the rig's bones show: in Object Mode for every "
+"visible character, selected or not; in Pose Mode on the rig you pose; in "
+"Weight Paint on the face while the rig is in Pose Mode. It does not show "
+"over a mesh in Edit Mode or Sculpt Mode."
+msgstr "เน็ตแสดงในที่ที่ bone ของริกแสดง: ใน Object Mode ของทุกตัวละครที่มองเห็น (เลือกหรือไม่ก็ตาม) ใน Pose Mode ของริกที่กำลังโพส และใน Weight Paint บนหน้าขณะริกอยู่ใน Pose Mode ไม่แสดงบนเมชที่อยู่ใน Edit Mode หรือ Sculpt Mode"
+
+#, python-brace-format
+msgid ""
+"{menuselection}`Overlays --> Bones --> Curvenet` shows or hides one "
+"character's knots. It is a checkbox on that character's armature, saved "
+"with the file; the row appears only for a rig that has a net. The same "
+"checkbox is in the armature's **Viewport Display** panel."
+msgstr "{menuselection}`Overlays --> Bones --> Curvenet` แสดงหรือซ่อน knot ของตัวละครหนึ่งตัว เป็นช่องติ๊กบน armature ของตัวละครนั้น เซฟไปกับไฟล์ แถวนี้ขึ้นเฉพาะริกที่มีเน็ต ช่องเดียวกันอยู่ในแผง **Viewport Display** ของ armature ด้วย"
+
+#, python-brace-format
+msgid ""
+"The knots also hide with the rig: {kbd}`H` on the rig, its collection "
+"hidden or excluded, Overlays off, {menuselection}`Overlays --> Bones` "
+"off, the view's filter hiding armatures, or a Local View without the rig."
+msgstr "knot ซ่อนไปพร้อมริกด้วย: {kbd}`H` บนริก, collection ของริกถูกซ่อนหรือ exclude, Overlays ปิด, {menuselection}`Overlays --> Bones` ปิด, วิวกรอง armature ออก หรือ Local View ที่ไม่มีริก"
+
+msgid "Hiding the face does not hide the knots."
+msgstr "ซ่อนหน้าไม่ได้ซ่อน knot"
+
+msgid "Object Mode"
+msgstr ""
+
+#, python-brace-format
+msgid ""
+"Click a knot or a curve to select the character's rig and make it active,"
+" as a click on a bone selects its armature. {kbd}`Shift-LMB` adds or "
+"toggles, as for objects."
+msgstr "คลิก knot หรือเส้นโค้งเพื่อเลือกริกของตัวละครและทำให้เป็น active เหมือนคลิก bone แล้วได้ armature {kbd}`Shift-LMB` เพิ่มหรือสลับ เหมือนกับ object"
+
+msgid "A box, circle or lasso over knots selects the rig too."
+msgstr "ลากกล่อง วงกลม หรือลาสโซ่คลุม knot ก็เลือกริกด้วย"
+
+msgid "Ctrl and Alt clicks, and clicks on the bare face, are Blender's."
+msgstr "คลิกด้วย Ctrl หรือ Alt และคลิกบนหน้าเปล่า ๆ เป็นของ Blender ตามปกติ"
+
+msgid "Select"
+msgstr "เลือก"
+
+#, python-brace-format
+msgid ""
+"{kbd}`LMB` a knot ({kbd}`Shift` adds). Clicking a bone deselects the "
+"knots, and the other way round: one kind at a time."
+msgstr "{kbd}`LMB` ที่ knot ({kbd}`Shift` เพิ่ม) คลิก bone จะปล่อย knot และกลับกัน: เลือกได้ทีละชนิด"
+
+#, python-brace-format
+msgid ""
+"**Knots of another mesh** (a shirt knot after the face's) can be selected"
+" too: {kbd}`Shift-LMB`, {kbd}`Ctrl-LMB`, {kbd}`A`, box, circle and lasso "
+"all reach across meshes."
+msgstr "**knot ของเมชอื่น** (knot บนเสื้อหลังจากเลือกบนหน้า) เลือกได้เช่นกัน: {kbd}`Shift-LMB`, {kbd}`Ctrl-LMB`, {kbd}`A`, กล่อง, วงกลม และลาสโซ่ เลือกข้ามเมชได้"
+
+#, python-brace-format
+msgid ""
+"Drag on empty space follows the active tool (Select Box, Circle, Lasso; "
+"{kbd}`Shift` adds, {kbd}`Ctrl` removes). {kbd}`B` box, {kbd}`C` circle, "
+"{kbd}`Ctrl-RMB` drag lasso. A box that catches no knot selects bones, as "
+"usual."
+msgstr "ลากบนที่ว่างทำตามเครื่องมือที่ active (Select Box, Circle, Lasso; {kbd}`Shift` เพิ่ม, {kbd}`Ctrl` ลด) {kbd}`B` กล่อง, {kbd}`C` วงกลม, {kbd}`Ctrl-RMB` ลากลาสโซ่ กล่องที่ไม่โดน knot จะเลือก bone ตามปกติ"
+
+#, python-brace-format
+msgid ""
+"{kbd}`A` all (every knot and every bone), {kbd}`Alt-A` none, {kbd}`L` "
+"linked along the curves, {kbd}`Ctrl-L`, {kbd}`Ctrl-I` invert, {kbd"
+"}`Shift-Ctrl-M` mirror, {kbd}`Ctrl-NumpadPlus` / {kbd}`Ctrl-NumpadMinus` "
+"more and less along the curves."
+msgstr "{kbd}`A` ทั้งหมด (ทุก knot และทุก bone), {kbd}`Alt-A` ไม่เลือก, {kbd}`L` ที่ต่อกันตามเส้นโค้ง, {kbd}`Ctrl-L`, {kbd}`Ctrl-I` กลับการเลือก, {kbd}`Shift-Ctrl-M` ฝั่งมิเรอร์, {kbd}`Ctrl-NumpadPlus` / {kbd}`Ctrl-NumpadMinus` เพิ่มและลดตามเส้นโค้ง"
+
+#, python-brace-format
+msgid ""
+"{kbd}`Ctrl-LMB` on a knot selects the shortest way over the curves from "
+"the active knot."
+msgstr "{kbd}`Ctrl-LMB` ที่ knot เลือกทางสั้นที่สุดตามเส้นโค้งจาก knot ที่ active"
+
+msgid ""
+"The selected knots' channels show in the Dope Sheet, the Graph Editor and"
+" the Timeline. Click a knot's channel there to select the knot."
+msgstr "แชนเนลของ knot ที่เลือกแสดงใน Dope Sheet, Graph Editor และ Timeline คลิกแชนเนลของ knot ในนั้นเพื่อเลือก knot"
+
+#, python-brace-format
+msgid ""
+"{kbd}`NumpadPeriod` frames the selected knots. {kbd}`H` / {kbd}`Shift-H` "
+"/ {kbd}`Alt-H` hide, hide the others, reveal."
+msgstr "{kbd}`NumpadPeriod` ซูมไปที่ knot ที่เลือก {kbd}`H` / {kbd}`Shift-H` / {kbd}`Alt-H` ซ่อน ซ่อนตัวอื่น แสดงคืน"
+
+#, python-brace-format
+msgid ""
+"The header's {menuselection}`Select` menu has a **Curvenet Knots** "
+"section: All, None, Invert, Select Loop, Active Selection Set."
+msgstr "เมนู {menuselection}`Select` ที่หัววิวพอร์ตมีส่วน **Curvenet Knots**: All, None, Invert, Select Loop, Active Selection Set"
+
+msgid ""
+"The sidebar's **Item** tab shows the active knot's channels in a "
+"**Curvenet Knot** panel, with its padlocks."
+msgstr "แท็บ **Item** ในแถบด้านข้างแสดงแชนเนลของ knot ที่ active ในแผง **Curvenet Knot** พร้อมแม่กุญแจ"
+
+msgid "Move"
+msgstr "ขยับ"
+
+#, python-brace-format
+msgid ""
+"Drag a knot, or {kbd}`G` / {kbd}`R` / {kbd}`S`. Press {kbd}`X`, {kbd}`Y` "
+"or {kbd}`Z` once for the rig's axes, twice for the knot's own: X runs "
+"along the curve, Z points out of the face. {kbd}`Shift-X` / "
+"{kbd}`Shift-Y` / {kbd}`Shift-Z` lock a plane; type a number; {kbd}`Shift`"
+" slows down; {kbd}`Esc` or a right click cancels."
+msgstr "ลาก knot หรือกด {kbd}`G` / {kbd}`R` / {kbd}`S` กด {kbd}`X`, {kbd}`Y` หรือ {kbd}`Z` หนึ่งครั้งเพื่อใช้แกนของริก สองครั้งเพื่อใช้แกนของ knot เอง: X ตามเส้นโค้ง, Z ออกจากหน้า {kbd}`Shift-X` / {kbd}`Shift-Y` / {kbd}`Shift-Z` ล็อกระนาบ พิมพ์ตัวเลขได้ {kbd}`Shift` ขยับช้าลง {kbd}`Esc` หรือคลิกขวาเพื่อยกเลิก"
+
+#, python-brace-format
+msgid ""
+"Proportional editing ({kbd}`O`, the wheel sizes it, measured along the "
+"curves), Snap and {kbd}`Shift-S` (the snap pie) work as for bones. "
+"{kbd}`R` and {kbd}`S` follow Blender's Pivot Point."
+msgstr "Proportional editing ({kbd}`O`, ลูกกลิ้งเมาส์ปรับขนาด วัดตามเส้นโค้ง), Snap และ {kbd}`Shift-S` (พายของ snap) ใช้ได้เหมือนกับ bone {kbd}`R` และ {kbd}`S` ทำตาม Pivot Point ของ Blender"
+
+msgid ""
+"Proportional editing keys only the knots it visibly moved: a knot at the "
+"edge of the circle that barely moved goes back and gets no key."
+msgstr "Proportional editing คีย์เฉพาะ knot ที่ขยับจริงจนมองเห็น knot ที่ขอบวงซึ่งขยับน้อยมากจะกลับที่เดิมและไม่ได้คีย์"
+
+#, python-brace-format
+msgid ""
+"{kbd}`Alt-G` / {kbd}`Alt-R` / {kbd}`Alt-S` clear; {kbd}`Shift-E` "
+"breakdown, {kbd}`Ctrl-E` push, {kbd}`Alt-E` relax, {kbd}`Shift-Alt-E` "
+"blend to neighbour, like Blender's pose sliders."
+msgstr "{kbd}`Alt-G` / {kbd}`Alt-R` / {kbd}`Alt-S` ล้าง; {kbd}`Shift-E` breakdown, {kbd}`Ctrl-E` push, {kbd}`Alt-E` relax, {kbd}`Shift-Alt-E` blend to neighbour เหมือน pose slider ของ Blender"
+
+msgid "A knot's padlocks (in the Curvenet Knot panel) hold that channel still."
+msgstr "แม่กุญแจของ knot (ในแผง Curvenet Knot) ล็อกแชนเนลนั้นไว้ไม่ให้ขยับ"
+
+msgid "Tangent handles"
+msgstr "Tangent handle"
+
+msgid ""
+"Drag the **tangent handle** of a selected knot to shape the curve there. "
+"Its tip is a yellow dot with a black rim, the same size whatever the "
+"knot's size, drawn over the move and rotate gizmo."
+msgstr "ลาก **tangent handle** ของ knot ที่เลือกเพื่อดัดเส้นโค้งตรงนั้น ปลายของมันเป็นจุดสีเหลืองขอบดำ ขนาดเท่าเดิมไม่ว่า knot จะใหญ่แค่ไหน และวาดทับ gizmo ขยับและหมุน"
+
+msgid ""
+"Press anywhere on the handle's **line**, not only on the dot. Inside the "
+"knot's own pick circle the press stays the knot's. Handles win over the "
+"gizmo."
+msgstr "กดตรงไหนก็ได้บน **เส้น** ของ handle ไม่ต้องโดนจุดพอดี แต่ภายในวงเลือกของ knot การกดยังเป็นของ knot handle ชนะ gizmo"
+
+msgid ""
+"**Handles follow a moved knot:** while you drag, the knot's handles and "
+"those of the posed knots beside it turn with the curve (a Sharp knot's "
+"handles each follow their own neighbour)."
+msgstr "**handle ตาม knot ที่ขยับ:** ระหว่างลาก handle ของ knot และของ knot ข้าง ๆ ที่โพสอยู่จะหมุนตามเส้นโค้ง (knot แบบ Sharp: handle แต่ละข้างตามเพื่อนบ้านของมันเอง)"
+
+#, python-brace-format
+msgid ""
+"**Smooth Tangents** ({kbd}`RMB` or {kbd}`W` with knots selected) lines "
+"the selected knots' handles up along the curve again. {kbd}`F9` gives it "
+"a **Factor**."
+msgstr "**Smooth Tangents** ({kbd}`RMB` หรือ {kbd}`W` เมื่อเลือก knot) จัด handle ของ knot ที่เลือกให้ตรงตามเส้นโค้งอีกครั้ง {kbd}`F9` ปรับ **Factor** ได้"
+
+msgid ""
+"Pose Mode, front view of the mouth: the upper lip's middle knot selected,"
+" with its transform gizmo and four yellow tangent handles."
+msgstr "Pose Mode, มองปากจากด้านหน้า: knot กลางริมฝีปากบนถูกเลือก มี gizmo และ tangent handle สีเหลืองสี่ตัว"
+
+msgid ""
+"A selected knot shows its tangent handles: the yellow dots. Drag one to "
+"shape the curve there."
+msgstr "knot ที่เลือกแสดง tangent handle เป็นจุดสีเหลือง ลากตัวหนึ่งเพื่อดัดเส้นโค้งตรงนั้น"
+
+msgid "Mirror"
+msgstr "มิเรอร์"
+
+msgid ""
+"The rig's **X-Mirror** (the butterfly in the Pose Mode header) is "
+"Symmetry: the twin knot follows, mirrored, and so does a tangent on a "
+"knot on the centre line."
+msgstr "**X-Mirror** ของริก (รูปผีเสื้อที่หัว Pose Mode) คือ Symmetry: knot คู่ตามแบบมิเรอร์ tangent ของ knot บนเส้นกลางก็ตามด้วย"
+
+msgid ""
+"**On a turned head** the twin is mirrored in the posed frame: a move, "
+"turn, scale or tangent handle, Paste Flipped and Mirror all land on the "
+"posed mirror of the knot, with the head yawed, tilted or both."
+msgstr "**หัวที่หันอยู่:** คู่ถูกมิเรอร์ในกรอบของท่าโพส การขยับ หมุน ย่อขยาย tangent handle, Paste Flipped และ Mirror ลงที่ตำแหน่งมิเรอร์ของท่าโพสของ knot แม้หัวจะหัน เอียง หรือทั้งสองอย่าง"
+
+#, python-brace-format
+msgid ""
+"{kbd}`Ctrl-C`, {kbd}`Ctrl-V`, {kbd}`Shift-Ctrl-V` copy, paste, and paste "
+"flipped onto the twins."
+msgstr "{kbd}`Ctrl-C`, {kbd}`Ctrl-V`, {kbd}`Shift-Ctrl-V` คัดลอก วาง และวางแบบกลับด้านไปที่คู่"
+
+msgid ""
+"The mirror is across the rig's centre (its local X = 0), as for its "
+"bones. Twins are the pairs recorded when the net was drawn, so they pair "
+"on a face that is not exactly symmetric."
+msgstr "มิเรอร์ข้ามกลางของริก (X = 0 ของริก) เหมือน bone คู่คือคู่ที่จดไว้ตอนวาดเน็ต จึงจับคู่ได้บนหน้าที่ไม่สมมาตรเป๊ะ"
+
+msgid "Knots and bones together"
+msgstr "knot กับ bone พร้อมกัน"
+
+msgid ""
+"When you select knots **and** a real bone (a control, the jaw), the keys "
+"act on both. With knots alone nothing changes."
+msgstr "เมื่อเลือก knot **และ** bone จริง (ตัวควบคุม กราม) ปุ่มทำกับทั้งสองอย่าง ถ้าเลือกแค่ knot ไม่มีอะไรต่างไป"
+
+#, python-brace-format
+msgid ""
+"{kbd}`Alt-G` / {kbd}`Alt-R` / {kbd}`Alt-S`, {kbd}`I`, {kbd}`Alt-I`, "
+"{kbd}`H`, {kbd}`Alt-H`, {kbd}`Ctrl-C`, {kbd}`Ctrl-V`, {kbd}`Shift-"
+"Ctrl-V`: the knots get the action first, then Blender acts on the "
+"selected bones. One {kbd}`Ctrl-Z` takes back both."
+msgstr "{kbd}`Alt-G` / {kbd}`Alt-R` / {kbd}`Alt-S`, {kbd}`I`, {kbd}`Alt-I`, {kbd}`H`, {kbd}`Alt-H`, {kbd}`Ctrl-C`, {kbd}`Ctrl-V`, {kbd}`Shift-Ctrl-V`: knot ได้ผลก่อน แล้ว Blender ทำกับ bone ที่เลือก {kbd}`Ctrl-Z` ครั้งเดียวคืนทั้งสอง"
+
+#, python-brace-format
+msgid ""
+"{kbd}`G` / {kbd}`R` / {kbd}`S`: Blender moves the bones and the knots "
+"follow the same transform at every step. With Symmetry on, the twins "
+"follow mirrored; padlocks are respected. {kbd}`Esc` or a right click puts"
+" both back."
+msgstr "{kbd}`G` / {kbd}`R` / {kbd}`S`: Blender ขยับ bone และ knot ตามการขยับเดียวกันทุกขั้น ถ้า Symmetry เปิด คู่ตามแบบมิเรอร์ แม่กุญแจยังมีผล {kbd}`Esc` หรือคลิกขวาคืนทั้งสอง"
+
+msgid ""
+"Scale is followed exactly for a uniform scale and approximately for any "
+"other."
+msgstr "การย่อขยายตามได้ตรงเมื่อเท่ากันทุกแกน และประมาณเอาในกรณีอื่น"
+
+#, python-brace-format
+msgid ""
+"{kbd}`K` is Blender's keying set menu. {kbd}`W` or a right click opens "
+"Blender's pose menu, whose **Curvenet** submenu starts with the knot "
+"items when knots are selected."
+msgstr "{kbd}`K` คือเมนู keying set ของ Blender {kbd}`W` หรือคลิกขวาเปิดเมนู pose ของ Blender ซึ่งมีเมนูย่อย **Curvenet** ที่เริ่มด้วยรายการของ knot เมื่อเลือก knot อยู่"
+
+msgid "Key"
+msgstr "คีย์"
+
+#, python-brace-format
+msgid ""
+"{kbd}`I` keys the selected knots with your keying settings (the scene's "
+"active keying set when there is one). {kbd}`Alt-I` deletes this frame's "
+"keys. {kbd}`K` opens a keying menu."
+msgstr "{kbd}`I` คีย์ knot ที่เลือกตามการตั้งค่าคีย์ของคุณ (ใช้ keying set ที่ active ของฉากถ้ามี) {kbd}`Alt-I` ลบคีย์ของเฟรมนี้ {kbd}`K` เปิดเมนูคีย์"
+
+msgid ""
+"**Auto Keying** keys what you move, under Whole Character and the other "
+"built-in keying sets too."
+msgstr "**Auto Keying** คีย์สิ่งที่ขยับ รวมถึงใต้ Whole Character และ keying set อื่นที่มากับ Blender"
+
+#, python-brace-format
+msgid ""
+"Undo is Blender's: {kbd}`Ctrl-Z` takes back a drag, a key or a paste, one"
+" step each."
+msgstr "undo เป็นของ Blender: {kbd}`Ctrl-Z` คืนการลาก การคีย์ การวาง อย่างละหนึ่งขั้น"
+
+msgid "The knot menu"
+msgstr "เมนูของ knot"
+
+#, python-brace-format
+msgid ""
+"{kbd}`RMB` or {kbd}`W` with knots selected opens Blender's pose menu with"
+" one **Curvenet** submenu. With knots selected it starts with the same "
+"rows as Blender's Pose right-click, acting on the knots:"
+msgstr "{kbd}`RMB` หรือ {kbd}`W` เมื่อเลือก knot เปิดเมนู pose ของ Blender ที่มีเมนูย่อย **Curvenet** หนึ่งอัน เมื่อเลือก knot เมนูย่อยเริ่มด้วยแถวเดียวกับเมนูคลิกขวาของ Pose ใน Blender แต่ทำกับ knot:"
+
+msgid ""
+"**Insert Keyframe**, **Insert Keyframe with Keying Set**; **Copy Pose**, "
+"**Paste Pose**, **Paste X-Flipped Pose**; **Rename Active Knot...**; "
+"**Push**, **Relax**, **Breakdown**, **Blend to Neighbour**; **Calculate "
+"Knot Paths**, **Clear Knot Paths**; **Hide Selected**, **Reveal Hidden**;"
+" **Clear Transform**; then **Smooth Tangents**, **Record Driven Pose** "
+"and **Clear Driven Pose**."
+msgstr "**Insert Keyframe**, **Insert Keyframe with Keying Set**; **Copy Pose**, **Paste Pose**, **Paste X-Flipped Pose**; **Rename Active Knot...**; **Push**, **Relax**, **Breakdown**, **Blend to Neighbour**; **Calculate Knot Paths**, **Clear Knot Paths**; **Hide Selected**, **Reveal Hidden**; **Clear Transform**; แล้วตามด้วย **Smooth Tangents**, **Record Driven Pose** และ **Clear Driven Pose**"
+
+#, python-brace-format
+msgid ""
+"The rest is where a bone's is: Delete Keyframe ({kbd}`Alt-I`), Batch "
+"Rename ({kbd}`Ctrl-F2`), Hide Unselected ({kbd}`Shift-H`), Select Loop "
+"and Selection Sets in {menuselection}`Select`, and {kbd}`F3` finds every "
+"one."
+msgstr "ที่เหลืออยู่ในที่เดียวกับของ bone: Delete Keyframe ({kbd}`Alt-I`), Batch Rename ({kbd}`Ctrl-F2`), Hide Unselected ({kbd}`Shift-H`), Select Loop และ Selection Sets ใน {menuselection}`Select` และ {kbd}`F3` ค้นเจอทุกคำสั่ง"
+
+msgid "Pose library"
+msgstr "Pose library"
+
+#, python-brace-format
+msgid ""
+"Blender's pose library works with knots. Select knots, then "
+"{menuselection}`Pose --> Create Pose Asset` (or the Asset Shelf's **+**):"
+" the pose asset holds the knots and their tangent handles, in the open "
+"file or a team library."
+msgstr "pose library ของ Blender ใช้กับ knot ได้ เลือก knot แล้วใช้ {menuselection}`Pose --> Create Pose Asset` (หรือปุ่ม **+** ของ Asset Shelf): pose asset จะเก็บ knot และ tangent handle ของมัน ในไฟล์ที่เปิดอยู่หรือในคลังของทีม"
+
+msgid ""
+"Click a pose in the **Asset Shelf** to put it on the selected knots "
+"(nothing selected: on every knot it holds)."
+msgstr "คลิกโพสใน **Asset Shelf** เพื่อใส่กับ knot ที่เลือก (ไม่ได้เลือกอะไร: ใส่กับทุก knot ที่โพสมี)"
+
+#, python-brace-format
+msgid ""
+"Drag it to blend; the knots land when you let go of the mouse. One "
+"{kbd}`Ctrl-Z` undoes it."
+msgstr "ลากเพื่อผสม knot จะไปถึงที่เมื่อปล่อยเมาส์ {kbd}`Ctrl-Z` ครั้งเดียวคืน"
+
+msgid ""
+"Knots and bones are selected one kind at a time, so make a pose that "
+"holds both with nothing selected."
+msgstr "knot กับ bone เลือกได้ทีละชนิด โพสที่มีทั้งสองอย่างให้สร้างตอนไม่ได้เลือกอะไร"
+
+msgid "**Modify Pose Asset** skips knots: make the pose again instead."
+msgstr "**Modify Pose Asset** ข้าม knot: ให้สร้างโพสใหม่แทน"
+
+msgid "Colour and wire width of many knots"
+msgstr "สีและความหนาเส้นของ knot หลายตัว"
+
+#, python-brace-format
+msgid ""
+"Select the knots and open {menuselection}`Properties --> Bone`. With a "
+"knot as the active bone, a **Curvenet Knot** box appears: **Bone Color**,"
+" **Wire Width**, the knot's name and **Hide**. A change applies to every "
+"selected knot; the name applies to the active knot only. (Blender's own "
+"Alt-edit and Copy to Selected skip knots: use this box.)"
+msgstr "เลือก knot แล้วเปิด {menuselection}`Properties --> Bone` เมื่อ knot เป็น bone ที่ active จะมีกล่อง **Curvenet Knot**: **Bone Color**, **Wire Width**, ชื่อของ knot และ **Hide** การเปลี่ยนมีผลกับทุก knot ที่เลือก ส่วนชื่อมีผลกับ knot ที่ active ตัวเดียว (Alt-edit และ Copy to Selected ของ Blender จะข้าม knot ให้ใช้กล่องนี้)"
+
+msgid "Knot Paths"
+msgstr "Knot Paths"
+
+#, python-brace-format
+msgid ""
+"{menuselection}`Pose --> Motion Paths` (**Calculate**, **Update** and "
+"**Clear Knot Paths**, under Blender's own), or Calculate and Clear Knot "
+"Paths in the knot menu, work like a bone's motion paths. Each selected "
+"knot (every knot when none is selected) is sampled over the preview range"
+" or the scene's frame range, and drawn with a dot per frame and its key "
+"frames marked. The paths are saved with the file."
+msgstr "{menuselection}`Pose --> Motion Paths` (**Calculate**, **Update** และ **Clear Knot Paths** อยู่ใต้ของ Blender) หรือ Calculate และ Clear Knot Paths ในเมนูของ knot ทำงานเหมือน motion path ของ bone knot ที่เลือกแต่ละตัว (ทุกตัวถ้าไม่ได้เลือก) ถูกเก็บตัวอย่างตามช่วง preview หรือช่วงเฟรมของฉาก และวาดเป็นจุดทุกเฟรม พร้อมทำเครื่องหมายเฟรมที่มีคีย์ เซฟไปกับไฟล์"
+
+msgid "Good to know"
+msgstr "ต้องรู้"
+
+#, python-brace-format
+msgid ""
+"{menuselection}`Armature --> Rest Position` shows the face without any "
+"knot moved, as for bones."
+msgstr "{menuselection}`Armature --> Rest Position` แสดงหน้าที่ไม่มี knot ขยับ เหมือนกับ bone"
+
+msgid ""
+"Bones that drive the face (the jaw, a lip control) still work: the "
+"curvenet works on top of them."
+msgstr "bone ที่ขยับหน้า (กราม ตัวควบคุมปาก) ยังทำงานเหมือนเดิม Curvenet ทำงานซ้อนด้านบน"
+
+msgid ""
+"Brows, lashes and other objects with a Curvenet Layer move with the knots"
+" and need nothing from the animator."
+msgstr "คิ้ว ขนตา และวัตถุอื่นที่มี Curvenet Layer ขยับตาม knot เอง แอนิเมเตอร์ไม่ต้องทำอะไร"
+

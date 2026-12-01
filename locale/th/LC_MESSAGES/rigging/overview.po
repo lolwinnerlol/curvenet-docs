@@ -1,0 +1,201 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Curvenet. Snow character: Blender Studio, CC BY 4.0
+# This file is distributed under the same license as the Curvenet package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Curvenet 0.9\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:55+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: th\n"
+"Language-Team: th <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Overview for riggers"
+msgstr "สำหรับริกเกอร์"
+
+msgid ""
+"The curvenet is a **layer of the rig**, and a rig has **one net**, as it "
+"has one skeleton. You draw it on any mesh of the character (the face, a "
+"shirt, the brows), and each mesh that has curves of its own gets its own "
+"bind."
+msgstr ""
+"Curvenet เป็น **ชั้นหนึ่งของริก** และริกหนึ่งตัวมี **เน็ตเดียว** "
+"เหมือนที่มีโครงกระดูกเดียว คุณวาดเน็ตบนเมชไหนของตัวละครก็ได้ (หน้า เสื้อ "
+"คิ้ว) และเมชที่มีเส้นโค้งของตัวเองแต่ละเมชจะได้การไบนด์ของตัวเอง"
+
+msgid ""
+"Each knot becomes a hidden bone of the rig, in the \"CN Data\" bone "
+"collection. The face follows the curves through a Geometry Nodes modifier"
+" named **Curvenet**, right after the Armature modifier."
+msgstr ""
+"knot แต่ละตัวกลายเป็น bone ที่ซ่อนอยู่ในริก ใน bone collection \"CN "
+"Data\" หน้าขยับตามเส้นโค้งผ่าน Geometry Nodes modifier ชื่อ **Curvenet** "
+"ที่อยู่ถัดจาก Armature modifier"
+
+msgid "The workflow"
+msgstr "ลำดับงาน"
+
+msgid "[Draw](drawing.md) the net in the rig's Edit Mode with the Curvenet tool."
+msgstr "[วาด](drawing.md) เน็ตใน Edit Mode ของริกด้วยเครื่องมือ Curvenet"
+
+#, python-brace-format
+msgid "[Bind](binding.md) with {kbd}`Ctrl-P` > **With Curvenet**."
+msgstr "[ไบนด์](binding.md) ด้วย {kbd}`Ctrl-P` > **With Curvenet**"
+
+msgid ""
+"[Check](checking.md) the marks on the net, each mesh's state, and [Test "
+"Poses](test-poses.md)."
+msgstr ""
+"[ตรวจ](checking.md) เครื่องหมายบนเน็ต สถานะของแต่ละเมช และ [Test Poses"
+"](test-poses.md)"
+
+msgid "Edit the net and bind again. Knots keep their names and keys."
+msgstr "แก้เน็ตแล้วไบนด์ใหม่ knot เก็บชื่อและคีย์ไว้ครบ"
+
+msgid ""
+"Add [brows, lashes and other objects](other-objects.md) and [driven poses"
+"](driven-poses.md) if you need them."
+msgstr ""
+"ใส่ [คิ้ว ขนตา และวัตถุอื่น](other-objects.md) และ "
+"[ท่าที่ขับด้วยตัวควบคุม](driven-poses.md) ถ้าต้องการ"
+
+msgid ""
+"[Hand the rig over](../pipeline/handing-over.md) and "
+"[export](../pipeline/export.md)."
+msgstr ""
+"[ส่งริก](../pipeline/handing-over.md) และ "
+"[ส่งออกไฟล์](../pipeline/export.md)"
+
+msgid ""
+"When something goes wrong, see "
+"[Troubleshooting](../help/troubleshooting.md)."
+msgstr "ถ้าติดปัญหา ดู [การแก้ปัญหา](../help/troubleshooting.md)"
+
+msgid "Before you start"
+msgstr "ก่อนเริ่ม"
+
+msgid ""
+"**The face has an Armature modifier** pointing at the rig (Auto-Rig Pro "
+"or your own). If it has none, that is fine: the first knot you draw gives"
+" it a \"Curvenet Rig\" Armature modifier that ties it to the rig and "
+"moves nothing."
+msgstr ""
+"**หน้าต้องมี Armature modifier** ที่ชี้ไปที่ริก (Auto-Rig Pro "
+"หรือริกของคุณเอง) ถ้ายังไม่มี ไม่เป็นไร: knot แรกที่คุณวาดจะใส่ Armature "
+"modifier ชื่อ \"Curvenet Rig\" ที่ผูกเมชกับริกโดยไม่ขยับอะไร"
+
+msgid ""
+"**Nothing that changes the vertex count sits above the Armature "
+"modifier** (Subdivision, Mirror, a Geometry Nodes modifier that generates"
+" geometry). The bind refuses such a stack and names the modifier: move it"
+" below the Armature, or apply it."
+msgstr ""
+"**ห้ามมี modifier ที่เปลี่ยนจำนวน vertex อยู่เหนือ Armature modifier** "
+"(Subdivision, Mirror, Geometry Nodes modifier ที่สร้างรูปทรง) "
+"การไบนด์จะไม่ยอมและบอกชื่อ modifier ตัวนั้น ให้ย้ายไปไว้ใต้ Armature หรือ"
+" apply ไปเลย"
+
+msgid ""
+"**What a net may move is decided by the objects,** as with Automatic "
+"Weights. Keep the parts that must stay still (eyes, teeth, tongue) in "
+"objects of their own. Inside one object, a part moves only when a knot "
+"sits on it."
+msgstr ""
+"**อะไรที่เน็ตขยับได้ ตัดสินจาก object** เหมือน Automatic Weights "
+"ส่วนที่ต้องนิ่ง (ลูกตา ฟัน ลิ้น) แยกไว้เป็น object ของตัวเอง ภายใน object"
+" เดียวกัน ส่วนจะขยับก็ต่อเมื่อมี knot วางอยู่บนมัน"
+
+msgid ""
+"**A face deformed by two rigs** (a body rig and a face rig): the net "
+"belongs to the rig whose Armature modifier is first on the face. Keep the"
+" face rig's Armature first while you draw and bind (see [Known "
+"issues](../help/known-issues.md#the-bind))."
+msgstr ""
+"**หน้าที่มีสองริกขยับ** (ริกตัวและริกหน้า): เน็ตเป็นของริกที่ Armature "
+"modifier อยู่บนสุดบนหน้า ให้ Armature ของริกหน้าอยู่บนสุดตอนวาดและไบนด์ "
+"(ดู [ปัญหาที่รู้แล้ว](../help/known-issues.md#the-bind))"
+
+msgid "Where things are"
+msgstr "ที่อยู่ของคำสั่ง"
+
+msgid "What"
+msgstr "อะไร"
+
+msgid "Where"
+msgstr "อยู่ที่ไหน"
+
+msgid "Draw"
+msgstr "วาด"
+
+msgid "The rig's Edit Mode, the **Curvenet** tool in the toolbar"
+msgstr "Edit Mode ของริก เครื่องมือ **Curvenet** ในแถบเครื่องมือ"
+
+msgid "What acts on the whole net"
+msgstr "คำสั่งที่ทำกับทั้งเน็ต"
+
+#, python-brace-format
+msgid ""
+"{menuselection}`Armature --> Curvenet` (Edit Mode) and "
+"{menuselection}`Pose --> Curvenet` (Pose Mode), and their right-click "
+"menus"
+msgstr ""
+"{menuselection}`Armature --> Curvenet` (Edit Mode) และ "
+"{menuselection}`Pose --> Curvenet` (Pose Mode) รวมถึงเมนูคลิกขวา"
+
+msgid "The net's state, mesh by mesh"
+msgstr "สถานะของเน็ต แยกทีละเมช"
+
+msgid "The first line of those two menus; it opens the **Meshes** menu"
+msgstr "บรรทัดแรกของสองเมนูนั้น กดแล้วเปิดเมนู **Meshes**"
+
+msgid "Each mesh's bind settings"
+msgstr "ค่าการไบนด์ของแต่ละเมช"
+
+msgid ""
+"The Curvenet tool's settings in the viewport header, or the sidebar's "
+"**Tool** tab"
+msgstr ""
+"การตั้งค่าของเครื่องมือ Curvenet ในหัววิวพอร์ต หรือแท็บ **Tool** "
+"ในแถบด้านข้าง"
+
+msgid "Bind and unbind"
+msgstr "ไบนด์และเลิกไบนด์"
+
+#, python-brace-format
+msgid ""
+"{kbd}`Ctrl-P` > **With Curvenet** and {kbd}`Alt-P` > **Clear Curvenet** "
+"in Object Mode"
+msgstr ""
+"{kbd}`Ctrl-P` > **With Curvenet** และ {kbd}`Alt-P` > **Clear Curvenet** "
+"ใน Object Mode"
+
+msgid "Colour, wire width, name and Hide of knots"
+msgstr "สี ความหนาเส้น ชื่อ และ Hide ของ knot"
+
+#, python-brace-format
+msgid "{menuselection}`Properties --> Bone --> Curvenet Knot`"
+msgstr ""
+
+msgid "Export"
+msgstr "ส่งออก"
+
+#, python-brace-format
+msgid ""
+"{menuselection}`File --> Export --> Alembic for Curvenet` and **Universal"
+" Scene Description for Curvenet**"
+msgstr ""
+"{menuselection}`File --> Export --> Alembic for Curvenet` และ **Universal"
+" Scene Description for Curvenet**"
+
+msgid "Every command acts on the **active rig's net**: select the rig first."
+msgstr "ทุกคำสั่งทำกับ **เน็ตของริกที่ active อยู่**: เลือกริกก่อนเสมอ"
+
