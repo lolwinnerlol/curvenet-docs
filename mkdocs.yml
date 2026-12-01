@@ -1,0 +1,98 @@
+site_name: คู่มือ Curvenet
+site_description: คู่มือภาษาไทยของ Curvenet ส่วนเสริม Blender สำหรับริกหน้าด้วยเน็ตของเส้นโค้ง (รุ่นเบต้า)
+site_url: https://lolwinnerlol.github.io/curvenet-docs/
+repo_url: https://github.com/lolwinnerlol/curvenet-docs
+repo_name: curvenet-docs
+edit_uri: ""
+copyright: คู่มือ Curvenet รุ่นเบต้า 0.9.0
+
+theme:
+  name: material
+  language: th
+  font:
+    text: Sarabun
+    code: Roboto Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: เปลี่ยนเป็นโหมดมืด
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: เปลี่ยนเป็นโหมดสว่าง
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - navigation.indexes
+    - search.highlight
+    - search.suggest
+    - toc.follow
+    - content.code.copy
+
+plugins:
+  - search:
+      lang:
+        - th
+        - en
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.keys
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - หน้าแรก: index.md
+  - เริ่มต้น:
+      - ติดตั้ง: install.md
+      - ลองครั้งแรก (20 นาที): quickstart.md
+  - สำหรับริกเกอร์:
+      - rigger/index.md
+      - วาดเน็ต: rigger/draw.md
+      - ไบนด์: rigger/bind.md
+      - ตรวจเน็ตและการไบนด์: rigger/check.md
+      - คิ้ว ขนตา และวัตถุอื่น: rigger/other-objects.md
+      - ท่าที่ขับด้วยตัวควบคุม: rigger/driven-poses.md
+      - ส่งริกและส่งออกไฟล์: rigger/deliver.md
+      - เมื่อมีปัญหา: rigger/problems.md
+  - สำหรับแอนิเมเตอร์:
+      - animator/index.md
+      - ขยับ มิเรอร์ และคีย์: animator/pose.md
+      - knot ที่ขับด้วยตัวควบคุม: animator/driven-poses.md
+      - ทำงานในช็อต: animator/shots.md
+  - อ้างอิง:
+      - เมนูทั้งหมด: reference/menus.md
+      - ปุ่มลัดทั้งหมด: reference/keys.md
+      - คำที่ใช้ในคู่มือ: reference/glossary.md
+  - ช่วยเหลือ:
+      - คำถามที่พบบ่อย: faq.md
+      - ปัญหาที่รู้แล้ว: known-issues.md
+      - บันทึกการเปลี่ยนแปลง: changelog.md
